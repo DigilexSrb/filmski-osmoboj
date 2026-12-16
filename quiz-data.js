@@ -519,7 +519,7 @@ window.QUIZ_DATA = [
      "Košarka",
      "Tenis"
     ],
-    "note": "Hazena je češka preteča rukometa, popularna među devojkama između dva rata.",
+    "note": "Hazena je češka preteča rukometa; Brankicu igra Anja Alač.",
     "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
    },
    {
@@ -1157,7 +1157,7 @@ window.QUIZ_DATA = [
    },
    {
     "level": 10,
-    "q": "Ko je u studiju zaista odsvirao drombulje umesto malog Nenada Kostića?",
+    "q": "Ko je u studiju zaista odsvirao instrument mlađeg muzikanta umesto malog Nenada Kostića?",
     "a": "Mića Đorđević",
     "wrong": [
      "Voki Kostić",
@@ -1222,20 +1222,8 @@ window.QUIZ_DATA = [
   "title": "Mrtav 'ladan",
   "year": 2002,
   "director": "Milorad Milinković",
-  "blurb": "Crnohumorna komedija o dvojici braće koji vozom krijumčare mrtvog dedu do Vršca, a kada ga saputnici izbace kroz prozor, počinje luda potraga za telom.",
+  "blurb": "Crnohumorna komedija o dvojici braće bez para koji moraju da prevezu mrtvog dedu na sahranu – i o svemu što pritom pođe naopako.",
   "questions": [
-   {
-    "level": 1,
-    "q": "Ko je režirao film „Mrtav 'ladan”?",
-    "a": "Milorad Milinković",
-    "wrong": [
-     "Srđan Dragojević",
-     "Radivoje Andrić",
-     "Dragan Bjelogrlić"
-    ],
-    "note": "Milinković je napisao i scenario; ovo je njegov najpoznatiji film i prvi dugometražni igrani film.",
-    "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
-   },
    {
     "level": 1,
     "q": "U koji grad braća pokušavaju da prevezu mrtvog dedu na sahranu?",
@@ -1245,8 +1233,20 @@ window.QUIZ_DATA = [
      "Pančevo",
      "Kikinda"
     ],
-    "note": "U Vršcu ih čeka strogi otac kog se plaše.",
-    "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
+    "note": "U Vršcu ih čeka strogi otac kog se plaše; film je delom i sniman u Vršcu.",
+    "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+   },
+   {
+    "level": 1,
+    "q": "Kad je pitaju kako se zove, mala Ana odbrusi: „Neću da ti kažem, ...!” Dovrši repliku.",
+    "a": "ćelavi",
+    "wrong": [
+     "matori",
+     "brko",
+     "debeli"
+    ],
+    "note": "Replika je ušla u svakodnevni govor kao način da se nešto odbije.",
+    "src": "https://www.klasik.rs/film/ne-propustite-mrtav-ladan-2"
    },
    {
     "level": 1,
@@ -1258,7 +1258,67 @@ window.QUIZ_DATA = [
      "Kombijem"
     ],
     "note": "Nemaju para za prevoz pokojnika, pa ga posade u kupe kao da je živ.",
-    "src": "https://www.filmfestival-goeast.de/en/filme/dead-cool"
+    "src": "https://www.klasik.rs/film/ne-propustite-mrtav-ladan-2"
+   },
+   {
+    "level": 1,
+    "q": "Čime se „bavi” Limeni, koji u vozu putuje sa devojčicom koja nije njegova?",
+    "a": "Diler droge",
+    "wrong": [
+     "Džeparoš",
+     "Švercer cigareta",
+     "Taksista"
+    ],
+    "note": "Limenom je, sasvim neočekivano, ostavljena na brigu devojčica Ana.",
+    "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
+   },
+   {
+    "level": 1,
+    "q": "Ko je režirao film „Mrtav 'ladan”?",
+    "a": "Milorad Milinković",
+    "wrong": [
+     "Srđan Dragojević",
+     "Radivoje Andrić",
+     "Dragan Bjelogrlić"
+    ],
+    "note": "Milinković je napisao i scenario; ovo mu je prvi dugometražni igrani film.",
+    "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+   },
+   {
+    "level": 2,
+    "q": "Šta padne dedi na glavu kada voz naglo zakoči, pa saputnici zaključe da ga je to ubilo?",
+    "a": "Kofer",
+    "wrong": [
+     "Kutija alata",
+     "Boca rakije",
+     "Prozorsko okno"
+    ],
+    "note": "Niko od saputnika ne želi posla s policijom, pa odluče da se „otarase” dede.",
+    "src": "https://www.klasik.rs/film/ne-propustite-mrtav-ladan-2"
+   },
+   {
+    "level": 2,
+    "q": "Kroz šta saputnici izbace dedu iz voza?",
+    "a": "Kroz prozor",
+    "wrong": [
+     "Kroz vrata vagona",
+     "Kroz krov",
+     "Kroz otvor u podu"
+    ],
+    "note": "Tek tada počinje prava potraga za dedinim telom.",
+    "src": "https://sinemanija.com/mrtav-ladan/"
+   },
+   {
+    "level": 2,
+    "q": "Koga se braća toliko plaše da moraju po svaku cenu da stignu s dedom u Vršac?",
+    "a": "Oca",
+    "wrong": [
+     "Majke",
+     "Strica",
+     "Policije"
+    ],
+    "note": "Otac ima i čuvenu repliku: „Prvo šamar, što se kezite, a deda vam je umro!”",
+    "src": "https://www.fcs.rs/filmovi/mrtav-ladan/"
    },
    {
     "level": 2,
@@ -1269,11 +1329,47 @@ window.QUIZ_DATA = [
      "Gordan Kičić",
      "Boris Milivojević"
     ],
-    "note": "Limeni se u vozu brine o maloj Ani čija je majka narkomanka nestala.",
+    "note": "Uloga Limenog je jedna od najpamćenijih u Đuričkovoj karijeri.",
     "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
    },
    {
     "level": 2,
+    "q": "Šta Limeni, bojeći se policije, krišom ubaci „uspavanom” dedi u džep?",
+    "a": "Paketić droge",
+    "wrong": [
+     "Pištolj",
+     "Svežanj novca",
+     "Ukradeni sat"
+    ],
+    "note": "Zato i Limeni posle kreće u potragu za izgubljenim dedom.",
+    "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
+   },
+   {
+    "level": 3,
+    "q": "U kakvom kamionu deda nastavlja „putovanje” nakon što ga izbace iz voza?",
+    "a": "U hladnjači",
+    "wrong": [
+     "U pogrebnim kolima",
+     "U cisterni",
+     "U kamionu za smeće"
+    ],
+    "note": "Seljaci se kunu da im je deda „iz hladnjače čak i mahao”.",
+    "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
+   },
+   {
+    "level": 3,
+    "q": "Pred komšinicom braća vuku dedu kao da je pijan: „Deda, deda… jesi stoka da se tako ...!” Dovrši.",
+    "a": "napiješ",
+    "wrong": [
+     "ukočiš",
+     "smrzneš",
+     "uspavaš"
+    ],
+    "note": "Celim putem braća glume da deda nije mrtav, nego da spava ili je pijan.",
+    "src": "https://zabavnik.com/zabava/filmovi-i-serije/dovrsi-repliku-mrtav-ladan-kviz-koliko-se-secas-replika-iz-filma-mrtav-ladan"
+   },
+   {
+    "level": 3,
     "q": "Koji glumac igra mrtvog dedu?",
     "a": "Bata Paskaljević",
     "wrong": [
@@ -1281,20 +1377,20 @@ window.QUIZ_DATA = [
      "Pavle Vuisić",
      "Taško Načić"
     ],
-    "note": "Mihajlo Bata Paskaljević je ovu ulogu odigrao nedugo pre smrti (umro je januara 2004).",
+    "note": "Mihajlo Bata Paskaljević je ovu ulogu odigrao nedugo pre smrti.",
     "src": "https://sinemanija.com/mrtav-ladan/"
    },
    {
-    "level": 2,
-    "q": "Dovrši čuvenu repliku male Ane: „Neću da ti kažem, ...!”",
-    "a": "ćelavi",
+    "level": 3,
+    "q": "Koje je boje odelo u koje je deda obučen za put?",
+    "a": "Ljubičasto",
     "wrong": [
-     "matori",
-     "brko",
-     "debeli"
+     "Crno",
+     "Teget",
+     "Belo"
     ],
-    "note": "Replika je ušla u svakodnevni govor kao način da se nešto odbije.",
-    "src": "https://informer.rs/zabava/kultura/1067969/uzrecice-svakodnevnog-govora-filmski-citati"
+    "note": "Jedan od seljaka ga u filmu opisuje kao „rozikasto”, pa neki izvori pišu i roze.",
+    "src": "https://cinesseum.com/sr/film/mrtav-ladan"
    },
    {
     "level": 3,
@@ -1305,191 +1401,347 @@ window.QUIZ_DATA = [
      "Dragan Bjelogrlić",
      "Vojin Ćetković"
     ],
-    "note": "Todorović igra Kizu, a Jezdić mlađeg brata Lemija.",
+    "note": "Imena braće se u izvorima navode različito: Kiza i Lemi ili Zoki i Mile.",
     "src": "https://cinesseum.com/sr/film/mrtav-ladan"
    },
    {
-    "level": 3,
-    "q": "Šta padne dedi na glavu kada voz naglo zakoči, pa saputnici zaključe da ga je to ubilo?",
-    "a": "Kofer",
+    "level": 4,
+    "q": "Kojim nadimkom, po crnom detektivu iz američkog filma iz 1971, zovu policajca Miću?",
+    "a": "Šaft",
     "wrong": [
-     "Boca rakije",
-     "Prozorsko okno",
-     "Kutija alata"
+     "Kojak",
+     "Kolombo",
+     "Serpiko"
     ],
-    "note": "Svako od saputnika ima razlog da izbegne policiju, pa dedu izbace kroz prozor.",
-    "src": "https://sinemanija.com/mrtav-ladan/"
-   },
-   {
-    "level": 3,
-    "q": "Šta Limeni, bojeći se policije, krišom ubaci dedi u džep?",
-    "a": "Paketić droge",
-    "wrong": [
-     "Pištolj",
-     "Svežanj novca",
-     "Ukradeni sat"
-    ],
-    "note": "Zato i Limeni kreće u potragu za izgubljenim dedom.",
-    "src": "https://www.klasik.rs/film/ne-propustite-mrtav-ladan-2"
+    "note": "Lik je očigledna aluzija na američki triler „Šaft”, a u filmu se čuje i muzika iz njega.",
+    "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
    },
    {
     "level": 4,
-    "q": "Koja glumica, tada devojčica, igra Anu?",
+    "q": "Gde su braća kada voz naglo zakoči i nešto teško padne na dedu?",
+    "a": "U vagon-restoranu",
+    "wrong": [
+     "U WC-u",
+     "Na peronu",
+     "U kabini mašinovođe"
+    ],
+    "note": "Dok braća sede u restoranu, dedu u kupeu ostavljaju samog sa saputnicima.",
+    "src": "https://story.hr/Lifestyle/a251062/Film-Mrtav-ladan-na-Klasiku.html"
+   },
+   {
+    "level": 4,
+    "q": "Koja glumica, tada devojčica, igra malu Anu?",
     "a": "Tara Manić",
     "wrong": [
      "Milena Radulović",
      "Isidora Simijonović",
      "Hana Selimović"
     ],
-    "note": "Tara Manić se danas ne bavi glumom: završila je pozorišnu režiju na FDU u Beogradu.",
+    "note": "Tara Manić se danas ne bavi glumom: pozorišna je rediteljka i asistentkinja na FDU.",
     "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4035586-izgovorila-je-necu-da-ti-kazem-celavi-u-ostvarenju-mrtav-ladan-evo-kako-danas-izgleda-i-cime-se-bavi"
    },
    {
     "level": 4,
-    "q": "Dovrši repliku iz filma: „Deda, deda… jesi stoka da se tako ...!”",
-    "a": "napiješ",
+    "q": "Dovrši pitanje jednog brata drugom: „Kako misliš da sahranimo dedicu bez ..., idiote?”",
+    "a": "cipele",
     "wrong": [
-     "ukočiš",
-     "smrzneš",
-     "uspavaš"
+     "kravate",
+     "šešira",
+     "sata"
     ],
-    "note": "Braća celim putem glume da deda nije mrtav, nego da spava ili je pijan.",
-    "src": "http://exyufilmovicitati.blogspot.com/2010/06/citati-iz-filma-mrtav-ladan.html"
+    "note": "Drugi brat ravnodušno odgovara: „Šta će njemu cipele sad?”",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
    },
    {
     "level": 4,
-    "q": "U kakvom kamionu deda nastavlja „putovanje” nakon što ga izbace iz voza?",
-    "a": "U hladnjači",
+    "q": "Ana putuje sa Limenim jer joj je majka nestala. Šta je Anina majka?",
+    "a": "Narkomanka",
     "wrong": [
-     "U pogrebnim kolima",
-     "U cisterni",
-     "U kamionu za smeće"
+     "Kockarka",
+     "Kafanska pevačica",
+     "Stjuardesa"
     ],
-    "note": "Milinković je hladnjaču izabrao i zbog zapleta i da bi led ostao čvrst do kraja snimanja.",
-    "src": "https://vreme.com/kultura/sta-govore-metafore/"
-   },
-   {
-    "level": 5,
-    "q": "Kako glasi nadimak policajca Miće, koji pokušava da razmrsi čudne događaje oko dede?",
-    "a": "Šaft",
-    "wrong": [
-     "Kojak",
-     "Kolombo",
-     "Rambo"
-    ],
-    "note": "U filmu se čuje i muzika iz filma „Šaft” (1971) Isaka Hejsa, koja prati ovog policajca.",
-    "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
-   },
-   {
-    "level": 5,
-    "q": "Koji lik u filmu igra Velimir Bata Živojinović?",
-    "a": "Stanislava",
-    "wrong": [
-     "Radovana",
-     "Đuru",
-     "Radula"
-    ],
-    "note": "Bata Živojinović u ovoj komediji ima sporednu ulogu, uz plejadu poznatih glumaca.",
-    "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
-   },
-   {
-    "level": 5,
-    "q": "Kako se zove lik koga igra Milorad Mandić Manda?",
-    "a": "Radovan",
-    "wrong": [
-     "Stanislav",
-     "Đura",
-     "Kole"
-    ],
-    "note": "Jedna od Radovanovih poznatih replika počinje sa „Šta je ovo, sunce ti...”.",
-    "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
-   },
-   {
-    "level": 6,
-    "q": "Koji glumac igra policajca Miću Šafta?",
-    "a": "Slobodan Boda Ninković",
-    "wrong": [
-     "Zoran Cvijanović",
-     "Nikola Kojo",
-     "Branislav Lečić"
-    ],
-    "note": "Mića je ambiciozni policajac željan unapređenja.",
+    "note": "U špici je ovaj lik naveden samo kao „Narkomanka” (igra je Milica Mihajlović).",
     "src": "https://cinesseum.com/sr/film/mrtav-ladan"
    },
    {
-    "level": 6,
-    "q": "Koja glumica igra Maju?",
-    "a": "Sonja Kolačarić",
+    "level": 5,
+    "q": "Koliko godina ima mala Ana o kojoj brine Limeni?",
+    "a": "7",
     "wrong": [
-     "Ana Sofrenović",
-     "Nataša Ninković",
-     "Jelena Đokić"
+     "5",
+     "9",
+     "11"
     ],
-    "note": "Kolačarić je kasnije rekla da je snimanje bilo „zbrzano”, a da joj je najlepša uspomena prijateljstvo sa Đuričkom.",
-    "src": "https://www.magazin.novosti.rs/sr/tv-novosti/tv-zvezde/vest/sve-je-bilo-zbrzano-film-mrtav-ladan-iza-kulisa-konacno-otkriveno-kako-je-izgledalo-snimanje-video/1551232"
+    "note": "Limeni, sitni diler, odjednom mora da bude i dadilja sedmogodišnjoj devojčici.",
+    "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
    },
    {
-    "level": 6,
-    "q": "Koji glumac i pevač peva naslovnu pesmu „Mrtav 'ladan”?",
-    "a": "Vlastimir Đuza Stojiljković",
+    "level": 5,
+    "q": "Na šta se dedino telo „zakači” na imanju seljaka Radovana, pa se Radovan uplaši da će zbog toga na robiju?",
+    "a": "Na ogradu pod strujom",
+    "wrong": [
+     "Na bodljikavu žicu",
+     "Na strašilo",
+     "Na bunar"
+    ],
+    "note": "Radovan se brani: „Gospodine, ta struja nije opasna, to samo pecne, znate.”",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+   },
+   {
+    "level": 5,
+    "q": "Ko na samom kraju filma sahrani dedu, čudeći se što niko nije došao na sahranu?",
+    "a": "Dva grobara",
+    "wrong": [
+     "Braća",
+     "Sveštenik",
+     "Policajci"
+    ],
+    "note": "Posle svih peripetija deda ipak dobije sahranu, ali bez ožalošćenih.",
+    "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
+   },
+   {
+    "level": 5,
+    "q": "Dovrši repliku starijeg brata: „Zato što sam ja stariji i pametniji, a ti si mlađi i po definiciji si ...”",
+    "a": "moron",
+    "wrong": [
+     "idiot",
+     "kreten",
+     "debil"
+    ],
+    "note": "Odnos braće – stariji „pametniji” i mlađi „nagao” – nosi veliki deo humora.",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+   },
+   {
+    "level": 5,
+    "q": "Koji legendarni glumac i pevač („Devojko mala”) peva pesme u filmu, uključujući naslovnu „Mrtav 'ladan”?",
+    "a": "Đuza Stojiljković",
     "wrong": [
      "Bora Đorđević",
      "Rambo Amadeus",
      "Đorđe Balašević"
     ],
-    "note": "Đuza u filmu peva i pesmu „Mali voz”.",
+    "note": "Đuza je pevao naslovne pesme i za filmove u kojima nije glumio.",
     "src": "https://cinesseum.com/sr/film/mrtav-ladan"
    },
    {
-    "level": 7,
-    "q": "Koja glumica igra babu u vozu?",
-    "a": "Olivera Marković",
+    "level": 6,
+    "q": "Kod kog suseda Radovan potajno prebaci dedino telo da se reši problema?",
+    "a": "Kod Stanislava",
     "wrong": [
-     "Ružica Sokić",
-     "Mira Banjac",
-     "Rahela Ferari"
+     "Kod Đure",
+     "Kod Radula",
+     "Kod Koleta"
     ],
-    "note": "Baba je jedna od saputnika u kupeu koji odluče da dedu izbace kroz prozor.",
+    "note": "Radovan: „…da ga prebacim kod Stanislava.” Stanislava igra Bata Živojinović.",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+   },
+   {
+    "level": 6,
+    "q": "Oko čega se svađaju dva seljaka na čijoj zemlji završi deda?",
+    "a": "Oko međe",
+    "wrong": [
+     "Oko bunara",
+     "Oko krave",
+     "Oko traktora"
+    ],
+    "note": "Ova dvojica su samo deo šarolike ekipe koja se upliće u potragu za dedom.",
     "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
    },
    {
-    "level": 7,
-    "q": "Kojim nadimkom je poznat Kole, koga igra Nikola Pejaković?",
-    "a": "Kok Nikol",
+    "level": 6,
+    "q": "Kako se zove pesma koju Đuza peva u filmu, a čiji naslov odgovara prevozu kojim braća voze dedu?",
+    "a": "Mali voz",
     "wrong": [
-     "Kole Šampanjac",
-     "Kole Viski",
-     "Kole Bombona"
+     "Plavi voz",
+     "Odlazi voz",
+     "Poslednji voz"
     ],
-    "note": "Nikola Pejaković Kolja je i muzičar, pa Kole u filmu i peva.",
+    "note": "Muziku za film potpisuju Mihajlo Krstić i Dušan Petrović.",
     "src": "https://cinesseum.com/sr/film/mrtav-ladan"
    },
    {
-    "level": 7,
-    "q": "Koji glumac igra oca dvojice braće, koji ih čeka u Vršcu?",
-    "a": "Miodrag Krstović",
+    "level": 6,
+    "q": "Samo je jedan domaći film u ukupnoj bioskopskoj gledanosti bio ispred „Mrtvog 'ladnog”. Koji?",
+    "a": "Zona Zamfirova",
     "wrong": [
-     "Mihailo Janketić",
-     "Nikola Simić",
-     "Dragan Nikolić"
+     "Lepa sela lepo gore",
+     "Munje!",
+     "Rat uživo"
     ],
-    "note": "Majku braće igra Radmila Živković.",
-    "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
+    "note": "„Zonu Zamfirovu” je režirao Zdravko Šotra.",
+    "src": "https://www.republika.rs/zabava/kultura/618837/milorad-milinkovic-film-mrtav-ladan"
    },
    {
-    "level": 8,
-    "q": "Kojim imenom slavnog detektiva Lemi podrugljivo oslovljava sagovornika u replici „Je l' bre ..., šta to nije u redu?”",
+    "level": 6,
+    "q": "Dovrši repliku: „Mi kakve smo sreće, ovu hladnjaču garant juri ...”",
+    "a": "Interpol",
+    "wrong": [
+     "policija",
+     "carina",
+     "mafija"
+    ],
+    "note": "Braća jure hladnjaču u kojoj se našao njihov deda.",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+   },
+   {
+    "level": 7,
+    "q": "Koga Radovan krivi: „Je li, ..., je li me ti nagovori da turim struju u ogradu?” Kako se zove ta žena?",
+    "a": "Milunka",
+    "wrong": [
+     "Stana",
+     "Mileva",
+     "Radojka"
+    ],
+    "note": "Milunku igra Nađa Sekulić.",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+   },
+   {
+    "level": 7,
+    "q": "Kojim imenom slavnog detektiva jedan od braće podrugljivo oslovljava sagovornika: „Je li bre, ..., šta to nije u redu?”",
     "a": "Poaro",
     "wrong": [
      "Kolombo",
      "Kojak",
-     "Marlou"
+     "Šerlok"
     ],
     "note": "Herkul Poaro je detektiv iz romana Agate Kristi.",
-    "src": "http://exyufilmovicitati.blogspot.com/2010/06/citati-iz-filma-mrtav-ladan.html"
+    "src": "https://zabavnik.com/zabava/filmovi-i-serije/dovrsi-repliku-mrtav-ladan-kviz-koliko-se-secas-replika-iz-filma-mrtav-ladan"
+   },
+   {
+    "level": 7,
+    "q": "Milinković je hladnjaču izabrao zbog zapleta, ali i zato da bi do kraja snimanja ostao čvrst – šta?",
+    "a": "Led",
+    "wrong": [
+     "Vosak",
+     "Puter",
+     "Sladoled"
+    ],
+    "note": "Reditelj je rekao da to ni u jednom drugom vozilu ne bi bilo izvodljivo.",
+    "src": "https://vreme.com/kultura/sta-govore-metafore/"
+   },
+   {
+    "level": 7,
+    "q": "Otprilike koliko je gledalaca film imao u bioskopima?",
+    "a": "Preko 300.000",
+    "wrong": [
+     "Oko 100.000",
+     "Oko 600.000",
+     "Preko milion"
+    ],
+    "note": "Računajući brojne TV reprize, film je videlo nekoliko miliona ljudi.",
+    "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+   },
+   {
+    "level": 7,
+    "q": "Koji lik izgovara rečenicu sa naslovom filma: „…ti ćuti i pravi se mrtav 'ladan”?",
+    "a": "Kole",
+    "wrong": [
+     "Limeni",
+     "Mića Šaft",
+     "Radovan"
+    ],
+    "note": "Kole, zvani „Kok Nikol” (Nikola Pejaković), ovde o sebi govori u trećem licu: „ako neko bude pitao za Koleta…”.",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
    },
    {
     "level": 8,
+    "q": "Kako je glasio radni naslov filma?",
+    "a": "Čovek u ljubičastom odelu",
+    "wrong": [
+     "Deda putuje",
+     "Voz za Vršac",
+     "Poslednja vožnja"
+    ],
+    "note": "Naslov je dobio po dedinom upečatljivom odelu.",
+    "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+   },
+   {
+    "level": 8,
+    "q": "Muzika kog američkog muzičara, iz filma „Šaft” (1971), čuje se u filmu?",
+    "a": "Isak Hejs",
+    "wrong": [
+     "Džejms Braun",
+     "Bari Vajt",
+     "Kertis Mejfild"
+    ],
+    "note": "Još jedan „mig” policajcu Mići, zvanom Šaft.",
+    "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
+   },
+   {
+    "level": 8,
+    "q": "Dovrši Radulovu pretnju: „Reci onom šljamu Limenom da ću da ga ...!”",
+    "a": "recikliram",
+    "wrong": [
+     "istopim",
+     "spljeskam",
+     "pretopim"
+    ],
+    "note": "Igra reči: Limenog, kao limenku, treba „reciklirati”.",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+   },
+   {
+    "level": 8,
+    "q": "Kritičari film porede sa kojom Hičkokovom crnom komedijom o lešu kog niko ne zna gde da dene?",
+    "a": "Nevolje sa Harijem",
+    "wrong": [
+     "Uže",
+     "Psiho",
+     "Prozor u dvorište"
+    ],
+    "note": "Poredili su ga i sa američkom komedijom „Vikend kod Bernija”.",
+    "src": "https://story.hr/Lifestyle/a251062/Film-Mrtav-ladan-na-Klasiku.html"
+   },
+   {
+    "level": 8,
+    "q": "Najavljeni nastavak trebalo je da prati šta se dogodilo s telom jedne slavne ličnosti. Koje?",
+    "a": "Josipa Broza Tita",
+    "wrong": [
+     "Aleksandra Rankovića",
+     "Edvarda Kardelja",
+     "Kralja Aleksandra"
+    ],
+    "note": "Radnja nastavka bila je smeštena u maj 1980, ali on nikada nije snimljen.",
+    "src": "https://www.telegraf.rs/jetset/1286199-sta-se-dogodilo-sa-titovim-lesom-saznajte-u-nastavku-filma-mrtav-ladan-foto-video"
+   },
+   {
+    "level": 9,
+    "q": "Kako se zove deda (ime)?",
+    "a": "Ljubisav",
+    "wrong": [
+     "Ljubomir",
+     "Radivoje",
+     "Dragoljub"
+    ],
+    "note": "Puno ime mu je Ljubisav Zdravković, ali ga skoro svi spiskovi uloga navode samo kao „Deda”.",
+    "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
+   },
+   {
+    "level": 9,
+    "q": "Dovrši repliku doktora: „Ja sam mislio da ... ne cirkaju.”",
+    "a": "Jehovini svedoci",
+    "wrong": [
+     "adventisti",
+     "mormoni",
+     "budisti"
+    ],
+    "note": "„Cirkati” u žargonu znači piti alkohol.",
+    "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+   },
+   {
+    "level": 9,
+    "q": "Uz Mihajla Krstića, ko potpisuje muziku za film?",
+    "a": "Dušan Petrović",
+    "wrong": [
+     "Zoran Simjanović",
+     "Vojislav Aralica",
+     "Aleksandar Sanja Ilić"
+    ],
+    "note": "Pored originalne muzike, u filmu se čuje i muzička tema iz „Šafta”.",
+    "src": "https://www.fcs.rs/filmovi/mrtav-ladan/"
+   },
+   {
+    "level": 9,
     "q": "Koje godine je Milinković napisao scenario za „Mrtav 'ladan”?",
     "a": "1997.",
     "wrong": [
@@ -1497,83 +1749,11 @@ window.QUIZ_DATA = [
      "1999.",
      "2001."
     ],
-    "note": "Scenario je godinama čekao realizaciju; film je izašao tek 2002.",
+    "note": "Rekao je da bi film snimio već 1998. da je mogao.",
     "src": "https://vreme.com/kultura/sta-govore-metafore/"
    },
    {
-    "level": 8,
-    "q": "Koja glumica igra Aninu majku narkomanku?",
-    "a": "Milica Mihajlović",
-    "wrong": [
-     "Vesna Trivalić",
-     "Jelena Đokić",
-     "Dubravka Mijatović"
-    ],
-    "note": "Zbog njenog nestanka o maloj Ani u vozu brine diler Limeni.",
-    "src": "https://cinesseum.com/sr/film/mrtav-ladan"
-   },
-   {
     "level": 9,
-    "q": "Ko je direktor fotografije filma?",
-    "a": "Dimitrije Joković",
-    "wrong": [
-     "Radoslav Vladić",
-     "Dušan Joksimović",
-     "Milan Spasić"
-    ],
-    "note": "Joković je naveden kao snimatelj i na stranici festivala goEast.",
-    "src": "https://www.filmfestival-goeast.de/en/filme/dead-cool"
-   },
-   {
-    "level": 9,
-    "q": "Kako se zove deda (puno ime i prezime)?",
-    "a": "Ljubisav Zdravković",
-    "wrong": [
-     "Ljubomir Zdravković",
-     "Ljubisav Stojanović",
-     "Radivoje Zdravković"
-    ],
-    "note": "U većini spiskova uloga Paskaljević je naveden samo kao „Deda”.",
-    "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
-   },
-   {
-    "level": 9,
-    "q": "Koja produkcijska kuća je producirala film?",
-    "a": "Viktorija film",
-    "wrong": [
-     "Komuna",
-     "Talija film",
-     "Košutnjak film"
-    ],
-    "note": "Koproducenti su bili i RTS i Media film.",
-    "src": "https://www.filmfestival-goeast.de/en/filme/dead-cool"
-   },
-   {
-    "level": 10,
-    "q": "Ko je montirao film?",
-    "a": "Vera Jocić",
-    "wrong": [
-     "Branka Čeperac",
-     "Marko Glušac",
-     "Petar Putniković"
-    ],
-    "note": "Isto prezime nosi i producent Marko Jocić.",
-    "src": "https://cinesseum.com/sr/film/mrtav-ladan"
-   },
-   {
-    "level": 10,
-    "q": "Kako glasi naslov najavljenog nastavka filma, čija je radnja smeštena u maj 1980. i prati šta se dešava sa Titovim telom?",
-    "a": "Ladno mrtav i bez noge",
-    "wrong": [
-     "Mrtav 'ladan 2",
-     "Još mrtviji",
-     "Mrtav 'ladan u Kumrovcu"
-    ],
-    "note": "Milinković je planirao još tri nastavka koja bi pratila istoriju zemlje od Titove smrti do danas.",
-    "src": "https://www.telegraf.rs/jetset/1286199-sta-se-dogodilo-sa-titovim-lesom-saznajte-u-nastavku-filma-mrtav-ladan-foto-video"
-   },
-   {
-    "level": 10,
     "q": "Koji producent filma se pojavljuje u maloj ulozi konobara?",
     "a": "Marko Jocić",
     "wrong": [
@@ -1583,6 +1763,66 @@ window.QUIZ_DATA = [
     ],
     "note": "Jocić je bio glavni producent u ime kuće Viktorija film.",
     "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
+   },
+   {
+    "level": 10,
+    "q": "Kako glasi naslov najavljenog nastavka filma?",
+    "a": "Ladno mrtav i bez noge",
+    "wrong": [
+     "Mrtav 'ladan 2",
+     "Još mrtviji",
+     "Mrtav 'ladan u Kumrovcu"
+    ],
+    "note": "Milinković je planirao i još tri nastavka koja bi pratila istoriju zemlje od Titove smrti do danas.",
+    "src": "https://www.telegraf.rs/jetset/1286199-sta-se-dogodilo-sa-titovim-lesom-saznajte-u-nastavku-filma-mrtav-ladan-foto-video"
+   },
+   {
+    "level": 10,
+    "q": "Neko čije mišljenje Milinković ceni rekao mu je da je ovim filmom snimio „srpsku ...”. Koju?",
+    "a": "Ameliju Pulen",
+    "wrong": [
+     "Lolitu",
+     "Bridžit Džons",
+     "Lolu"
+    ],
+    "note": "Milinković je to doživeo kao veliki kompliment i film opisao kao „veseo i lagan”.",
+    "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/3712530-milorad-milinkovic-o-filmu-mrtav-ladan"
+   },
+   {
+    "level": 10,
+    "q": "Koju malu ulogu, nepotpisanu u odjavnoj špici, u filmu igra sam reditelj Milinković?",
+    "a": "Telohranitelja",
+    "wrong": [
+     "Konobara",
+     "Konduktera",
+     "Grobara"
+    ],
+    "note": "Milinković se kasnije više puta pojavljivao u malim ulogama, pa i u „Munjama: Opet!”.",
+    "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+   },
+   {
+    "level": 10,
+    "q": "U koliko epizoda je film emitovan kao TV mini-serija na RTS-u?",
+    "a": "4",
+    "wrong": [
+     "2",
+     "6",
+     "8"
+    ],
+    "note": "RTS je mini-seriju reprizirao januara 2025, u znak sećanja na preminulog Milinkovića.",
+    "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
+   },
+   {
+    "level": 10,
+    "q": "U kom gradu je jedna poslastičarnica dobila ime po ovom filmu?",
+    "a": "Banja Luka",
+    "wrong": [
+     "Novi Sad",
+     "Podgorica",
+     "Niš"
+    ],
+    "note": "Lokal se zove baš „Mrtav 'ladan”.",
+    "src": "https://www.republika.rs/zabava/kultura/618837/milorad-milinkovic-film-mrtav-ladan"
    }
   ]
  },
@@ -3233,7 +3473,7 @@ window.QUIZ_DATA = [
    },
    {
     "level": 8,
-    "q": "Ko je Raši Andriću predložio da lokalnog siledžiju Gangulu igra vaterpolista Aleksandar Šapić?",
+    "q": "Ko je Raši Andriću predložio da lokalnog siledžiju Gangulu igra slavni vaterpolista?",
     "a": "Sergej Trifunović",
     "wrong": [
      "Miroslav Momčilović",
@@ -3734,7 +3974,7 @@ window.QUIZ_DATA = [
    },
    {
     "level": 6,
-    "q": "Koju pesmu, na početku prvog tonskog filma u Đenkinom bioskopu, peva Milan Timotić?",
+    "q": "Koju pesmu peva predratni pevač na početku prvog tonskog filma u Đenkinom bioskopu?",
     "a": "Svi vi što maštate o sreći",
     "wrong": [
      "Tamo daleko",
@@ -4027,35 +4267,71 @@ window.QUIZ_DATA = [
   "title": "Zona Zamfirova",
   "year": 2002,
   "director": "Zdravko Šotra",
-  "blurb": "Romantična komedija po delu Stevana Sremca o ljubavi bogate čorbadžijske ćerke Zone i kujundžije Maneta u Nišu krajem 19. veka.",
+  "blurb": "Romantična komedija po romanu Stevana Sremca o ljubavi bogate čorbadžijske ćerke Zone i kujundžije Maneta u Nišu krajem 19. veka.",
   "questions": [
    {
     "level": 1,
-    "q": "Ko je režirao film „Zona Zamfirova” iz 2002. godine?",
-    "a": "Zdravko Šotra",
+    "q": "U kom gradu se odvija radnja filma?",
+    "a": "U Nišu",
     "wrong": [
-     "Srđan Dragojević",
-     "Emir Kusturica",
-     "Dragan Bjelogrlić"
+     "U Pirotu",
+     "U Leskovcu",
+     "U Vranju"
     ],
-    "note": "Šotra je kasnije snimio i „Ivkovu slavu” (2005), još jednu Sremčevu priču iz Niša.",
+    "note": "Radnja je smeštena u Niš krajem 19. veka, a likovi govore niškim govorom.",
+    "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+   },
+   {
+    "level": 1,
+    "q": "Kojim zanatom se bavi Mane?",
+    "a": "Kujundžija (zlatar)",
+    "wrong": [
+     "Abadžija (krojač)",
+     "Kazandžija (kotlar)",
+     "Ćurčija (krznar)"
+    ],
+    "note": "Mane ima svoju radionicu i šegrte, ali nije iz bogate kuće kao Zona.",
     "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
    },
    {
     "level": 1,
-    "q": "Koja glumica igra naslovnu ulogu, Zonu Zamfirovu?",
+    "q": "Po romanu kog pisca je snimljen film?",
+    "a": "Stevan Sremac",
+    "wrong": [
+     "Borisav Stanković",
+     "Branislav Nušić",
+     "Janko Veselinović"
+    ],
+    "note": "Šotra je 2005. ekranizovao i Sremčevu „Ivkovu slavu”.",
+    "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+   },
+   {
+    "level": 1,
+    "q": "Kojim događajem se film završava?",
+    "a": "Svadbom Zone i Maneta",
+    "wrong": [
+     "Zoninim odlaskom u manastir",
+     "Manetovim odlaskom u rat",
+     "Zoninom udajom za Manulaća"
+    ],
+    "note": "Mane dobija Zamfirov blagoslov, a o velikoj svadbi priča cela varoš.",
+    "src": "https://sinemanija.com/zona-zamfirova/"
+   },
+   {
+    "level": 1,
+    "q": "Koja glumica igra naslovnu ulogu, Zonu?",
     "a": "Katarina Radivojević",
     "wrong": [
      "Nataša Ninković",
      "Branka Katić",
      "Jelena Đokić"
     ],
-    "note": "Radivojević je u vreme snimanja bila gotovo nepoznata glumica, a film ju je proslavio.",
+    "note": "Šotra se dvoumio između nje i Slobode Mićalović.",
     "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
    },
    {
-    "level": 1,
-    "q": "Koji glumac igra Maneta, Zoninog izabranika?",
+    "level": 2,
+    "q": "Koji glumac igra Maneta?",
     "a": "Vojin Ćetković",
     "wrong": [
      "Ivan Bosiljčić",
@@ -4067,38 +4343,74 @@ window.QUIZ_DATA = [
    },
    {
     "level": 2,
-    "q": "U kom gradu se odvija radnja filma?",
-    "a": "U Nišu",
+    "q": "Ko je režirao film?",
+    "a": "Zdravko Šotra",
     "wrong": [
-     "U Pirotu",
-     "U Leskovcu",
-     "U Vranju"
+     "Srđan Dragojević",
+     "Emir Kusturica",
+     "Dragan Bjelogrlić"
     ],
-    "note": "Radnja je smeštena u Niš krajem 19. veka, a likovi govore niškim (torlačkim) govorom.",
-    "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+    "note": "Šotra je napisao i scenario; roman je za televiziju adaptirao više od 30 godina ranije.",
+    "src": "https://www.fcs.rs/filmovi/zona-zamfirova/"
    },
    {
     "level": 2,
-    "q": "Po delu kog pisca je snimljen film?",
-    "a": "Stevan Sremac",
+    "q": "Kako se zove provodadžika, „tetka”, koja odlazi da prosi Zonu za Maneta?",
+    "a": "Doka",
     "wrong": [
-     "Borisav Stanković",
-     "Branislav Nušić",
-     "Janko Veselinović"
+     "Taske",
+     "Kaliopa",
+     "Persa"
     ],
-    "note": "Sremac se u filmu pojavljuje i kao lik — igra ga Tihomir Stanić.",
-    "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+    "note": "Prosidba je odbijena, a Mane to doživljava kao tešku uvredu.",
+    "src": "https://www.fcs.rs/filmovi/zona-zamfirova/"
    },
    {
     "level": 2,
-    "q": "Kojim zanatom se bavi Mane?",
-    "a": "Kujundžija (zlatar)",
+    "q": "Od koga je Niš tek oslobođen u vreme kada se odvija radnja filma?",
+    "a": "Od Turaka",
     "wrong": [
-     "Abadžija (krojač)",
-     "Kazandžija (kotlar)",
-     "Kalajdžija"
+     "Od Austrijanaca",
+     "Od Bugara",
+     "Od Mađara"
     ],
-    "note": "Mane je dobar majstor, ali nije iz bogate porodice kao Zona.",
+    "note": "Varoš tek počinje da prihvata evropske običaje, ali je još puna turskih reči i navika.",
+    "src": "https://www.fcs.rs/filmovi/zona-zamfirova/"
+   },
+   {
+    "level": 2,
+    "q": "Koji rekord film drži u bioskopima Srbije?",
+    "a": "Najgledaniji srpski film",
+    "wrong": [
+     "Najskuplji srpski film",
+     "Najduži srpski film",
+     "Film sa najviše nagrada"
+    ],
+    "note": "Prema Filmskom centru Srbije, videlo ga je 1.080.857 gledalaca.",
+    "src": "https://www.kurir.rs/vesti/specijal/4208028/lista-najgledanijih-domacih-filmova"
+   },
+   {
+    "level": 3,
+    "q": "Kako se zove razmaženi sin bogate porodice koga Zonini roditelji vide kao boljeg mladoženju od Maneta?",
+    "a": "Manulać",
+    "wrong": [
+     "Perica",
+     "Pote",
+     "Kote"
+    ],
+    "note": "Manulać je beznadežno zaljubljen u Zonu; otac mu je hadži Jordan.",
+    "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+   },
+   {
+    "level": 3,
+    "q": "Kako se zove Zonina verna sluškinja i drugarica?",
+    "a": "Vaska",
+    "wrong": [
+     "Kalina",
+     "Gena",
+     "Uranija"
+    ],
+    "note": "Vaska prenosi poruke između Zone i Maneta.",
     "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
    },
    {
@@ -4110,260 +4422,392 @@ window.QUIZ_DATA = [
      "Ljubiša Samardžić",
      "Petar Kralj"
     ],
-    "note": "Zamfir ne želi Maneta za zeta jer je zanatlija sklon veselom noćnom životu.",
+    "note": "Bila je to jedna od poslednjih velikih filmskih uloga Dragana Nikolića.",
     "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
    },
    {
     "level": 3,
-    "q": "Koja glumica igra Zoninu majku Tašanu?",
-    "a": "Milena Dravić",
+    "q": "Kako se zove nastavak filma iz 2017. godine?",
+    "a": "Vrati se Zone",
     "wrong": [
-     "Olivera Marković",
-     "Mira Banjac",
-     "Neda Arnerić"
+     "Zona se udaje",
+     "Manetova osveta",
+     "Zona u Beogradu"
     ],
-    "note": "Tašana i hadži Zamfir žele za Zonu bogatijeg mladoženju od Maneta.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    "note": "Pun naslov je „Zona Zamfirova 2: Vrati se, Zone”, a režirao ga je Jug Radivojević.",
+    "src": "https://sr.wikipedia.org/sr-el/Vrati_se_Zone"
    },
    {
     "level": 3,
-    "q": "Kako se zove provodadžika, „tetka“, koja odlazi da prosi Zonu za Maneta?",
-    "a": "Doka",
-    "wrong": [
-     "Taske",
-     "Kaliopa",
-     "Persa"
-    ],
-    "note": "Prosidba je odbijena, što pokreće Manetov plan da ipak dobije Zonu.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-   },
-   {
-    "level": 4,
-    "q": "Kako se zove sin bogate porodice koga Zonini roditelji vide kao boljeg mladoženju od Maneta?",
-    "a": "Manulać",
-    "wrong": [
-     "Perica",
-     "Pote",
-     "Kote"
-    ],
-    "note": "Manulaća igra Nebojša Ilić, a njegovog oca hadži Jordana Branimir Brstina.",
-    "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
-   },
-   {
-    "level": 4,
-    "q": "Koja glumica igra tetka Doku?",
-    "a": "Radmila Živković",
-    "wrong": [
-     "Mirjana Karanović",
-     "Seka Sablić",
-     "Mira Banjac"
-    ],
-    "note": "Doka je Manetova tetka i provodadžika.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-   },
-   {
-    "level": 4,
-    "q": "Koju titulu, koja označava čoveka koji je hodočastio, nosi Zonin otac Zamfir?",
+    "q": "Koju titulu, koja označava čoveka koji je hodočastio u Jerusalim, nosi Zonin otac Zamfir?",
     "a": "Hadži",
     "wrong": [
      "Efendija",
      "Aga",
      "Kir"
     ],
-    "note": "Hadži-titulu u filmu nosi i Manulaćev otac, hadži Jordan.",
+    "note": "Hadži-titulu nosi i Manulaćev otac, hadži Jordan.",
+    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+   },
+   {
+    "level": 4,
+    "q": "Kako se zove kafanska pevačica koja peva i igra Manetu u kafani?",
+    "a": "Ajša",
+    "wrong": [
+     "Kalina",
+     "Nikoleta",
+     "Paraskeva"
+    ],
+    "note": "Ajšu igra Bilja Krstić, koja je radila i muziku za film.",
+    "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4296265-ovde-je-nastala-cuvena-pesma-puce-puska-u-ovoj-kultnoj-kafani-je-legendarna-scena-iz-zone-zamfirove"
+   },
+   {
+    "level": 4,
+    "q": "Pored staleža, zbog čega hadži Zamfir ne želi Maneta za zeta?",
+    "a": "Zbog kafanskog života",
+    "wrong": [
+     "Zbog dugova",
+     "Zbog vere",
+     "Zbog bolesti"
+    ],
+    "note": "Mane je bio poznat kao veseljak sklon kafani, muzici i ženama.",
+    "src": "https://www.filmfesthamburg.de/en/film-info/zona/"
+   },
+   {
+    "level": 4,
+    "q": "Kako se zove Zonina majka?",
+    "a": "Tašana",
+    "wrong": [
+     "Jevda",
+     "Persa",
+     "Kaliopa"
+    ],
+    "note": "Tašanu igra Milena Dravić, supruga Dragana Nikolića (hadži Zamfir).",
+    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+   },
+   {
+    "level": 4,
+    "q": "Kojom smicalicom Mane, iz osvete, upropasti Zonin ugled u čaršiji?",
+    "a": "Lažnom otmicom",
+    "wrong": [
+     "Lažnim ljubavnim pismom",
+     "Rugalicom u novinama",
+     "Lažnom veridbom"
+    ],
+    "note": "Varoš poveruje da je Zona pobegla s Manetom, a tetka Doka mu pomaže u planu.",
+    "src": "https://www.fcs.rs/filmovi/zona-zamfirova/"
+   },
+   {
+    "level": 4,
+    "q": "Koji drugi Sremčev roman je Šotra ekranizovao 2005. godine?",
+    "a": "Ivkova slava",
+    "wrong": [
+     "Pop Ćira i pop Spira",
+     "Vukadin",
+     "Limunacija na selu"
+    ],
+    "note": "„Ivkova slava” je takođe smeštena u Niš i snimana u istoj pirotskoj kući.",
+    "src": "https://www.kurir.rs/vesti/specijal/4208028/lista-najgledanijih-domacih-filmova"
+   },
+   {
+    "level": 5,
+    "q": "Koju pesmu iz filma peva Bilja Krstić, kafanska pevačica Ajša?",
+    "a": "Puče puška",
+    "wrong": [
+     "Šano dušo",
+     "Ruse kose curo imaš",
+     "Đurđevdan"
+    ],
+    "note": "Bilja Krstić u ulozi Ajše peva i igra Manetu u kafani.",
+    "src": "https://www.b92.net/putovanja/aktuelno/aktuelno/217050/ovde-zivi-duh-juznjaka-zavirite-u-sobe-gde-su-nastale-cuvene-scene-i-koje-cuvaju-srpsku-istoriju-foto/vest"
+   },
+   {
+    "level": 5,
+    "q": "Kompozitor muzike, Nenad Milosavljević, frontmen je koje rok grupe?",
+    "a": "Galija",
+    "wrong": [
+     "Riblja čorba",
+     "Smak",
+     "Bajaga i instruktori"
+    ],
+    "note": "Neša Galija je komponovao muziku i za nastavak „Vrati se Zone”.",
+    "src": "https://sr.wikipedia.org/sr-el/Nenad_Milosavljević"
+   },
+   {
+    "level": 5,
+    "q": "Kako se zove Manetova majka?",
+    "a": "Jevda",
+    "wrong": [
+     "Tašana",
+     "Persa",
+     "Uranija"
+    ],
+    "note": "Mane je odrastao uz majku, izučio zanat i otvorio svoju radnju.",
     "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
    },
    {
     "level": 5,
-    "q": "Koji glumac igra Pericu?",
-    "a": "Nikola Đuričko",
+    "q": "Dovršite repliku tetka Doke: „Ako treba da se tepamo, …”",
+    "a": "pa će se tepamo",
     "wrong": [
-     "Nikola Kojo",
-     "Sergej Trifunović",
-     "Milan Vasić"
+     "ćemo se i pomirimo",
+     "neka se tepamo",
+     "ajde da se tepamo"
     ],
-    "note": "Manetovi drugari Pote i Kote igraju Vladimir Crvenković i Aleksandar Mihailović.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    "note": "Doka je lik čije se replike i danas svakodnevno citiraju.",
+    "src": "https://glossy.espreso.co.rs/zabava/film/231412/5-citata-radmile-zivkovic-iz-zone-zamfirove"
    },
    {
     "level": 5,
-    "q": "Koja glumica igra sluškinju Vasku?",
-    "a": "Sloboda Mićalović",
+    "q": "U kom gradu se nalazi kuća u kojoj je snimljen dom hadži Zamfira?",
+    "a": "U Pirotu",
     "wrong": [
-     "Tamara Dragičević",
-     "Nataša Tapušković",
-     "Jelena Đokić"
+     "U Nišu",
+     "U Leskovcu",
+     "U Zaječaru"
     ],
-    "note": "Sloboda Mićalović je kasnije tri puta proglašavana za glumački par godine po izboru čitalaca Novosti.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-   },
-   {
-    "level": 5,
-    "q": "Koji glumac igra Manulaća?",
-    "a": "Nebojša Ilić",
-    "wrong": [
-     "Gordan Kičić",
-     "Boris Milivojević",
-     "Bojan Dimitrijević"
-    ],
-    "note": "Manulać je sin hadži Jordana i Perse.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-   },
-   {
-    "level": 6,
-    "q": "Ko je napisao scenario za film?",
-    "a": "Zdravko Šotra",
-    "wrong": [
-     "Dušan Kovačević",
-     "Siniša Kovačević",
-     "Ivana Mitić"
-    ],
-    "note": "Šotra je bio i reditelj i scenarista, po Sremčevom delu.",
+    "note": "Kuća je podignuta 1848. i danas je Muzej Ponišavlja.",
     "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
    },
    {
     "level": 6,
-    "q": "Koji muzičar, frontmen grupe „Galija”, komponovao je muziku za film?",
-    "a": "Nenad Milosavljević",
+    "q": "Dovršite čuvenu pretnju tetka Doke: „Sag ćeš da izedeš golem …”",
+    "a": "ćutek",
     "wrong": [
-     "Goran Bregović",
-     "Zoran Simjanović",
-     "Vojislav Aralica"
+     "kotek",
+     "lebac",
+     "batak"
     ],
-    "note": "Neša Galija je rodom iz Niša i komponovao je muziku i za nastavak iz 2017.",
-    "src": "https://sr.wikipedia.org/sr-el/Nenad_Milosavljević"
+    "note": "Izraz se koristi na jugoistoku Srbije i znači „dobićeš batine”.",
+    "src": "https://citymagazine.danas.rs/scena/flesbek/recenica-iz-zone-zamfirove-koju-svi-pamtimo-i-danas-evo-sta-zapravo-znaci/"
    },
    {
     "level": 6,
-    "q": "Koja glumica igra Jevdu, Manetovu majku?",
-    "a": "Svetlana Bojković",
+    "q": "Kakav pogrdni nadimak Zona dobija u čaršiji posle Manetove osvete?",
+    "a": "Pobegulja",
     "wrong": [
-     "Ljiljana Blagojević",
-     "Gorica Popović",
-     "Branka Petrić"
+     "Usedelica",
+     "Ćaćina maza",
+     "Gordelija"
     ],
-    "note": "U filmu nastupa veliki broj proslavljenih glumica starije generacije.",
+    "note": "Čaršija veruje da je Zona pobegla od kuće sa Manetom.",
+    "src": "https://www.b92.net/putovanja/aktuelno/aktuelno/217050/ovde-zivi-duh-juznjaka-zavirite-u-sobe-gde-su-nastale-cuvene-scene-i-koje-cuvaju-srpsku-istoriju-foto/vest"
+   },
+   {
+    "level": 6,
+    "q": "Kako se zove Manulaćev otac?",
+    "a": "Hadži Jordan",
+    "wrong": [
+     "Hadži Toma",
+     "Hadži Stojan",
+     "Hadži Petar"
+    ],
+    "note": "Igra ga Branimir Brstina, a njegovu ženu Persu Danica Maksimović.",
+    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+   },
+   {
+    "level": 6,
+    "q": "Kako se naziva bogati, gazdinski sloj starog Niša kome pripada hadži Zamfir?",
+    "a": "Čorbadžije",
+    "wrong": [
+     "Spahije",
+     "Begovi",
+     "Kmetovi"
+    ],
+    "note": "Brak čorbadžijske ćerke sa zanatlijom smatrao se nepoželjnim.",
+    "src": "https://sr.wikipedia.org/wiki/Зона_Замфирова"
+   },
+   {
+    "level": 6,
+    "q": "U kakvom kupatilu se Zona kupa sa drugaricama u jednoj od najpoznatijih scena filma?",
+    "a": "U amamu",
+    "wrong": [
+     "U reci Nišavi",
+     "U banjskom bazenu",
+     "U koritu u avliji"
+    ],
+    "note": "Amam je tursko javno kupatilo; scena je proslavila amam u kome je snimana.",
+    "src": "https://sokobanjanadlanu.rs/zona-zamfirova-i-sokobanja/"
+   },
+   {
+    "level": 7,
+    "q": "Tetka Doka poručuje Zamfirovima: „More, ti slizaš niz merdevine, a moj ___ se tek kači!” Kako ona od milja zove Maneta?",
+    "a": "Mančo",
+    "wrong": [
+     "Manulać",
+     "Manojle",
+     "Mančić"
+    ],
+    "note": "Doka time kaže da Zamfirova kuća propada, a Mane se tek uspinje.",
+    "src": "https://glossy.espreso.co.rs/zabava/film/231412/5-citata-radmile-zivkovic-iz-zone-zamfirove"
+   },
+   {
+    "level": 7,
+    "q": "Koja glumica je bila Šotrin drugi izbor za ulogu Zone, pa je umesto toga dobila ulogu sluškinje Vaske?",
+    "a": "Sloboda Mićalović",
+    "wrong": [
+     "Nataša Tapušković",
+     "Tamara Dragičević",
+     "Ana Franić"
+    ],
+    "note": "Ona kaže da je Vojin Ćetković, njen kasniji suprug, predložio Katarinu Radivojević.",
+    "src": "https://www.kurir.rs/zabava/kultura/3895193/zona-zamfirova-tajna"
+   },
+   {
+    "level": 7,
+    "q": "Koja devojka, i dalje zaljubljena u Maneta, remeti brak Zone i Maneta u nastavku iz 2017?",
+    "a": "Kalina",
+    "wrong": [
+     "Vaska",
+     "Ajša",
+     "Nikoleta"
+    ],
+    "note": "Kalina se pojavljuje i u prvom filmu, gde je igra Marija Vicković.",
+    "src": "https://sr.wikipedia.org/sr-el/Vrati_se_Zone"
+   },
+   {
+    "level": 7,
+    "q": "Kojim instrumentom svira lik po imenu Francišek?",
+    "a": "Trubom",
+    "wrong": [
+     "Violinom",
+     "Harmonikom",
+     "Klarinetom"
+    ],
+    "note": "Trubača Franciška igra Predrag Ejdus.",
     "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
    },
    {
     "level": 7,
-    "q": "Koja pevačica igra pevačicu Ajšu?",
-    "a": "Bilja Krstić",
-    "wrong": [
-     "Vesna Zmijanac",
-     "Merima Njegomir",
-     "Ljiljana Petrović"
-    ],
-    "note": "Engleska Vikipedija Bilju Krstić navodi i kao koautorku muzike za film.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-   },
-   {
-    "level": 7,
-    "q": "Pored Niša i Pirota, u kom banjskom mestu je sniman film?",
+    "q": "U kom banjskom mestu je snimljena scena u amamu?",
     "a": "U Sokobanji",
     "wrong": [
      "U Niškoj Banji",
      "U Vrnjačkoj Banji",
      "U Prolom Banji"
     ],
-    "note": "Film je sniman od 18. juna do 22. jula 2002. godine.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-   },
-   {
-    "level": 7,
-    "q": "Otprilike koliko gledalaca je videlo film u bioskopima Srbije?",
-    "a": "Više od milion (oko 1,1–1,2 miliona)",
-    "wrong": [
-     "Oko 300.000",
-     "Oko 600.000",
-     "Oko 2,5 miliona"
-    ],
-    "note": "Srpska Vikipedija navodi tačno 1.082.052 gledalaca — smatra se najgledanijim srpskim filmom.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    "note": "Meštani i danas pričaju da se u njihovom amamu „kupala Zona”.",
+    "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4300445-pronasli-smo-grob-zone-zamfirove-i-kucu-gde-je-sniman-film-ovako-se-stvarno-zvala-prica-krije-veliku-tajnu"
    },
    {
     "level": 8,
-    "q": "Koji glumac igra pisca Stevana Sremca, koji se pojavljuje kao lik u filmu?",
-    "a": "Tihomir Stanić",
+    "q": "Koji niški lokalitet je preuređen tako da glumi celu staru nišku čaršiju?",
+    "a": "Niška tvrđava",
     "wrong": [
-     "Lazar Ristovski",
-     "Žarko Laušević",
-     "Dragan Mićanović"
+     "Ćele-kula",
+     "Medijana",
+     "Bubanj"
     ],
-    "note": "Sremac je autor dela po kome je film snimljen, pa ga reditelj uvodi i u priču.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    "note": "Film je sniman od 18. juna do 22. jula 2002. u Nišu, Pirotu i Sokobanji.",
+    "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4300445-pronasli-smo-grob-zone-zamfirove-i-kucu-gde-je-sniman-film-ovako-se-stvarno-zvala-prica-krije-veliku-tajnu"
    },
    {
     "level": 8,
-    "q": "Koji glumac igra trubača Franciška?",
-    "a": "Predrag Ejdus",
+    "q": "Sa kojim svojim orkestrom je Bilja Krstić radila na muzici za film?",
+    "a": "Bistrik",
     "wrong": [
-     "Svetozar Cvetković",
-     "Bora Todorović",
-     "Petar Kralj"
+     "Biseri",
+     "Južni vetar",
+     "Izvor"
     ],
-    "note": "U filmu se pojavljuje i Bata Paskaljević kao fenjerdžija.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    "note": "Pesme iz filma ušle su na njen album „Zapisi” iz 2003.",
+    "src": "https://en.wikipedia.org/wiki/Bilja_Krsti%C4%87"
    },
    {
     "level": 8,
-    "q": "Ko je producent filma?",
-    "a": "Miroslav Mitić",
-    "wrong": [
-     "Lazar Ristovski",
-     "Milko Josifov",
-     "Goran Bjelogrlić"
-    ],
-    "note": "Film su proizveli Dream Company i RTS; Mitić je kasnije sa Ivanom Mitić napisao i nastavak.",
-    "src": "https://www.filmfesthamburg.de/en/film-info/zona/"
-   },
-   {
-    "level": 9,
-    "q": "Ko je direktor fotografije filma?",
-    "a": "Veselko Krčmar",
-    "wrong": [
-     "Radoslav Vladić",
-     "Milorad Glušica",
-     "Aleksandar Petković"
-    ],
-    "note": "Film je sniman u formatu 16:9, uz posebnu 4:3 verziju za televiziju.",
-    "src": "https://www.filmfesthamburg.de/en/film-info/zona/"
-   },
-   {
-    "level": 9,
-    "q": "Ko je montirao film?",
-    "a": "Petar Putniković",
-    "wrong": [
-     "Branka Čeperac",
-     "Andrija Zafranović",
-     "Marko Glušac"
-    ],
-    "note": "Scenograf filma bio je Miodrag Nikolić.",
-    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-   },
-   {
-    "level": 9,
-    "q": "Kuća hadži Zamfira snimana je u zgradi današnjeg Muzeja Ponišavlja u Pirotu. Kako se ta kuća popularno zove?",
-    "a": "Konak Malog Riste",
-    "wrong": [
-     "Konak kneginje Ljubice",
-     "Konak Hadži-Prodana",
-     "Kuća Bore Stankovića"
-    ],
-    "note": "Kuću je 1848. podigao pirotski trgovac Hrista Jovanović; tu je 2005. snimana i „Ivkova slava”.",
-    "src": "https://vreme.com/kultura/izvolite-u-konak-malog-riste"
-   },
-   {
-    "level": 10,
-    "q": "Koju nagradu po izboru čitalaca TV Novosti su 2003. dobili Katarina Radivojević i Vojin Ćetković za ovaj film?",
+    "q": "Koju nagradu po izboru čitalaca TV Novosti su 2003. dobili glumci koji igraju Zonu i Maneta?",
     "a": "Glumački par godine",
     "wrong": [
      "Zlatna arena",
      "Car Konstantin",
      "Statueta Joakim Vujić"
     ],
-    "note": "Nagrada je uručena na 38. Filmskim susretima u Nišu; Ćetković je ovu nagradu osvojio tri puta.",
-    "src": "https://www.novosti.rs/scena/poznati/920927/olja-levic-luka-raco-omiljeni-glumacki-par-novosti-dodelom-zlatne-antene-nastavljaju-tradiciju-dugu-cetiri-decenije"
+    "note": "Nagrada je uručena na 38. Filmskim susretima u Nišu.",
+    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+   },
+   {
+    "level": 8,
+    "q": "Koji glumac igra Maneta u nastavku filma iz 2017. godine?",
+    "a": "Milan Vasić",
+    "wrong": [
+     "Miloš Biković",
+     "Vučić Perović",
+     "Nikola Rakočević"
+    ],
+    "note": "Zonu u nastavku igra Brankica Sebastijanović.",
+    "src": "https://sr.wikipedia.org/sr-el/Vrati_se_Zone"
+   },
+   {
+    "level": 8,
+    "q": "U filmu se kao lik pojavljuje i sam pisac Stevan Sremac. Koji glumac ga igra?",
+    "a": "Tihomir Stanić",
+    "wrong": [
+     "Lazar Ristovski",
+     "Žarko Laušević",
+     "Dragan Mićanović"
+    ],
+    "note": "Sremac je autor romana po kome je film snimljen, pa ga Šotra uvodi i u priču.",
+    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+   },
+   {
+    "level": 9,
+    "q": "Koji glumac je, prema Šotrinim rečima, „potegao svoje veze” i pronašao novac za snimanje filma?",
+    "a": "Dragan Nikolić",
+    "wrong": [
+     "Lazar Ristovski",
+     "Ljubiša Samardžić",
+     "Petar Kralj"
+    ],
+    "note": "Šotra je rekao: „Bez Gage ne bi bilo ni ‘Zone’”, a Gaga je sam izabrao ulogu hadži Zamfira.",
+    "src": "https://www.kurir.rs/vesti/specijal/4208028/lista-najgledanijih-domacih-filmova"
+   },
+   {
+    "level": 9,
+    "q": "Pirotska kuća u kojoj je sniman Zamfirov dom (danas Muzej Ponišavlja) popularno se zove konak koga?",
+    "a": "Malog Riste",
+    "wrong": [
+     "Kneginje Ljubice",
+     "Hadži-Prodana",
+     "Bore Stankovića"
+    ],
+    "note": "Kuću je 1848. podigao trgovac Hrista Jovanović zvani Mali Rista.",
+    "src": "https://www.b92.net/putovanja/aktuelno/aktuelno/217050/ovde-zivi-duh-juznjaka-zavirite-u-sobe-gde-su-nastale-cuvene-scene-i-koje-cuvaju-srpsku-istoriju-foto/vest"
+   },
+   {
+    "level": 9,
+    "q": "Glumac koji igra Maneta je oko 10 dana vežbao tešku narodnu igru. Kako je ta igra na kraju snimljena?",
+    "a": "Samo od grudi naviše",
+    "wrong": [
+     "Sa dublerom",
+     "Samo u totalu iz daljine",
+     "Izbačena je iz filma"
+    ],
+    "note": "Ćetković je to otkrio tek kada je pogledao snimak.",
+    "src": "https://klasik.hr/film/srpski-romeo-i-julija-najgledaniji-srpski-film-zona-zamfirova-na-klasiku"
+   },
+   {
+    "level": 9,
+    "q": "Na kom filmskom festivalu u Crnoj Gori je muzika iz filma nagrađena kao najbolja filmska muzika?",
+    "a": "U Herceg Novom",
+    "wrong": [
+     "U Budvi",
+     "U Kotoru",
+     "U Baru"
+    ],
+    "note": "Iste 2003. muzika je nagrađena i na festivalu u Valensiji.",
+    "src": "https://sr.wikipedia.org/sr-el/Bilja_Krstić"
+   },
+   {
+    "level": 9,
+    "q": "Kojim zanatom se bavi sporedni lik Gmitrać?",
+    "a": "Grnčar",
+    "wrong": [
+     "Kovač",
+     "Sarač",
+     "Bačvar"
+    ],
+    "note": "Film je pun likova iz niških esnafa, od kujundžija do fenjerdžije.",
+    "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
    },
    {
     "level": 10,
@@ -4372,22 +4816,58 @@ window.QUIZ_DATA = [
     "wrong": [
      "Niška muzika",
      "Zamfirova muzika",
-     "Kujundžijina muzika"
+     "Dokina muzika"
     ],
-    "note": "Film obiluje južnjačkom starogradskom muzikom.",
+    "note": "Svaki od dva diska ima po 19 numera južnjačke starogradske muzike.",
     "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
    },
    {
     "level": 10,
-    "q": "Kog datuma je film premijerno prikazan u Beogradu?",
-    "a": "31. oktobra 2002.",
+    "q": "U kojoj beogradskoj dvorani je 31. oktobra 2002. održana premijera filma?",
+    "a": "U Sava centru",
     "wrong": [
-     "15. septembra 2002.",
-     "29. novembra 2002.",
-     "7. januara 2003."
+     "U Domu sindikata",
+     "U Kolarcu",
+     "U Areni"
     ],
-    "note": "Premijera je održana u Sava centru; DVD je izašao 1. oktobra 2003.",
+    "note": "Snimak premijere u Sava centru našao se među dodacima na DVD izdanju.",
     "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+   },
+   {
+    "level": 10,
+    "q": "Na kom nemačkom filmskom festivalu je film prikazan 2003. pod kraćim naslovom „Zona”?",
+    "a": "U Hamburgu",
+    "wrong": [
+     "U Berlinu",
+     "U Minhenu",
+     "U Oberhauzenu"
+    ],
+    "note": "Prikazan je u programu „eurovisuell” Filmfesta Hamburg.",
+    "src": "https://www.filmfesthamburg.de/en/film-info/zona/"
+   },
+   {
+    "level": 10,
+    "q": "Prema priči koju je Nušić iz Prištine preneo Sremcu, kako se zvala prava devojka koja je bila uzor za Zonu?",
+    "a": "Jevrosima",
+    "wrong": [
+     "Stojanka",
+     "Paraskeva",
+     "Stamenka"
+    ],
+    "note": "Bila je ćerka čorbadžije Zamfira Kijametovića; postoji i druga, niška verzija priče.",
+    "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4300445-pronasli-smo-grob-zone-zamfirove-i-kucu-gde-je-sniman-film-ovako-se-stvarno-zvala-prica-krije-veliku-tajnu"
+   },
+   {
+    "level": 10,
+    "q": "U kom španskom gradu je muzika iz filma 2003. osvojila prvu nagradu za najbolju muziku?",
+    "a": "U Valensiji",
+    "wrong": [
+     "U Barseloni",
+     "U San Sebastijanu",
+     "U Sevilji"
+    ],
+    "note": "Nagrada je dodeljena na festivalu Mostra de València.",
+    "src": "https://en.wikipedia.org/wiki/Bilja_Krsti%C4%87"
    }
   ]
  }

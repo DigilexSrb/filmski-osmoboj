@@ -3,35 +3,71 @@
   "title": "Zona Zamfirova",
   "year": 2002,
   "director": "Zdravko Šotra",
-  "blurb": "Romantična komedija po delu Stevana Sremca o ljubavi bogate čorbadžijske ćerke Zone i kujundžije Maneta u Nišu krajem 19. veka.",
+  "blurb": "Romantična komedija po romanu Stevana Sremca o ljubavi bogate čorbadžijske ćerke Zone i kujundžije Maneta u Nišu krajem 19. veka.",
   "questions": [
     {
       "level": 1,
-      "q": "Ko je režirao film „Zona Zamfirova” iz 2002. godine?",
-      "a": "Zdravko Šotra",
+      "q": "U kom gradu se odvija radnja filma?",
+      "a": "U Nišu",
       "wrong": [
-        "Srđan Dragojević",
-        "Emir Kusturica",
-        "Dragan Bjelogrlić"
+        "U Pirotu",
+        "U Leskovcu",
+        "U Vranju"
       ],
-      "note": "Šotra je kasnije snimio i „Ivkovu slavu” (2005), još jednu Sremčevu priču iz Niša.",
+      "note": "Radnja je smeštena u Niš krajem 19. veka, a likovi govore niškim govorom.",
+      "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+    },
+    {
+      "level": 1,
+      "q": "Kojim zanatom se bavi Mane?",
+      "a": "Kujundžija (zlatar)",
+      "wrong": [
+        "Abadžija (krojač)",
+        "Kazandžija (kotlar)",
+        "Ćurčija (krznar)"
+      ],
+      "note": "Mane ima svoju radionicu i šegrte, ali nije iz bogate kuće kao Zona.",
       "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
     },
     {
       "level": 1,
-      "q": "Koja glumica igra naslovnu ulogu, Zonu Zamfirovu?",
+      "q": "Po romanu kog pisca je snimljen film?",
+      "a": "Stevan Sremac",
+      "wrong": [
+        "Borisav Stanković",
+        "Branislav Nušić",
+        "Janko Veselinović"
+      ],
+      "note": "Šotra je 2005. ekranizovao i Sremčevu „Ivkovu slavu”.",
+      "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+    },
+    {
+      "level": 1,
+      "q": "Kojim događajem se film završava?",
+      "a": "Svadbom Zone i Maneta",
+      "wrong": [
+        "Zoninim odlaskom u manastir",
+        "Manetovim odlaskom u rat",
+        "Zoninom udajom za Manulaća"
+      ],
+      "note": "Mane dobija Zamfirov blagoslov, a o velikoj svadbi priča cela varoš.",
+      "src": "https://sinemanija.com/zona-zamfirova/"
+    },
+    {
+      "level": 1,
+      "q": "Koja glumica igra naslovnu ulogu, Zonu?",
       "a": "Katarina Radivojević",
       "wrong": [
         "Nataša Ninković",
         "Branka Katić",
         "Jelena Đokić"
       ],
-      "note": "Radivojević je u vreme snimanja bila gotovo nepoznata glumica, a film ju je proslavio.",
+      "note": "Šotra se dvoumio između nje i Slobode Mićalović.",
       "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
     },
     {
-      "level": 1,
-      "q": "Koji glumac igra Maneta, Zoninog izabranika?",
+      "level": 2,
+      "q": "Koji glumac igra Maneta?",
       "a": "Vojin Ćetković",
       "wrong": [
         "Ivan Bosiljčić",
@@ -43,38 +79,74 @@
     },
     {
       "level": 2,
-      "q": "U kom gradu se odvija radnja filma?",
-      "a": "U Nišu",
+      "q": "Ko je režirao film?",
+      "a": "Zdravko Šotra",
       "wrong": [
-        "U Pirotu",
-        "U Leskovcu",
-        "U Vranju"
+        "Srđan Dragojević",
+        "Emir Kusturica",
+        "Dragan Bjelogrlić"
       ],
-      "note": "Radnja je smeštena u Niš krajem 19. veka, a likovi govore niškim (torlačkim) govorom.",
-      "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+      "note": "Šotra je napisao i scenario; roman je za televiziju adaptirao više od 30 godina ranije.",
+      "src": "https://www.fcs.rs/filmovi/zona-zamfirova/"
     },
     {
       "level": 2,
-      "q": "Po delu kog pisca je snimljen film?",
-      "a": "Stevan Sremac",
+      "q": "Kako se zove provodadžika, „tetka”, koja odlazi da prosi Zonu za Maneta?",
+      "a": "Doka",
       "wrong": [
-        "Borisav Stanković",
-        "Branislav Nušić",
-        "Janko Veselinović"
+        "Taske",
+        "Kaliopa",
+        "Persa"
       ],
-      "note": "Sremac se u filmu pojavljuje i kao lik — igra ga Tihomir Stanić.",
-      "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+      "note": "Prosidba je odbijena, a Mane to doživljava kao tešku uvredu.",
+      "src": "https://www.fcs.rs/filmovi/zona-zamfirova/"
     },
     {
       "level": 2,
-      "q": "Kojim zanatom se bavi Mane?",
-      "a": "Kujundžija (zlatar)",
+      "q": "Od koga je Niš tek oslobođen u vreme kada se odvija radnja filma?",
+      "a": "Od Turaka",
       "wrong": [
-        "Abadžija (krojač)",
-        "Kazandžija (kotlar)",
-        "Kalajdžija"
+        "Od Austrijanaca",
+        "Od Bugara",
+        "Od Mađara"
       ],
-      "note": "Mane je dobar majstor, ali nije iz bogate porodice kao Zona.",
+      "note": "Varoš tek počinje da prihvata evropske običaje, ali je još puna turskih reči i navika.",
+      "src": "https://www.fcs.rs/filmovi/zona-zamfirova/"
+    },
+    {
+      "level": 2,
+      "q": "Koji rekord film drži u bioskopima Srbije?",
+      "a": "Najgledaniji srpski film",
+      "wrong": [
+        "Najskuplji srpski film",
+        "Najduži srpski film",
+        "Film sa najviše nagrada"
+      ],
+      "note": "Prema Filmskom centru Srbije, videlo ga je 1.080.857 gledalaca.",
+      "src": "https://www.kurir.rs/vesti/specijal/4208028/lista-najgledanijih-domacih-filmova"
+    },
+    {
+      "level": 3,
+      "q": "Kako se zove razmaženi sin bogate porodice koga Zonini roditelji vide kao boljeg mladoženju od Maneta?",
+      "a": "Manulać",
+      "wrong": [
+        "Perica",
+        "Pote",
+        "Kote"
+      ],
+      "note": "Manulać je beznadežno zaljubljen u Zonu; otac mu je hadži Jordan.",
+      "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
+    },
+    {
+      "level": 3,
+      "q": "Kako se zove Zonina verna sluškinja i drugarica?",
+      "a": "Vaska",
+      "wrong": [
+        "Kalina",
+        "Gena",
+        "Uranija"
+      ],
+      "note": "Vaska prenosi poruke između Zone i Maneta.",
       "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
     },
     {
@@ -86,260 +158,392 @@
         "Ljubiša Samardžić",
         "Petar Kralj"
       ],
-      "note": "Zamfir ne želi Maneta za zeta jer je zanatlija sklon veselom noćnom životu.",
+      "note": "Bila je to jedna od poslednjih velikih filmskih uloga Dragana Nikolića.",
       "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
     },
     {
       "level": 3,
-      "q": "Koja glumica igra Zoninu majku Tašanu?",
-      "a": "Milena Dravić",
+      "q": "Kako se zove nastavak filma iz 2017. godine?",
+      "a": "Vrati se Zone",
       "wrong": [
-        "Olivera Marković",
-        "Mira Banjac",
-        "Neda Arnerić"
+        "Zona se udaje",
+        "Manetova osveta",
+        "Zona u Beogradu"
       ],
-      "note": "Tašana i hadži Zamfir žele za Zonu bogatijeg mladoženju od Maneta.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+      "note": "Pun naslov je „Zona Zamfirova 2: Vrati se, Zone”, a režirao ga je Jug Radivojević.",
+      "src": "https://sr.wikipedia.org/sr-el/Vrati_se_Zone"
     },
     {
       "level": 3,
-      "q": "Kako se zove provodadžika, „tetka“, koja odlazi da prosi Zonu za Maneta?",
-      "a": "Doka",
-      "wrong": [
-        "Taske",
-        "Kaliopa",
-        "Persa"
-      ],
-      "note": "Prosidba je odbijena, što pokreće Manetov plan da ipak dobije Zonu.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-    },
-    {
-      "level": 4,
-      "q": "Kako se zove sin bogate porodice koga Zonini roditelji vide kao boljeg mladoženju od Maneta?",
-      "a": "Manulać",
-      "wrong": [
-        "Perica",
-        "Pote",
-        "Kote"
-      ],
-      "note": "Manulaća igra Nebojša Ilić, a njegovog oca hadži Jordana Branimir Brstina.",
-      "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
-    },
-    {
-      "level": 4,
-      "q": "Koja glumica igra tetka Doku?",
-      "a": "Radmila Živković",
-      "wrong": [
-        "Mirjana Karanović",
-        "Seka Sablić",
-        "Mira Banjac"
-      ],
-      "note": "Doka je Manetova tetka i provodadžika.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-    },
-    {
-      "level": 4,
-      "q": "Koju titulu, koja označava čoveka koji je hodočastio, nosi Zonin otac Zamfir?",
+      "q": "Koju titulu, koja označava čoveka koji je hodočastio u Jerusalim, nosi Zonin otac Zamfir?",
       "a": "Hadži",
       "wrong": [
         "Efendija",
         "Aga",
         "Kir"
       ],
-      "note": "Hadži-titulu u filmu nosi i Manulaćev otac, hadži Jordan.",
+      "note": "Hadži-titulu nosi i Manulaćev otac, hadži Jordan.",
+      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    },
+    {
+      "level": 4,
+      "q": "Kako se zove kafanska pevačica koja peva i igra Manetu u kafani?",
+      "a": "Ajša",
+      "wrong": [
+        "Kalina",
+        "Nikoleta",
+        "Paraskeva"
+      ],
+      "note": "Ajšu igra Bilja Krstić, koja je radila i muziku za film.",
+      "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4296265-ovde-je-nastala-cuvena-pesma-puce-puska-u-ovoj-kultnoj-kafani-je-legendarna-scena-iz-zone-zamfirove"
+    },
+    {
+      "level": 4,
+      "q": "Pored staleža, zbog čega hadži Zamfir ne želi Maneta za zeta?",
+      "a": "Zbog kafanskog života",
+      "wrong": [
+        "Zbog dugova",
+        "Zbog vere",
+        "Zbog bolesti"
+      ],
+      "note": "Mane je bio poznat kao veseljak sklon kafani, muzici i ženama.",
+      "src": "https://www.filmfesthamburg.de/en/film-info/zona/"
+    },
+    {
+      "level": 4,
+      "q": "Kako se zove Zonina majka?",
+      "a": "Tašana",
+      "wrong": [
+        "Jevda",
+        "Persa",
+        "Kaliopa"
+      ],
+      "note": "Tašanu igra Milena Dravić, supruga Dragana Nikolića (hadži Zamfir).",
+      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    },
+    {
+      "level": 4,
+      "q": "Kojom smicalicom Mane, iz osvete, upropasti Zonin ugled u čaršiji?",
+      "a": "Lažnom otmicom",
+      "wrong": [
+        "Lažnim ljubavnim pismom",
+        "Rugalicom u novinama",
+        "Lažnom veridbom"
+      ],
+      "note": "Varoš poveruje da je Zona pobegla s Manetom, a tetka Doka mu pomaže u planu.",
+      "src": "https://www.fcs.rs/filmovi/zona-zamfirova/"
+    },
+    {
+      "level": 4,
+      "q": "Koji drugi Sremčev roman je Šotra ekranizovao 2005. godine?",
+      "a": "Ivkova slava",
+      "wrong": [
+        "Pop Ćira i pop Spira",
+        "Vukadin",
+        "Limunacija na selu"
+      ],
+      "note": "„Ivkova slava” je takođe smeštena u Niš i snimana u istoj pirotskoj kući.",
+      "src": "https://www.kurir.rs/vesti/specijal/4208028/lista-najgledanijih-domacih-filmova"
+    },
+    {
+      "level": 5,
+      "q": "Koju pesmu iz filma peva Bilja Krstić, kafanska pevačica Ajša?",
+      "a": "Puče puška",
+      "wrong": [
+        "Šano dušo",
+        "Ruse kose curo imaš",
+        "Đurđevdan"
+      ],
+      "note": "Bilja Krstić u ulozi Ajše peva i igra Manetu u kafani.",
+      "src": "https://www.b92.net/putovanja/aktuelno/aktuelno/217050/ovde-zivi-duh-juznjaka-zavirite-u-sobe-gde-su-nastale-cuvene-scene-i-koje-cuvaju-srpsku-istoriju-foto/vest"
+    },
+    {
+      "level": 5,
+      "q": "Kompozitor muzike, Nenad Milosavljević, frontmen je koje rok grupe?",
+      "a": "Galija",
+      "wrong": [
+        "Riblja čorba",
+        "Smak",
+        "Bajaga i instruktori"
+      ],
+      "note": "Neša Galija je komponovao muziku i za nastavak „Vrati se Zone”.",
+      "src": "https://sr.wikipedia.org/sr-el/Nenad_Milosavljević"
+    },
+    {
+      "level": 5,
+      "q": "Kako se zove Manetova majka?",
+      "a": "Jevda",
+      "wrong": [
+        "Tašana",
+        "Persa",
+        "Uranija"
+      ],
+      "note": "Mane je odrastao uz majku, izučio zanat i otvorio svoju radnju.",
       "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
     },
     {
       "level": 5,
-      "q": "Koji glumac igra Pericu?",
-      "a": "Nikola Đuričko",
+      "q": "Dovršite repliku tetka Doke: „Ako treba da se tepamo, …”",
+      "a": "pa će se tepamo",
       "wrong": [
-        "Nikola Kojo",
-        "Sergej Trifunović",
-        "Milan Vasić"
+        "ćemo se i pomirimo",
+        "neka se tepamo",
+        "ajde da se tepamo"
       ],
-      "note": "Manetovi drugari Pote i Kote igraju Vladimir Crvenković i Aleksandar Mihailović.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+      "note": "Doka je lik čije se replike i danas svakodnevno citiraju.",
+      "src": "https://glossy.espreso.co.rs/zabava/film/231412/5-citata-radmile-zivkovic-iz-zone-zamfirove"
     },
     {
       "level": 5,
-      "q": "Koja glumica igra sluškinju Vasku?",
-      "a": "Sloboda Mićalović",
+      "q": "U kom gradu se nalazi kuća u kojoj je snimljen dom hadži Zamfira?",
+      "a": "U Pirotu",
       "wrong": [
-        "Tamara Dragičević",
-        "Nataša Tapušković",
-        "Jelena Đokić"
+        "U Nišu",
+        "U Leskovcu",
+        "U Zaječaru"
       ],
-      "note": "Sloboda Mićalović je kasnije tri puta proglašavana za glumački par godine po izboru čitalaca Novosti.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-    },
-    {
-      "level": 5,
-      "q": "Koji glumac igra Manulaća?",
-      "a": "Nebojša Ilić",
-      "wrong": [
-        "Gordan Kičić",
-        "Boris Milivojević",
-        "Bojan Dimitrijević"
-      ],
-      "note": "Manulać je sin hadži Jordana i Perse.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-    },
-    {
-      "level": 6,
-      "q": "Ko je napisao scenario za film?",
-      "a": "Zdravko Šotra",
-      "wrong": [
-        "Dušan Kovačević",
-        "Siniša Kovačević",
-        "Ivana Mitić"
-      ],
-      "note": "Šotra je bio i reditelj i scenarista, po Sremčevom delu.",
+      "note": "Kuća je podignuta 1848. i danas je Muzej Ponišavlja.",
       "src": "https://en.wikipedia.org/wiki/Zona_Zamfirova"
     },
     {
       "level": 6,
-      "q": "Koji muzičar, frontmen grupe „Galija”, komponovao je muziku za film?",
-      "a": "Nenad Milosavljević",
+      "q": "Dovršite čuvenu pretnju tetka Doke: „Sag ćeš da izedeš golem …”",
+      "a": "ćutek",
       "wrong": [
-        "Goran Bregović",
-        "Zoran Simjanović",
-        "Vojislav Aralica"
+        "kotek",
+        "lebac",
+        "batak"
       ],
-      "note": "Neša Galija je rodom iz Niša i komponovao je muziku i za nastavak iz 2017.",
-      "src": "https://sr.wikipedia.org/sr-el/Nenad_Milosavljević"
+      "note": "Izraz se koristi na jugoistoku Srbije i znači „dobićeš batine”.",
+      "src": "https://citymagazine.danas.rs/scena/flesbek/recenica-iz-zone-zamfirove-koju-svi-pamtimo-i-danas-evo-sta-zapravo-znaci/"
     },
     {
       "level": 6,
-      "q": "Koja glumica igra Jevdu, Manetovu majku?",
-      "a": "Svetlana Bojković",
+      "q": "Kakav pogrdni nadimak Zona dobija u čaršiji posle Manetove osvete?",
+      "a": "Pobegulja",
       "wrong": [
-        "Ljiljana Blagojević",
-        "Gorica Popović",
-        "Branka Petrić"
+        "Usedelica",
+        "Ćaćina maza",
+        "Gordelija"
       ],
-      "note": "U filmu nastupa veliki broj proslavljenih glumica starije generacije.",
+      "note": "Čaršija veruje da je Zona pobegla od kuće sa Manetom.",
+      "src": "https://www.b92.net/putovanja/aktuelno/aktuelno/217050/ovde-zivi-duh-juznjaka-zavirite-u-sobe-gde-su-nastale-cuvene-scene-i-koje-cuvaju-srpsku-istoriju-foto/vest"
+    },
+    {
+      "level": 6,
+      "q": "Kako se zove Manulaćev otac?",
+      "a": "Hadži Jordan",
+      "wrong": [
+        "Hadži Toma",
+        "Hadži Stojan",
+        "Hadži Petar"
+      ],
+      "note": "Igra ga Branimir Brstina, a njegovu ženu Persu Danica Maksimović.",
+      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    },
+    {
+      "level": 6,
+      "q": "Kako se naziva bogati, gazdinski sloj starog Niša kome pripada hadži Zamfir?",
+      "a": "Čorbadžije",
+      "wrong": [
+        "Spahije",
+        "Begovi",
+        "Kmetovi"
+      ],
+      "note": "Brak čorbadžijske ćerke sa zanatlijom smatrao se nepoželjnim.",
+      "src": "https://sr.wikipedia.org/wiki/Зона_Замфирова"
+    },
+    {
+      "level": 6,
+      "q": "U kakvom kupatilu se Zona kupa sa drugaricama u jednoj od najpoznatijih scena filma?",
+      "a": "U amamu",
+      "wrong": [
+        "U reci Nišavi",
+        "U banjskom bazenu",
+        "U koritu u avliji"
+      ],
+      "note": "Amam je tursko javno kupatilo; scena je proslavila amam u kome je snimana.",
+      "src": "https://sokobanjanadlanu.rs/zona-zamfirova-i-sokobanja/"
+    },
+    {
+      "level": 7,
+      "q": "Tetka Doka poručuje Zamfirovima: „More, ti slizaš niz merdevine, a moj ___ se tek kači!” Kako ona od milja zove Maneta?",
+      "a": "Mančo",
+      "wrong": [
+        "Manulać",
+        "Manojle",
+        "Mančić"
+      ],
+      "note": "Doka time kaže da Zamfirova kuća propada, a Mane se tek uspinje.",
+      "src": "https://glossy.espreso.co.rs/zabava/film/231412/5-citata-radmile-zivkovic-iz-zone-zamfirove"
+    },
+    {
+      "level": 7,
+      "q": "Koja glumica je bila Šotrin drugi izbor za ulogu Zone, pa je umesto toga dobila ulogu sluškinje Vaske?",
+      "a": "Sloboda Mićalović",
+      "wrong": [
+        "Nataša Tapušković",
+        "Tamara Dragičević",
+        "Ana Franić"
+      ],
+      "note": "Ona kaže da je Vojin Ćetković, njen kasniji suprug, predložio Katarinu Radivojević.",
+      "src": "https://www.kurir.rs/zabava/kultura/3895193/zona-zamfirova-tajna"
+    },
+    {
+      "level": 7,
+      "q": "Koja devojka, i dalje zaljubljena u Maneta, remeti brak Zone i Maneta u nastavku iz 2017?",
+      "a": "Kalina",
+      "wrong": [
+        "Vaska",
+        "Ajša",
+        "Nikoleta"
+      ],
+      "note": "Kalina se pojavljuje i u prvom filmu, gde je igra Marija Vicković.",
+      "src": "https://sr.wikipedia.org/sr-el/Vrati_se_Zone"
+    },
+    {
+      "level": 7,
+      "q": "Kojim instrumentom svira lik po imenu Francišek?",
+      "a": "Trubom",
+      "wrong": [
+        "Violinom",
+        "Harmonikom",
+        "Klarinetom"
+      ],
+      "note": "Trubača Franciška igra Predrag Ejdus.",
       "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
     },
     {
       "level": 7,
-      "q": "Koja pevačica igra pevačicu Ajšu?",
-      "a": "Bilja Krstić",
-      "wrong": [
-        "Vesna Zmijanac",
-        "Merima Njegomir",
-        "Ljiljana Petrović"
-      ],
-      "note": "Engleska Vikipedija Bilju Krstić navodi i kao koautorku muzike za film.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-    },
-    {
-      "level": 7,
-      "q": "Pored Niša i Pirota, u kom banjskom mestu je sniman film?",
+      "q": "U kom banjskom mestu je snimljena scena u amamu?",
       "a": "U Sokobanji",
       "wrong": [
         "U Niškoj Banji",
         "U Vrnjačkoj Banji",
         "U Prolom Banji"
       ],
-      "note": "Film je sniman od 18. juna do 22. jula 2002. godine.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-    },
-    {
-      "level": 7,
-      "q": "Otprilike koliko gledalaca je videlo film u bioskopima Srbije?",
-      "a": "Više od milion (oko 1,1–1,2 miliona)",
-      "wrong": [
-        "Oko 300.000",
-        "Oko 600.000",
-        "Oko 2,5 miliona"
-      ],
-      "note": "Srpska Vikipedija navodi tačno 1.082.052 gledalaca — smatra se najgledanijim srpskim filmom.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+      "note": "Meštani i danas pričaju da se u njihovom amamu „kupala Zona”.",
+      "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4300445-pronasli-smo-grob-zone-zamfirove-i-kucu-gde-je-sniman-film-ovako-se-stvarno-zvala-prica-krije-veliku-tajnu"
     },
     {
       "level": 8,
-      "q": "Koji glumac igra pisca Stevana Sremca, koji se pojavljuje kao lik u filmu?",
-      "a": "Tihomir Stanić",
+      "q": "Koji niški lokalitet je preuređen tako da glumi celu staru nišku čaršiju?",
+      "a": "Niška tvrđava",
       "wrong": [
-        "Lazar Ristovski",
-        "Žarko Laušević",
-        "Dragan Mićanović"
+        "Ćele-kula",
+        "Medijana",
+        "Bubanj"
       ],
-      "note": "Sremac je autor dela po kome je film snimljen, pa ga reditelj uvodi i u priču.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+      "note": "Film je sniman od 18. juna do 22. jula 2002. u Nišu, Pirotu i Sokobanji.",
+      "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4300445-pronasli-smo-grob-zone-zamfirove-i-kucu-gde-je-sniman-film-ovako-se-stvarno-zvala-prica-krije-veliku-tajnu"
     },
     {
       "level": 8,
-      "q": "Koji glumac igra trubača Franciška?",
-      "a": "Predrag Ejdus",
+      "q": "Sa kojim svojim orkestrom je Bilja Krstić radila na muzici za film?",
+      "a": "Bistrik",
       "wrong": [
-        "Svetozar Cvetković",
-        "Bora Todorović",
-        "Petar Kralj"
+        "Biseri",
+        "Južni vetar",
+        "Izvor"
       ],
-      "note": "U filmu se pojavljuje i Bata Paskaljević kao fenjerdžija.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+      "note": "Pesme iz filma ušle su na njen album „Zapisi” iz 2003.",
+      "src": "https://en.wikipedia.org/wiki/Bilja_Krsti%C4%87"
     },
     {
       "level": 8,
-      "q": "Ko je producent filma?",
-      "a": "Miroslav Mitić",
-      "wrong": [
-        "Lazar Ristovski",
-        "Milko Josifov",
-        "Goran Bjelogrlić"
-      ],
-      "note": "Film su proizveli Dream Company i RTS; Mitić je kasnije sa Ivanom Mitić napisao i nastavak.",
-      "src": "https://www.filmfesthamburg.de/en/film-info/zona/"
-    },
-    {
-      "level": 9,
-      "q": "Ko je direktor fotografije filma?",
-      "a": "Veselko Krčmar",
-      "wrong": [
-        "Radoslav Vladić",
-        "Milorad Glušica",
-        "Aleksandar Petković"
-      ],
-      "note": "Film je sniman u formatu 16:9, uz posebnu 4:3 verziju za televiziju.",
-      "src": "https://www.filmfesthamburg.de/en/film-info/zona/"
-    },
-    {
-      "level": 9,
-      "q": "Ko je montirao film?",
-      "a": "Petar Putniković",
-      "wrong": [
-        "Branka Čeperac",
-        "Andrija Zafranović",
-        "Marko Glušac"
-      ],
-      "note": "Scenograf filma bio je Miodrag Nikolić.",
-      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
-    },
-    {
-      "level": 9,
-      "q": "Kuća hadži Zamfira snimana je u zgradi današnjeg Muzeja Ponišavlja u Pirotu. Kako se ta kuća popularno zove?",
-      "a": "Konak Malog Riste",
-      "wrong": [
-        "Konak kneginje Ljubice",
-        "Konak Hadži-Prodana",
-        "Kuća Bore Stankovića"
-      ],
-      "note": "Kuću je 1848. podigao pirotski trgovac Hrista Jovanović; tu je 2005. snimana i „Ivkova slava”.",
-      "src": "https://vreme.com/kultura/izvolite-u-konak-malog-riste"
-    },
-    {
-      "level": 10,
-      "q": "Koju nagradu po izboru čitalaca TV Novosti su 2003. dobili Katarina Radivojević i Vojin Ćetković za ovaj film?",
+      "q": "Koju nagradu po izboru čitalaca TV Novosti su 2003. dobili glumci koji igraju Zonu i Maneta?",
       "a": "Glumački par godine",
       "wrong": [
         "Zlatna arena",
         "Car Konstantin",
         "Statueta Joakim Vujić"
       ],
-      "note": "Nagrada je uručena na 38. Filmskim susretima u Nišu; Ćetković je ovu nagradu osvojio tri puta.",
-      "src": "https://www.novosti.rs/scena/poznati/920927/olja-levic-luka-raco-omiljeni-glumacki-par-novosti-dodelom-zlatne-antene-nastavljaju-tradiciju-dugu-cetiri-decenije"
+      "note": "Nagrada je uručena na 38. Filmskim susretima u Nišu.",
+      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    },
+    {
+      "level": 8,
+      "q": "Koji glumac igra Maneta u nastavku filma iz 2017. godine?",
+      "a": "Milan Vasić",
+      "wrong": [
+        "Miloš Biković",
+        "Vučić Perović",
+        "Nikola Rakočević"
+      ],
+      "note": "Zonu u nastavku igra Brankica Sebastijanović.",
+      "src": "https://sr.wikipedia.org/sr-el/Vrati_se_Zone"
+    },
+    {
+      "level": 8,
+      "q": "U filmu se kao lik pojavljuje i sam pisac Stevan Sremac. Koji glumac ga igra?",
+      "a": "Tihomir Stanić",
+      "wrong": [
+        "Lazar Ristovski",
+        "Žarko Laušević",
+        "Dragan Mićanović"
+      ],
+      "note": "Sremac je autor romana po kome je film snimljen, pa ga Šotra uvodi i u priču.",
+      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    },
+    {
+      "level": 9,
+      "q": "Koji glumac je, prema Šotrinim rečima, „potegao svoje veze” i pronašao novac za snimanje filma?",
+      "a": "Dragan Nikolić",
+      "wrong": [
+        "Lazar Ristovski",
+        "Ljubiša Samardžić",
+        "Petar Kralj"
+      ],
+      "note": "Šotra je rekao: „Bez Gage ne bi bilo ni ‘Zone’”, a Gaga je sam izabrao ulogu hadži Zamfira.",
+      "src": "https://www.kurir.rs/vesti/specijal/4208028/lista-najgledanijih-domacih-filmova"
+    },
+    {
+      "level": 9,
+      "q": "Pirotska kuća u kojoj je sniman Zamfirov dom (danas Muzej Ponišavlja) popularno se zove konak koga?",
+      "a": "Malog Riste",
+      "wrong": [
+        "Kneginje Ljubice",
+        "Hadži-Prodana",
+        "Bore Stankovića"
+      ],
+      "note": "Kuću je 1848. podigao trgovac Hrista Jovanović zvani Mali Rista.",
+      "src": "https://www.b92.net/putovanja/aktuelno/aktuelno/217050/ovde-zivi-duh-juznjaka-zavirite-u-sobe-gde-su-nastale-cuvene-scene-i-koje-cuvaju-srpsku-istoriju-foto/vest"
+    },
+    {
+      "level": 9,
+      "q": "Glumac koji igra Maneta je oko 10 dana vežbao tešku narodnu igru. Kako je ta igra na kraju snimljena?",
+      "a": "Samo od grudi naviše",
+      "wrong": [
+        "Sa dublerom",
+        "Samo u totalu iz daljine",
+        "Izbačena je iz filma"
+      ],
+      "note": "Ćetković je to otkrio tek kada je pogledao snimak.",
+      "src": "https://klasik.hr/film/srpski-romeo-i-julija-najgledaniji-srpski-film-zona-zamfirova-na-klasiku"
+    },
+    {
+      "level": 9,
+      "q": "Na kom filmskom festivalu u Crnoj Gori je muzika iz filma nagrađena kao najbolja filmska muzika?",
+      "a": "U Herceg Novom",
+      "wrong": [
+        "U Budvi",
+        "U Kotoru",
+        "U Baru"
+      ],
+      "note": "Iste 2003. muzika je nagrađena i na festivalu u Valensiji.",
+      "src": "https://sr.wikipedia.org/sr-el/Bilja_Krstić"
+    },
+    {
+      "level": 9,
+      "q": "Kojim zanatom se bavi sporedni lik Gmitrać?",
+      "a": "Grnčar",
+      "wrong": [
+        "Kovač",
+        "Sarač",
+        "Bačvar"
+      ],
+      "note": "Film je pun likova iz niških esnafa, od kujundžija do fenjerdžije.",
+      "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
     },
     {
       "level": 10,
@@ -348,22 +552,58 @@
       "wrong": [
         "Niška muzika",
         "Zamfirova muzika",
-        "Kujundžijina muzika"
+        "Dokina muzika"
       ],
-      "note": "Film obiluje južnjačkom starogradskom muzikom.",
+      "note": "Svaki od dva diska ima po 19 numera južnjačke starogradske muzike.",
       "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
     },
     {
       "level": 10,
-      "q": "Kog datuma je film premijerno prikazan u Beogradu?",
-      "a": "31. oktobra 2002.",
+      "q": "U kojoj beogradskoj dvorani je 31. oktobra 2002. održana premijera filma?",
+      "a": "U Sava centru",
       "wrong": [
-        "15. septembra 2002.",
-        "29. novembra 2002.",
-        "7. januara 2003."
+        "U Domu sindikata",
+        "U Kolarcu",
+        "U Areni"
       ],
-      "note": "Premijera je održana u Sava centru; DVD je izašao 1. oktobra 2003.",
+      "note": "Snimak premijere u Sava centru našao se među dodacima na DVD izdanju.",
       "src": "https://sr.wikipedia.org/sr-el/Zona_Zamfirova_(film)"
+    },
+    {
+      "level": 10,
+      "q": "Na kom nemačkom filmskom festivalu je film prikazan 2003. pod kraćim naslovom „Zona”?",
+      "a": "U Hamburgu",
+      "wrong": [
+        "U Berlinu",
+        "U Minhenu",
+        "U Oberhauzenu"
+      ],
+      "note": "Prikazan je u programu „eurovisuell” Filmfesta Hamburg.",
+      "src": "https://www.filmfesthamburg.de/en/film-info/zona/"
+    },
+    {
+      "level": 10,
+      "q": "Prema priči koju je Nušić iz Prištine preneo Sremcu, kako se zvala prava devojka koja je bila uzor za Zonu?",
+      "a": "Jevrosima",
+      "wrong": [
+        "Stojanka",
+        "Paraskeva",
+        "Stamenka"
+      ],
+      "note": "Bila je ćerka čorbadžije Zamfira Kijametovića; postoji i druga, niška verzija priče.",
+      "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4300445-pronasli-smo-grob-zone-zamfirove-i-kucu-gde-je-sniman-film-ovako-se-stvarno-zvala-prica-krije-veliku-tajnu"
+    },
+    {
+      "level": 10,
+      "q": "U kom španskom gradu je muzika iz filma 2003. osvojila prvu nagradu za najbolju muziku?",
+      "a": "U Valensiji",
+      "wrong": [
+        "U Barseloni",
+        "U San Sebastijanu",
+        "U Sevilji"
+      ],
+      "note": "Nagrada je dodeljena na festivalu Mostra de València.",
+      "src": "https://en.wikipedia.org/wiki/Bilja_Krsti%C4%87"
     }
   ]
 }

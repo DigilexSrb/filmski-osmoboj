@@ -3,20 +3,8 @@
   "title": "Mrtav 'ladan",
   "year": 2002,
   "director": "Milorad Milinković",
-  "blurb": "Crnohumorna komedija o dvojici braće koji vozom krijumčare mrtvog dedu do Vršca, a kada ga saputnici izbace kroz prozor, počinje luda potraga za telom.",
+  "blurb": "Crnohumorna komedija o dvojici braće bez para koji moraju da prevezu mrtvog dedu na sahranu – i o svemu što pritom pođe naopako.",
   "questions": [
-    {
-      "level": 1,
-      "q": "Ko je režirao film „Mrtav 'ladan”?",
-      "a": "Milorad Milinković",
-      "wrong": [
-        "Srđan Dragojević",
-        "Radivoje Andrić",
-        "Dragan Bjelogrlić"
-      ],
-      "note": "Milinković je napisao i scenario; ovo je njegov najpoznatiji film i prvi dugometražni igrani film.",
-      "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
-    },
     {
       "level": 1,
       "q": "U koji grad braća pokušavaju da prevezu mrtvog dedu na sahranu?",
@@ -26,8 +14,20 @@
         "Pančevo",
         "Kikinda"
       ],
-      "note": "U Vršcu ih čeka strogi otac kog se plaše.",
-      "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
+      "note": "U Vršcu ih čeka strogi otac kog se plaše; film je delom i sniman u Vršcu.",
+      "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+    },
+    {
+      "level": 1,
+      "q": "Kad je pitaju kako se zove, mala Ana odbrusi: „Neću da ti kažem, ...!” Dovrši repliku.",
+      "a": "ćelavi",
+      "wrong": [
+        "matori",
+        "brko",
+        "debeli"
+      ],
+      "note": "Replika je ušla u svakodnevni govor kao način da se nešto odbije.",
+      "src": "https://www.klasik.rs/film/ne-propustite-mrtav-ladan-2"
     },
     {
       "level": 1,
@@ -39,7 +39,67 @@
         "Kombijem"
       ],
       "note": "Nemaju para za prevoz pokojnika, pa ga posade u kupe kao da je živ.",
-      "src": "https://www.filmfestival-goeast.de/en/filme/dead-cool"
+      "src": "https://www.klasik.rs/film/ne-propustite-mrtav-ladan-2"
+    },
+    {
+      "level": 1,
+      "q": "Čime se „bavi” Limeni, koji u vozu putuje sa devojčicom koja nije njegova?",
+      "a": "Diler droge",
+      "wrong": [
+        "Džeparoš",
+        "Švercer cigareta",
+        "Taksista"
+      ],
+      "note": "Limenom je, sasvim neočekivano, ostavljena na brigu devojčica Ana.",
+      "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
+    },
+    {
+      "level": 1,
+      "q": "Ko je režirao film „Mrtav 'ladan”?",
+      "a": "Milorad Milinković",
+      "wrong": [
+        "Srđan Dragojević",
+        "Radivoje Andrić",
+        "Dragan Bjelogrlić"
+      ],
+      "note": "Milinković je napisao i scenario; ovo mu je prvi dugometražni igrani film.",
+      "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+    },
+    {
+      "level": 2,
+      "q": "Šta padne dedi na glavu kada voz naglo zakoči, pa saputnici zaključe da ga je to ubilo?",
+      "a": "Kofer",
+      "wrong": [
+        "Kutija alata",
+        "Boca rakije",
+        "Prozorsko okno"
+      ],
+      "note": "Niko od saputnika ne želi posla s policijom, pa odluče da se „otarase” dede.",
+      "src": "https://www.klasik.rs/film/ne-propustite-mrtav-ladan-2"
+    },
+    {
+      "level": 2,
+      "q": "Kroz šta saputnici izbace dedu iz voza?",
+      "a": "Kroz prozor",
+      "wrong": [
+        "Kroz vrata vagona",
+        "Kroz krov",
+        "Kroz otvor u podu"
+      ],
+      "note": "Tek tada počinje prava potraga za dedinim telom.",
+      "src": "https://sinemanija.com/mrtav-ladan/"
+    },
+    {
+      "level": 2,
+      "q": "Koga se braća toliko plaše da moraju po svaku cenu da stignu s dedom u Vršac?",
+      "a": "Oca",
+      "wrong": [
+        "Majke",
+        "Strica",
+        "Policije"
+      ],
+      "note": "Otac ima i čuvenu repliku: „Prvo šamar, što se kezite, a deda vam je umro!”",
+      "src": "https://www.fcs.rs/filmovi/mrtav-ladan/"
     },
     {
       "level": 2,
@@ -50,11 +110,47 @@
         "Gordan Kičić",
         "Boris Milivojević"
       ],
-      "note": "Limeni se u vozu brine o maloj Ani čija je majka narkomanka nestala.",
+      "note": "Uloga Limenog je jedna od najpamćenijih u Đuričkovoj karijeri.",
       "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
     },
     {
       "level": 2,
+      "q": "Šta Limeni, bojeći se policije, krišom ubaci „uspavanom” dedi u džep?",
+      "a": "Paketić droge",
+      "wrong": [
+        "Pištolj",
+        "Svežanj novca",
+        "Ukradeni sat"
+      ],
+      "note": "Zato i Limeni posle kreće u potragu za izgubljenim dedom.",
+      "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
+    },
+    {
+      "level": 3,
+      "q": "U kakvom kamionu deda nastavlja „putovanje” nakon što ga izbace iz voza?",
+      "a": "U hladnjači",
+      "wrong": [
+        "U pogrebnim kolima",
+        "U cisterni",
+        "U kamionu za smeće"
+      ],
+      "note": "Seljaci se kunu da im je deda „iz hladnjače čak i mahao”.",
+      "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
+    },
+    {
+      "level": 3,
+      "q": "Pred komšinicom braća vuku dedu kao da je pijan: „Deda, deda… jesi stoka da se tako ...!” Dovrši.",
+      "a": "napiješ",
+      "wrong": [
+        "ukočiš",
+        "smrzneš",
+        "uspavaš"
+      ],
+      "note": "Celim putem braća glume da deda nije mrtav, nego da spava ili je pijan.",
+      "src": "https://zabavnik.com/zabava/filmovi-i-serije/dovrsi-repliku-mrtav-ladan-kviz-koliko-se-secas-replika-iz-filma-mrtav-ladan"
+    },
+    {
+      "level": 3,
       "q": "Koji glumac igra mrtvog dedu?",
       "a": "Bata Paskaljević",
       "wrong": [
@@ -62,20 +158,20 @@
         "Pavle Vuisić",
         "Taško Načić"
       ],
-      "note": "Mihajlo Bata Paskaljević je ovu ulogu odigrao nedugo pre smrti (umro je januara 2004).",
+      "note": "Mihajlo Bata Paskaljević je ovu ulogu odigrao nedugo pre smrti.",
       "src": "https://sinemanija.com/mrtav-ladan/"
     },
     {
-      "level": 2,
-      "q": "Dovrši čuvenu repliku male Ane: „Neću da ti kažem, ...!”",
-      "a": "ćelavi",
+      "level": 3,
+      "q": "Koje je boje odelo u koje je deda obučen za put?",
+      "a": "Ljubičasto",
       "wrong": [
-        "matori",
-        "brko",
-        "debeli"
+        "Crno",
+        "Teget",
+        "Belo"
       ],
-      "note": "Replika je ušla u svakodnevni govor kao način da se nešto odbije.",
-      "src": "https://informer.rs/zabava/kultura/1067969/uzrecice-svakodnevnog-govora-filmski-citati"
+      "note": "Jedan od seljaka ga u filmu opisuje kao „rozikasto”, pa neki izvori pišu i roze.",
+      "src": "https://cinesseum.com/sr/film/mrtav-ladan"
     },
     {
       "level": 3,
@@ -86,191 +182,347 @@
         "Dragan Bjelogrlić",
         "Vojin Ćetković"
       ],
-      "note": "Todorović igra Kizu, a Jezdić mlađeg brata Lemija.",
+      "note": "Imena braće se u izvorima navode različito: Kiza i Lemi ili Zoki i Mile.",
       "src": "https://cinesseum.com/sr/film/mrtav-ladan"
     },
     {
-      "level": 3,
-      "q": "Šta padne dedi na glavu kada voz naglo zakoči, pa saputnici zaključe da ga je to ubilo?",
-      "a": "Kofer",
+      "level": 4,
+      "q": "Kojim nadimkom, po crnom detektivu iz američkog filma iz 1971, zovu policajca Miću?",
+      "a": "Šaft",
       "wrong": [
-        "Boca rakije",
-        "Prozorsko okno",
-        "Kutija alata"
+        "Kojak",
+        "Kolombo",
+        "Serpiko"
       ],
-      "note": "Svako od saputnika ima razlog da izbegne policiju, pa dedu izbace kroz prozor.",
-      "src": "https://sinemanija.com/mrtav-ladan/"
-    },
-    {
-      "level": 3,
-      "q": "Šta Limeni, bojeći se policije, krišom ubaci dedi u džep?",
-      "a": "Paketić droge",
-      "wrong": [
-        "Pištolj",
-        "Svežanj novca",
-        "Ukradeni sat"
-      ],
-      "note": "Zato i Limeni kreće u potragu za izgubljenim dedom.",
-      "src": "https://www.klasik.rs/film/ne-propustite-mrtav-ladan-2"
+      "note": "Lik je očigledna aluzija na američki triler „Šaft”, a u filmu se čuje i muzika iz njega.",
+      "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
     },
     {
       "level": 4,
-      "q": "Koja glumica, tada devojčica, igra Anu?",
+      "q": "Gde su braća kada voz naglo zakoči i nešto teško padne na dedu?",
+      "a": "U vagon-restoranu",
+      "wrong": [
+        "U WC-u",
+        "Na peronu",
+        "U kabini mašinovođe"
+      ],
+      "note": "Dok braća sede u restoranu, dedu u kupeu ostavljaju samog sa saputnicima.",
+      "src": "https://story.hr/Lifestyle/a251062/Film-Mrtav-ladan-na-Klasiku.html"
+    },
+    {
+      "level": 4,
+      "q": "Koja glumica, tada devojčica, igra malu Anu?",
       "a": "Tara Manić",
       "wrong": [
         "Milena Radulović",
         "Isidora Simijonović",
         "Hana Selimović"
       ],
-      "note": "Tara Manić se danas ne bavi glumom: završila je pozorišnu režiju na FDU u Beogradu.",
+      "note": "Tara Manić se danas ne bavi glumom: pozorišna je rediteljka i asistentkinja na FDU.",
       "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/4035586-izgovorila-je-necu-da-ti-kazem-celavi-u-ostvarenju-mrtav-ladan-evo-kako-danas-izgleda-i-cime-se-bavi"
     },
     {
       "level": 4,
-      "q": "Dovrši repliku iz filma: „Deda, deda… jesi stoka da se tako ...!”",
-      "a": "napiješ",
+      "q": "Dovrši pitanje jednog brata drugom: „Kako misliš da sahranimo dedicu bez ..., idiote?”",
+      "a": "cipele",
       "wrong": [
-        "ukočiš",
-        "smrzneš",
-        "uspavaš"
+        "kravate",
+        "šešira",
+        "sata"
       ],
-      "note": "Braća celim putem glume da deda nije mrtav, nego da spava ili je pijan.",
-      "src": "http://exyufilmovicitati.blogspot.com/2010/06/citati-iz-filma-mrtav-ladan.html"
+      "note": "Drugi brat ravnodušno odgovara: „Šta će njemu cipele sad?”",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
     },
     {
       "level": 4,
-      "q": "U kakvom kamionu deda nastavlja „putovanje” nakon što ga izbace iz voza?",
-      "a": "U hladnjači",
+      "q": "Ana putuje sa Limenim jer joj je majka nestala. Šta je Anina majka?",
+      "a": "Narkomanka",
       "wrong": [
-        "U pogrebnim kolima",
-        "U cisterni",
-        "U kamionu za smeće"
+        "Kockarka",
+        "Kafanska pevačica",
+        "Stjuardesa"
       ],
-      "note": "Milinković je hladnjaču izabrao i zbog zapleta i da bi led ostao čvrst do kraja snimanja.",
-      "src": "https://vreme.com/kultura/sta-govore-metafore/"
-    },
-    {
-      "level": 5,
-      "q": "Kako glasi nadimak policajca Miće, koji pokušava da razmrsi čudne događaje oko dede?",
-      "a": "Šaft",
-      "wrong": [
-        "Kojak",
-        "Kolombo",
-        "Rambo"
-      ],
-      "note": "U filmu se čuje i muzika iz filma „Šaft” (1971) Isaka Hejsa, koja prati ovog policajca.",
-      "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
-    },
-    {
-      "level": 5,
-      "q": "Koji lik u filmu igra Velimir Bata Živojinović?",
-      "a": "Stanislava",
-      "wrong": [
-        "Radovana",
-        "Đuru",
-        "Radula"
-      ],
-      "note": "Bata Živojinović u ovoj komediji ima sporednu ulogu, uz plejadu poznatih glumaca.",
-      "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
-    },
-    {
-      "level": 5,
-      "q": "Kako se zove lik koga igra Milorad Mandić Manda?",
-      "a": "Radovan",
-      "wrong": [
-        "Stanislav",
-        "Đura",
-        "Kole"
-      ],
-      "note": "Jedna od Radovanovih poznatih replika počinje sa „Šta je ovo, sunce ti...”.",
-      "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
-    },
-    {
-      "level": 6,
-      "q": "Koji glumac igra policajca Miću Šafta?",
-      "a": "Slobodan Boda Ninković",
-      "wrong": [
-        "Zoran Cvijanović",
-        "Nikola Kojo",
-        "Branislav Lečić"
-      ],
-      "note": "Mića je ambiciozni policajac željan unapređenja.",
+      "note": "U špici je ovaj lik naveden samo kao „Narkomanka” (igra je Milica Mihajlović).",
       "src": "https://cinesseum.com/sr/film/mrtav-ladan"
     },
     {
-      "level": 6,
-      "q": "Koja glumica igra Maju?",
-      "a": "Sonja Kolačarić",
+      "level": 5,
+      "q": "Koliko godina ima mala Ana o kojoj brine Limeni?",
+      "a": "7",
       "wrong": [
-        "Ana Sofrenović",
-        "Nataša Ninković",
-        "Jelena Đokić"
+        "5",
+        "9",
+        "11"
       ],
-      "note": "Kolačarić je kasnije rekla da je snimanje bilo „zbrzano”, a da joj je najlepša uspomena prijateljstvo sa Đuričkom.",
-      "src": "https://www.magazin.novosti.rs/sr/tv-novosti/tv-zvezde/vest/sve-je-bilo-zbrzano-film-mrtav-ladan-iza-kulisa-konacno-otkriveno-kako-je-izgledalo-snimanje-video/1551232"
+      "note": "Limeni, sitni diler, odjednom mora da bude i dadilja sedmogodišnjoj devojčici.",
+      "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
     },
     {
-      "level": 6,
-      "q": "Koji glumac i pevač peva naslovnu pesmu „Mrtav 'ladan”?",
-      "a": "Vlastimir Đuza Stojiljković",
+      "level": 5,
+      "q": "Na šta se dedino telo „zakači” na imanju seljaka Radovana, pa se Radovan uplaši da će zbog toga na robiju?",
+      "a": "Na ogradu pod strujom",
+      "wrong": [
+        "Na bodljikavu žicu",
+        "Na strašilo",
+        "Na bunar"
+      ],
+      "note": "Radovan se brani: „Gospodine, ta struja nije opasna, to samo pecne, znate.”",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+    },
+    {
+      "level": 5,
+      "q": "Ko na samom kraju filma sahrani dedu, čudeći se što niko nije došao na sahranu?",
+      "a": "Dva grobara",
+      "wrong": [
+        "Braća",
+        "Sveštenik",
+        "Policajci"
+      ],
+      "note": "Posle svih peripetija deda ipak dobije sahranu, ali bez ožalošćenih.",
+      "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
+    },
+    {
+      "level": 5,
+      "q": "Dovrši repliku starijeg brata: „Zato što sam ja stariji i pametniji, a ti si mlađi i po definiciji si ...”",
+      "a": "moron",
+      "wrong": [
+        "idiot",
+        "kreten",
+        "debil"
+      ],
+      "note": "Odnos braće – stariji „pametniji” i mlađi „nagao” – nosi veliki deo humora.",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+    },
+    {
+      "level": 5,
+      "q": "Koji legendarni glumac i pevač („Devojko mala”) peva pesme u filmu, uključujući naslovnu „Mrtav 'ladan”?",
+      "a": "Đuza Stojiljković",
       "wrong": [
         "Bora Đorđević",
         "Rambo Amadeus",
         "Đorđe Balašević"
       ],
-      "note": "Đuza u filmu peva i pesmu „Mali voz”.",
+      "note": "Đuza je pevao naslovne pesme i za filmove u kojima nije glumio.",
       "src": "https://cinesseum.com/sr/film/mrtav-ladan"
     },
     {
-      "level": 7,
-      "q": "Koja glumica igra babu u vozu?",
-      "a": "Olivera Marković",
+      "level": 6,
+      "q": "Kod kog suseda Radovan potajno prebaci dedino telo da se reši problema?",
+      "a": "Kod Stanislava",
       "wrong": [
-        "Ružica Sokić",
-        "Mira Banjac",
-        "Rahela Ferari"
+        "Kod Đure",
+        "Kod Radula",
+        "Kod Koleta"
       ],
-      "note": "Baba je jedna od saputnika u kupeu koji odluče da dedu izbace kroz prozor.",
+      "note": "Radovan: „…da ga prebacim kod Stanislava.” Stanislava igra Bata Živojinović.",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+    },
+    {
+      "level": 6,
+      "q": "Oko čega se svađaju dva seljaka na čijoj zemlji završi deda?",
+      "a": "Oko međe",
+      "wrong": [
+        "Oko bunara",
+        "Oko krave",
+        "Oko traktora"
+      ],
+      "note": "Ova dvojica su samo deo šarolike ekipe koja se upliće u potragu za dedom.",
       "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
     },
     {
-      "level": 7,
-      "q": "Kojim nadimkom je poznat Kole, koga igra Nikola Pejaković?",
-      "a": "Kok Nikol",
+      "level": 6,
+      "q": "Kako se zove pesma koju Đuza peva u filmu, a čiji naslov odgovara prevozu kojim braća voze dedu?",
+      "a": "Mali voz",
       "wrong": [
-        "Kole Šampanjac",
-        "Kole Viski",
-        "Kole Bombona"
+        "Plavi voz",
+        "Odlazi voz",
+        "Poslednji voz"
       ],
-      "note": "Nikola Pejaković Kolja je i muzičar, pa Kole u filmu i peva.",
+      "note": "Muziku za film potpisuju Mihajlo Krstić i Dušan Petrović.",
       "src": "https://cinesseum.com/sr/film/mrtav-ladan"
     },
     {
-      "level": 7,
-      "q": "Koji glumac igra oca dvojice braće, koji ih čeka u Vršcu?",
-      "a": "Miodrag Krstović",
+      "level": 6,
+      "q": "Samo je jedan domaći film u ukupnoj bioskopskoj gledanosti bio ispred „Mrtvog 'ladnog”. Koji?",
+      "a": "Zona Zamfirova",
       "wrong": [
-        "Mihailo Janketić",
-        "Nikola Simić",
-        "Dragan Nikolić"
+        "Lepa sela lepo gore",
+        "Munje!",
+        "Rat uživo"
       ],
-      "note": "Majku braće igra Radmila Živković.",
-      "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
+      "note": "„Zonu Zamfirovu” je režirao Zdravko Šotra.",
+      "src": "https://www.republika.rs/zabava/kultura/618837/milorad-milinkovic-film-mrtav-ladan"
     },
     {
-      "level": 8,
-      "q": "Kojim imenom slavnog detektiva Lemi podrugljivo oslovljava sagovornika u replici „Je l' bre ..., šta to nije u redu?”",
+      "level": 6,
+      "q": "Dovrši repliku: „Mi kakve smo sreće, ovu hladnjaču garant juri ...”",
+      "a": "Interpol",
+      "wrong": [
+        "policija",
+        "carina",
+        "mafija"
+      ],
+      "note": "Braća jure hladnjaču u kojoj se našao njihov deda.",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+    },
+    {
+      "level": 7,
+      "q": "Koga Radovan krivi: „Je li, ..., je li me ti nagovori da turim struju u ogradu?” Kako se zove ta žena?",
+      "a": "Milunka",
+      "wrong": [
+        "Stana",
+        "Mileva",
+        "Radojka"
+      ],
+      "note": "Milunku igra Nađa Sekulić.",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+    },
+    {
+      "level": 7,
+      "q": "Kojim imenom slavnog detektiva jedan od braće podrugljivo oslovljava sagovornika: „Je li bre, ..., šta to nije u redu?”",
       "a": "Poaro",
       "wrong": [
         "Kolombo",
         "Kojak",
-        "Marlou"
+        "Šerlok"
       ],
       "note": "Herkul Poaro je detektiv iz romana Agate Kristi.",
-      "src": "http://exyufilmovicitati.blogspot.com/2010/06/citati-iz-filma-mrtav-ladan.html"
+      "src": "https://zabavnik.com/zabava/filmovi-i-serije/dovrsi-repliku-mrtav-ladan-kviz-koliko-se-secas-replika-iz-filma-mrtav-ladan"
+    },
+    {
+      "level": 7,
+      "q": "Milinković je hladnjaču izabrao zbog zapleta, ali i zato da bi do kraja snimanja ostao čvrst – šta?",
+      "a": "Led",
+      "wrong": [
+        "Vosak",
+        "Puter",
+        "Sladoled"
+      ],
+      "note": "Reditelj je rekao da to ni u jednom drugom vozilu ne bi bilo izvodljivo.",
+      "src": "https://vreme.com/kultura/sta-govore-metafore/"
+    },
+    {
+      "level": 7,
+      "q": "Otprilike koliko je gledalaca film imao u bioskopima?",
+      "a": "Preko 300.000",
+      "wrong": [
+        "Oko 100.000",
+        "Oko 600.000",
+        "Preko milion"
+      ],
+      "note": "Računajući brojne TV reprize, film je videlo nekoliko miliona ljudi.",
+      "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+    },
+    {
+      "level": 7,
+      "q": "Koji lik izgovara rečenicu sa naslovom filma: „…ti ćuti i pravi se mrtav 'ladan”?",
+      "a": "Kole",
+      "wrong": [
+        "Limeni",
+        "Mića Šaft",
+        "Radovan"
+      ],
+      "note": "Kole, zvani „Kok Nikol” (Nikola Pejaković), ovde o sebi govori u trećem licu: „ako neko bude pitao za Koleta…”.",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
     },
     {
       "level": 8,
+      "q": "Kako je glasio radni naslov filma?",
+      "a": "Čovek u ljubičastom odelu",
+      "wrong": [
+        "Deda putuje",
+        "Voz za Vršac",
+        "Poslednja vožnja"
+      ],
+      "note": "Naslov je dobio po dedinom upečatljivom odelu.",
+      "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+    },
+    {
+      "level": 8,
+      "q": "Muzika kog američkog muzičara, iz filma „Šaft” (1971), čuje se u filmu?",
+      "a": "Isak Hejs",
+      "wrong": [
+        "Džejms Braun",
+        "Bari Vajt",
+        "Kertis Mejfild"
+      ],
+      "note": "Još jedan „mig” policajcu Mići, zvanom Šaft.",
+      "src": "https://tosusamofilmovi.rs.ba/filmovi/526/"
+    },
+    {
+      "level": 8,
+      "q": "Dovrši Radulovu pretnju: „Reci onom šljamu Limenom da ću da ga ...!”",
+      "a": "recikliram",
+      "wrong": [
+        "istopim",
+        "spljeskam",
+        "pretopim"
+      ],
+      "note": "Igra reči: Limenog, kao limenku, treba „reciklirati”.",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+    },
+    {
+      "level": 8,
+      "q": "Kritičari film porede sa kojom Hičkokovom crnom komedijom o lešu kog niko ne zna gde da dene?",
+      "a": "Nevolje sa Harijem",
+      "wrong": [
+        "Uže",
+        "Psiho",
+        "Prozor u dvorište"
+      ],
+      "note": "Poredili su ga i sa američkom komedijom „Vikend kod Bernija”.",
+      "src": "https://story.hr/Lifestyle/a251062/Film-Mrtav-ladan-na-Klasiku.html"
+    },
+    {
+      "level": 8,
+      "q": "Najavljeni nastavak trebalo je da prati šta se dogodilo s telom jedne slavne ličnosti. Koje?",
+      "a": "Josipa Broza Tita",
+      "wrong": [
+        "Aleksandra Rankovića",
+        "Edvarda Kardelja",
+        "Kralja Aleksandra"
+      ],
+      "note": "Radnja nastavka bila je smeštena u maj 1980, ali on nikada nije snimljen.",
+      "src": "https://www.telegraf.rs/jetset/1286199-sta-se-dogodilo-sa-titovim-lesom-saznajte-u-nastavku-filma-mrtav-ladan-foto-video"
+    },
+    {
+      "level": 9,
+      "q": "Kako se zove deda (ime)?",
+      "a": "Ljubisav",
+      "wrong": [
+        "Ljubomir",
+        "Radivoje",
+        "Dragoljub"
+      ],
+      "note": "Puno ime mu je Ljubisav Zdravković, ali ga skoro svi spiskovi uloga navode samo kao „Deda”.",
+      "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
+    },
+    {
+      "level": 9,
+      "q": "Dovrši repliku doktora: „Ja sam mislio da ... ne cirkaju.”",
+      "a": "Jehovini svedoci",
+      "wrong": [
+        "adventisti",
+        "mormoni",
+        "budisti"
+      ],
+      "note": "„Cirkati” u žargonu znači piti alkohol.",
+      "src": "https://stil.kurir.rs/celebrities/229806/milorad-milinkovic-stvorio-je-omiljeni-film-u-jugoslaviji"
+    },
+    {
+      "level": 9,
+      "q": "Uz Mihajla Krstića, ko potpisuje muziku za film?",
+      "a": "Dušan Petrović",
+      "wrong": [
+        "Zoran Simjanović",
+        "Vojislav Aralica",
+        "Aleksandar Sanja Ilić"
+      ],
+      "note": "Pored originalne muzike, u filmu se čuje i muzička tema iz „Šafta”.",
+      "src": "https://www.fcs.rs/filmovi/mrtav-ladan/"
+    },
+    {
+      "level": 9,
       "q": "Koje godine je Milinković napisao scenario za „Mrtav 'ladan”?",
       "a": "1997.",
       "wrong": [
@@ -278,83 +530,11 @@
         "1999.",
         "2001."
       ],
-      "note": "Scenario je godinama čekao realizaciju; film je izašao tek 2002.",
+      "note": "Rekao je da bi film snimio već 1998. da je mogao.",
       "src": "https://vreme.com/kultura/sta-govore-metafore/"
     },
     {
-      "level": 8,
-      "q": "Koja glumica igra Aninu majku narkomanku?",
-      "a": "Milica Mihajlović",
-      "wrong": [
-        "Vesna Trivalić",
-        "Jelena Đokić",
-        "Dubravka Mijatović"
-      ],
-      "note": "Zbog njenog nestanka o maloj Ani u vozu brine diler Limeni.",
-      "src": "https://cinesseum.com/sr/film/mrtav-ladan"
-    },
-    {
       "level": 9,
-      "q": "Ko je direktor fotografije filma?",
-      "a": "Dimitrije Joković",
-      "wrong": [
-        "Radoslav Vladić",
-        "Dušan Joksimović",
-        "Milan Spasić"
-      ],
-      "note": "Joković je naveden kao snimatelj i na stranici festivala goEast.",
-      "src": "https://www.filmfestival-goeast.de/en/filme/dead-cool"
-    },
-    {
-      "level": 9,
-      "q": "Kako se zove deda (puno ime i prezime)?",
-      "a": "Ljubisav Zdravković",
-      "wrong": [
-        "Ljubomir Zdravković",
-        "Ljubisav Stojanović",
-        "Radivoje Zdravković"
-      ],
-      "note": "U većini spiskova uloga Paskaljević je naveden samo kao „Deda”.",
-      "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
-    },
-    {
-      "level": 9,
-      "q": "Koja produkcijska kuća je producirala film?",
-      "a": "Viktorija film",
-      "wrong": [
-        "Komuna",
-        "Talija film",
-        "Košutnjak film"
-      ],
-      "note": "Koproducenti su bili i RTS i Media film.",
-      "src": "https://www.filmfestival-goeast.de/en/filme/dead-cool"
-    },
-    {
-      "level": 10,
-      "q": "Ko je montirao film?",
-      "a": "Vera Jocić",
-      "wrong": [
-        "Branka Čeperac",
-        "Marko Glušac",
-        "Petar Putniković"
-      ],
-      "note": "Isto prezime nosi i producent Marko Jocić.",
-      "src": "https://cinesseum.com/sr/film/mrtav-ladan"
-    },
-    {
-      "level": 10,
-      "q": "Kako glasi naslov najavljenog nastavka filma, čija je radnja smeštena u maj 1980. i prati šta se dešava sa Titovim telom?",
-      "a": "Ladno mrtav i bez noge",
-      "wrong": [
-        "Mrtav 'ladan 2",
-        "Još mrtviji",
-        "Mrtav 'ladan u Kumrovcu"
-      ],
-      "note": "Milinković je planirao još tri nastavka koja bi pratila istoriju zemlje od Titove smrti do danas.",
-      "src": "https://www.telegraf.rs/jetset/1286199-sta-se-dogodilo-sa-titovim-lesom-saznajte-u-nastavku-filma-mrtav-ladan-foto-video"
-    },
-    {
-      "level": 10,
       "q": "Koji producent filma se pojavljuje u maloj ulozi konobara?",
       "a": "Marko Jocić",
       "wrong": [
@@ -364,6 +544,66 @@
       ],
       "note": "Jocić je bio glavni producent u ime kuće Viktorija film.",
       "src": "https://sr.wikipedia.org/sr-el/Mrtav_'ladan"
+    },
+    {
+      "level": 10,
+      "q": "Kako glasi naslov najavljenog nastavka filma?",
+      "a": "Ladno mrtav i bez noge",
+      "wrong": [
+        "Mrtav 'ladan 2",
+        "Još mrtviji",
+        "Mrtav 'ladan u Kumrovcu"
+      ],
+      "note": "Milinković je planirao i još tri nastavka koja bi pratila istoriju zemlje od Titove smrti do danas.",
+      "src": "https://www.telegraf.rs/jetset/1286199-sta-se-dogodilo-sa-titovim-lesom-saznajte-u-nastavku-filma-mrtav-ladan-foto-video"
+    },
+    {
+      "level": 10,
+      "q": "Neko čije mišljenje Milinković ceni rekao mu je da je ovim filmom snimio „srpsku ...”. Koju?",
+      "a": "Ameliju Pulen",
+      "wrong": [
+        "Lolitu",
+        "Bridžit Džons",
+        "Lolu"
+      ],
+      "note": "Milinković je to doživeo kao veliki kompliment i film opisao kao „veseo i lagan”.",
+      "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/3712530-milorad-milinkovic-o-filmu-mrtav-ladan"
+    },
+    {
+      "level": 10,
+      "q": "Koju malu ulogu, nepotpisanu u odjavnoj špici, u filmu igra sam reditelj Milinković?",
+      "a": "Telohranitelja",
+      "wrong": [
+        "Konobara",
+        "Konduktera",
+        "Grobara"
+      ],
+      "note": "Milinković se kasnije više puta pojavljivao u malim ulogama, pa i u „Munjama: Opet!”.",
+      "src": "https://sr.wikipedia.org/sr-el/Milorad_Milinković"
+    },
+    {
+      "level": 10,
+      "q": "U koliko epizoda je film emitovan kao TV mini-serija na RTS-u?",
+      "a": "4",
+      "wrong": [
+        "2",
+        "6",
+        "8"
+      ],
+      "note": "RTS je mini-seriju reprizirao januara 2025, u znak sećanja na preminulog Milinkovića.",
+      "src": "https://informer.rs/zabava/kultura/979131/mrtav-ladan-rts-milorad-milinkovic"
+    },
+    {
+      "level": 10,
+      "q": "U kom gradu je jedna poslastičarnica dobila ime po ovom filmu?",
+      "a": "Banja Luka",
+      "wrong": [
+        "Novi Sad",
+        "Podgorica",
+        "Niš"
+      ],
+      "note": "Lokal se zove baš „Mrtav 'ladan”.",
+      "src": "https://www.republika.rs/zabava/kultura/618837/milorad-milinkovic-film-mrtav-ladan"
     }
   ]
 }

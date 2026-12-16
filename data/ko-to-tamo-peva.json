@@ -5,55 +5,605 @@
   "director": "Slobodan Šijan",
   "blurb": "Crna komedija o šarolikoj grupi putnika koji se 5. aprila 1941. raspadnutim autobusom firme „Krstić i sin“ probijaju ka Beogradu, uoči nemačkog bombardovanja.",
   "questions": [
-    {"level": 1, "q": "Ka kom gradu putuje autobus sa putnicima?", "a": "Beograd", "wrong": ["Novi Sad", "Niš", "Kragujevac"], "note": "Polazna stanica je udaljena svega stotinak kilometara od prestonice, ali put traje do sledećeg jutra.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 1, "q": "Ko je režirao film „Ko to tamo peva“?", "a": "Slobodan Šijan", "wrong": ["Emir Kusturica", "Goran Marković", "Srđan Karanović"], "note": "Bio je to Šijanov prvi dugometražni igrani film; imao je tada 33 godine.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 1, "q": "Dovršite repliku kojom kondukter Krstić stalno pokreće autobus: „Vozi, …!“", "a": "Miško", "wrong": ["Mirko", "Žiko", "Slavko"], "note": "„Vozi, Miško“ ušlo je u svakodnevni govor – izgovara se čim neko sedne u auto.", "src": "https://www.danas.rs/zivot/al-ga-je-opravio-svaka-mu-cast-citati-iz-domacih-filmova-koji-se-koriste-u-svakodnevnom-zivotu/"},
-    {"level": 1, "q": "Koji glumac igra konduktera Krstića, vlasnika autobusa?", "a": "Pavle Vuisić", "wrong": ["Mija Aleksić", "Bora Todorović", "Velimir Bata Živojinović"], "note": "Iako je važio za teškog saradnika, Vuisić je prema Šijanu svakog jutra prvi stizao na okupljanje ekipe.", "src": "https://www.nportal.rs/vest/16416/vesti/kultura/film-ko-to-tamo-peva-nepoznatih-cinjenica"},
-    {"level": 1, "q": "Šta dočeka putnike kada ujutru konačno stignu u Beograd?", "a": "Bombardovanje", "wrong": ["Poplava", "Vojna parada", "Zemljotres"], "note": "Stižu 6. aprila 1941, usred napada nemačke avijacije na grad.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 2, "q": "U kakvom su srodstvu kondukter Krstić i vozač Miško?", "a": "Otac i sin", "wrong": ["Braća", "Stric i sinovac", "Deda i unuk"], "note": "Otac je kondukter i vlasnik, a sin Miško „vozač neslućenih mogućnosti“.", "src": "https://web.archive.org/web/20150927201139/http://politikin-zabavnik.rs/pz/tekstovi/misko-i"},
-    {"level": 2, "q": "Ko je napisao scenario za film?", "a": "Dušan Kovačević", "wrong": ["Gordan Mihić", "Ljubomir Simović", "Aleksandar Popović"], "note": "Kovačević kaže da je priča inspirisana istinitim događajem: taj autobus je zaista vozio tog dana.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 2, "q": "Koje godine se odvija radnja filma?", "a": "1941.", "wrong": ["1914.", "1939.", "1944."], "note": "Radnja se dešava dan pred napad sila Osovine na Kraljevinu Jugoslaviju (Aprilski rat).", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 2, "q": "Koji glumac igra Brku?", "a": "Danilo Bata Stojković", "wrong": ["Bora Todorović", "Mija Aleksić", "Taško Načić"], "note": "Brka je uštogljeni gospodin koji sve vreme drži predavanja ostalim putnicima.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 2, "q": "Koja dvojica putnika jedina preživljavaju bombu koja pogodi autobus?", "a": "Romski muzikanti", "wrong": ["Pevač i mlada", "Krstić i Miško", "Brka i lovac"], "note": "Preživeli su baš zato što su ih ostali putnici, tukući ih, izbacili iz autobusa.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 3, "q": "Koji natpis (ime firme) stoji na autobusu?", "a": "Krstić i sin", "wrong": ["Krstić i drug", "Braća Krstić", "Krstić-prevoz"], "note": "Jadran film, koji i danas čuva autobus, odbio je više ponuda da ga proda.", "src": "https://www.danas.rs/kultura/sta-se-dogodilo-s-najpoznatijim-jugoslovenskim-autobusom/"},
-    {"level": 3, "q": "Dovršite stih kojim počinje pesma muzikanata: „Sviće zora u …“", "a": "subotu", "wrong": ["nedelju", "petak", "ponedeljak"], "note": "Pesma „Za Beograd“ poznata je i po tom početnom stihu; muzikanti je pevaju pravo u kameru.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 3, "q": "Koji glumac igra šlager-pevača?", "a": "Dragan Nikolić", "wrong": ["Ljubiša Samardžić", "Predrag Miki Manojlović", "Žarko Laušević"], "note": "Ljubiša Samardžić je odbio ulogu, a Nikolić je uskočio svega nekoliko dana pred snimanje.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 3, "q": "Dovršite čuveni dijalog iz šume. Miško: „Tata, ja bih ovo radio.“ Krstić: „I tata bi, …“", "a": "sine", "wrong": ["Miško", "sinko", "dete"], "note": "Prema snimatelju Boti Nikoliću, ljubavna scena uz koju ide ova replika dopisana je naknadno.", "src": "https://sr.wikiquote.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 3, "q": "Šta se desi Brki dok ubeđuje putnike da je klimavi drveni most siguran?", "a": "Padne u reku", "wrong": ["Slomi nogu", "Upadne u blato", "Ostane zaglavljen na mostu"], "note": "Kasnije izroni živ uz reči „Umalo se ne udavih“.", "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"},
-    {"level": 4, "q": "Ko je kompozitor muzike za film, uključujući pesmu „Za Beograd“?", "a": "Vojislav Voki Kostić", "wrong": ["Zoran Simjanović", "Kornelije Kovač", "Goran Bregović"], "note": "Muzikanti Miodrag i Nenad Kostić nisu u srodstvu sa kompozitorom, iako nose isto prezime.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 4, "q": "Dovršite Brkinu repliku kod mosta: „Da se ja pitam, ja bih … autobus ovuda.“", "a": "proterao", "wrong": ["vratio", "zaustavio", "okrenuo"], "note": "Odmah zatim Brka proverava jednu letvu, ona pukne i on padne u reku.", "src": "https://sr.wikiquote.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 4, "q": "Koji glumac igra Miška, Krstićevog sina i vozača?", "a": "Aleksandar Berček", "wrong": ["Bogdan Diklić", "Slavko Štimac", "Radoš Bajić"], "note": "Za ovu ulogu Berček je dobio Zlatnu arenu u Puli za epizodnu ulogu.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 4, "q": "Koji par se usput ukrcava u autobus, pravo sa venčanja?", "a": "Mladenci", "wrong": ["Pop i popadija", "Majka i ćerka", "Dva vojnika"], "note": "Pevač odmah počinje da se udvara mladoj, a nezreli mladoženja jede piletinu.", "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"},
-    {"level": 4, "q": "Koje životinje Krstić usput kupuje i unosi u autobus?", "a": "Prasiće", "wrong": ["Kokoške", "Jagnjad", "Ćurke"], "note": "Autobus ima poseban odeljak za svinje i peć na drva; zbog dima i živih prasića snimanje je bilo veoma teško.", "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"},
-    {"level": 5, "q": "Koji instrument svira mlađi muzikant (stariji svira harmoniku)?", "a": "Drombulje", "wrong": ["Frulu", "Tamburicu", "Usnu harmoniku"], "note": "Mali Nenad Kostić nije umeo da svira drombulje, pa je samo držao instrument u ustima.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 5, "q": "Koju zemlju Brka neprestano hvali kao uzor reda i discipline?", "a": "Nemačku", "wrong": ["Englesku", "Francusku", "Italiju"], "note": "Brka je germanofil – ironija je u tome što ga na kraju ubije upravo nemačka bomba.", "src": "http://www.shaviro.com/Blog/?p=558"},
-    {"level": 5, "q": "Kojim izgovorom kondukter odbija da pusti lovca u autobus koji je upravo stao?", "a": "Nije stanica", "wrong": ["Nema kartu", "Autobus je pun", "Pijan je"], "note": "Lovac mora da trči do propisane stanice da bi uhvatio autobus.", "src": "http://www.shaviro.com/Blog/?p=558"},
-    {"level": 5, "q": "Koja glumica igra mladu?", "a": "Neda Arnerić", "wrong": ["Milena Dravić", "Svetlana Bojković", "Ljiljana Blagojević"], "note": "Pri montaži su Šijanu predlagali da izbaci ljubavnu scenu u šumi, ali on je to odbio.", "src": "https://www.nportal.rs/vest/16416/vesti/kultura/film-ko-to-tamo-peva-nepoznatih-cinjenica"},
-    {"level": 5, "q": "Zašto ujutru 6. aprila autobus vozi sam kondukter Krstić?", "a": "Miška je mobilisala vojska", "wrong": ["Miško je ranjen", "Miško je zaspao", "Miško je pobegao s mladom"], "note": "Poručnik je noću mobilisao Miška zajedno sa autobusom.", "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"},
-    {"level": 6, "q": "Koliko kilometara je, prema Krstiću, Miško jednom za opkladu vozio vezanih očiju?", "a": "Dva", "wrong": ["Pet", "Deset", "Jedan"], "note": "Kad mu Brka ne veruje, Krstić sinu veže oči i vikne „Vozi, Miško!“.", "src": "https://mondo.ba/Magazin/Showtime/a607087/Ko-to-tamo-peva-citati.html"},
-    {"level": 6, "q": "Dovršite repliku uvređenog čiče: „Ma ko bre sirotinja? Ja? Daj … karata!“", "a": "pet", "wrong": ["dve", "deset", "sve"], "note": "Pevač je čiču nazvao sirotinjom kada se ovaj cenkao oko karte.", "src": "https://sr.wikiquote.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 6, "q": "Za kojom životinjom trči Brka („Pustite mene, ja sam brži i spretniji!“), pa ga lovac umalo upuca?", "a": "Zecom", "wrong": ["Lisicom", "Fazanom", "Srnom"], "note": "Baš dok se snimala ova scena, ekipi su ljudi u civilu oduzeli kameru – vlasti su sumnjale da je Tito umro.", "src": "https://www.kurir.rs/zabava/kultura/9609413/ekipi-filma-ko-to-tamo-peva-oduzeli-kameru"},
-    {"level": 6, "q": "Čija se sahrana odvija dok Krstić menja probušenu gumu?", "a": "Učitelja", "wrong": ["Popa", "Kmeta", "Žandara"], "note": "Ceremoniju prekida pucnjava zavađenih porodica, pa i pop beži u autobus.", "src": "https://tabanovic.com/0.peva.htm"},
-    {"level": 6, "q": "Od koje bolesti boluje Ćelavi, putnik koji stalno kašlje?", "a": "Tuberkuloze", "wrong": ["Astme", "Upale pluća", "Kolere"], "note": "U filmu se ta bolest naziva i „grudobolja“.", "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"},
-    {"level": 7, "q": "Brka stalno skuplja kamenje. Čime se bavi po zanimanju?", "a": "Geolog", "wrong": ["Apotekar", "Notar", "Učitelj"], "note": "Kad padne u reku, putnici misle da se udavio jer je imao „pune džepove kamenja“.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 7, "q": "Kojom rečju orač, smejući se, naređuje sinovima šta da rade sa gumama autobusa?", "a": "Buši", "wrong": ["Seci", "Udri", "Puštaj"], "note": "Najkrupnijeg sina igra Milovan Tasić (214 cm), košarkaš šampionske generacije Radničkog.", "src": "https://www.balkanspress.com/index.php/magazin/umetnost-kultura/2724-ovo-niste-znali-otkrivamo-sve-tajne-filma-ko-to-tamo-peva-video"},
-    {"level": 7, "q": "Koji glumac igra Aleksu Simića, starog ratnika?", "a": "Milivoje Mića Tomić", "wrong": ["Mija Aleksić", "Stevo Žigon", "Rastislav Jović"], "note": "Ulogu starca prvobitno je trebalo da igra Mija Aleksić, u verziji zamišljenoj kao TV drama.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 7, "q": "Aleksa Simić se ponosno predstavlja kao bivši vojnik kog čuvenog puka?", "a": "Gvozdenog puka", "wrong": ["Kraljeve garde", "Drinske divizije", "Moravske divizije"], "note": "Ceo naziv je Drugi pešadijski gvozdeni puk; Simić tom prilikom pokazuje ratno odlikovanje.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 7, "q": "Kuda mladenci putuju na medeni mesec?", "a": "Na more", "wrong": ["U Beč", "Na Zlatibor", "U Pariz"], "note": "Mladenci se putnicima pridružuju tek usput; pevač odmah počinje da se udvara mladoj.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 8, "q": "Prema Kovačeviću, na čemu je izvedena Vokijeva muzika za film umesto na pravim instrumentima?", "a": "Na flašama", "wrong": ["Na limenim kantama", "Na testeri", "Na češljevima"], "note": "Kovačević kaže da je zbog toga zvuk „vrlo neobičan“.", "src": "https://www.novosti.rs/kultura/vesti/902912/cenzorima-smetali-naslov-songovi-dusan-kovacevic-filmu-tamo-peva-koji-odabran-kan-klasik"},
-    {"level": 8, "q": "Gde Miško moli oca da ga opet odvede kada stignu u Beograd?", "a": "U zoološki vrt", "wrong": ["U bioskop", "Na vašar", "U cirkus"], "note": "Prvobitni kraj sa životinjama koje beže iz bombardovanog zoo-vrta nije snimljen zbog Titove smrti, pa je kasnije otvorio „Underground“.", "src": "https://zabavnik.com/zabava/filmovi-i-serije/ko-to-tamo-peva-kviz-dovrsi-replike-iz-legendarnog-jugoslovenskog-filma-ko-to-tamo-peva"},
-    {"level": 8, "q": "Dovršite lovčevu repliku: „Ne brinite, puška je …!“", "a": "zakočena", "wrong": ["ispravna", "stara", "pokvarena"], "note": "Puška ipak opali, pa ga Krstić izbaci iz autobusa.", "src": "https://sr.wikiquote.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 8, "q": "Koji reditelj je bio prvi izbor za režiju, ali je odustao zbog filma „Zemaljski dani teku“?", "a": "Goran Paskaljević", "wrong": ["Živojin Pavlović", "Goran Marković", "Srđan Karanović"], "note": "Tada je to trebalo da bude TV drama od 50 minuta u gradskom autobusu.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 8, "q": "Na kom lokalitetu je snimljen najveći deo filma?", "a": "Deliblatska peščara", "wrong": ["Fruška gora", "Obedska bara", "Carska bara"], "note": "Ekipa je svakog jutra oko 5 sati kretala ispred crkve Svetog Marka u Beogradu.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 9, "q": "Koliko kod konduktera Krstića košta karta do Beograda?", "a": "Dve banke", "wrong": ["Jedna banka", "Tri banke", "Pet banaka"], "note": "„Ma pusti čiču, nećeš da propadneš zbog dve banke“, dobacuje pevač.", "src": "https://zabavnik.com/zabava/filmovi-i-serije/ko-to-tamo-peva-kviz-dovrsi-replike-iz-legendarnog-jugoslovenskog-filma-ko-to-tamo-peva"},
-    {"level": 9, "q": "Šta lovac noću „samo razgleda“, a ono opali i podigne sve na noge?", "a": "Top", "wrong": ["Mitraljez", "Ručnu bombu", "Raketu"], "note": "Svi, pa i vojnici, skaču misleći da je rat počeo; lovac se pravda da ga „nije ni pipnuo“.", "src": "https://tabanovic.com/0.peva.htm"},
-    {"level": 9, "q": "Koja zagrebačka grupa ima pesmu „Tko to tamo pjeva“?", "a": "Azra", "wrong": ["Prljavo kazalište", "Haustor", "Film"], "note": "Pesma je na albumu „Filigranski pločnici“.", "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"},
-    {"level": 9, "q": "Ko neprimetno sedi na zadnjem sedištu pored prasića, a nije potpisan na špici?", "a": "Baba u crnini", "wrong": ["Deda sa šajkačom", "Seljanka sa kokoškom", "Žandar"], "note": "Šijan kaže da je to obična starica nađena usput; kad je „nema“, to je samo zbog lošeg osvetljenja.", "src": "https://web.archive.org/web/20150927201139/http://politikin-zabavnik.rs/pz/tekstovi/misko-i"},
-    {"level": 9, "q": "Koje marke je autobus korišćen u filmu?", "a": "Mercedes-Benz", "wrong": ["TAM", "FAP", "Škoda"], "note": "Model O 3500 proizvodi se tek od 1949, pa je autobus zapravo anahronizam za 1941.", "src": "https://www.danas.rs/kultura/sta-se-dogodilo-s-najpoznatijim-jugoslovenskim-autobusom/"},
-    {"level": 10, "q": "Ko je u studiju zaista odsvirao drombulje umesto malog Nenada Kostića?", "a": "Mića Đorđević", "wrong": ["Voki Kostić", "Miodrag Kostić", "Bora Dugić"], "note": "Nenad je u filmu samo „kobajagi“ držao drombulje u ustima.", "src": "https://www.telegraf.rs/jetset/muzicka-apoteka/3575552-upoznajte-ga-i-van-filma"},
-    {"level": 10, "q": "Mlađi muzikant Nenad Kostić kasnije je postao vozač GSP-a. Na kojoj liniji je vozio?", "a": "Na liniji 17", "wrong": ["Na liniji 26", "Na liniji 7", "Na liniji 65"], "note": "U filmu je imao 11 godina; za ulogu je dobio 1,5 miliona dinara.", "src": "https://www.nportal.rs/vest/16416/vesti/kultura/film-ko-to-tamo-peva-nepoznatih-cinjenica"},
-    {"level": 10, "q": "Od koje filmske kuće je iznajmljen autobus, koja ga i danas čuva u Zagrebu?", "a": "Jadran film", "wrong": ["Centar film", "Avala film", "Vardar film"], "note": "Isti autobus pojavio se i u filmovima „Okupacija u 26 slika“ i „Doviđenja u sledećem ratu“.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 10, "q": "Na festivalu u kom gradu je film 1981. dobio specijalnu nagradu žirija?", "a": "Montreal", "wrong": ["Toronto", "Čikago", "Njujork"], "note": "Iste godine prikazan je i u programu „Izvestan pogled“ u Kanu.", "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"},
-    {"level": 10, "q": "U kom beogradskom bioskopu, koji više ne postoji, je film imao premijeru?", "a": "Kozara", "wrong": ["Zvezda", "Balkan", "Jadran"], "note": "Na projekciji pred Umetničkim većem niko se nije nasmejao, a na premijeri se sala tresla od smeha.", "src": "https://web.archive.org/web/20150927201139/http://politikin-zabavnik.rs/pz/tekstovi/misko-i"}
+    {
+      "level": 1,
+      "q": "Ka kom gradu putuje autobus sa putnicima?",
+      "a": "Beograd",
+      "wrong": [
+        "Novi Sad",
+        "Niš",
+        "Kragujevac"
+      ],
+      "note": "Polazna stanica je udaljena svega stotinak kilometara od prestonice, ali put traje do sledećeg jutra.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 1,
+      "q": "Ko je režirao film „Ko to tamo peva“?",
+      "a": "Slobodan Šijan",
+      "wrong": [
+        "Emir Kusturica",
+        "Goran Marković",
+        "Srđan Karanović"
+      ],
+      "note": "Bio je to Šijanov prvi dugometražni igrani film; imao je tada 33 godine.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 1,
+      "q": "Dovršite repliku kojom kondukter Krstić stalno pokreće autobus: „Vozi, …!“",
+      "a": "Miško",
+      "wrong": [
+        "Mirko",
+        "Žiko",
+        "Slavko"
+      ],
+      "note": "„Vozi, Miško“ ušlo je u svakodnevni govor – izgovara se čim neko sedne u auto.",
+      "src": "https://www.danas.rs/zivot/al-ga-je-opravio-svaka-mu-cast-citati-iz-domacih-filmova-koji-se-koriste-u-svakodnevnom-zivotu/"
+    },
+    {
+      "level": 1,
+      "q": "Koji glumac igra konduktera Krstića, vlasnika autobusa?",
+      "a": "Pavle Vuisić",
+      "wrong": [
+        "Mija Aleksić",
+        "Bora Todorović",
+        "Velimir Bata Živojinović"
+      ],
+      "note": "Iako je važio za teškog saradnika, Vuisić je prema Šijanu svakog jutra prvi stizao na okupljanje ekipe.",
+      "src": "https://www.nportal.rs/vest/16416/vesti/kultura/film-ko-to-tamo-peva-nepoznatih-cinjenica"
+    },
+    {
+      "level": 1,
+      "q": "Šta dočeka putnike kada ujutru konačno stignu u Beograd?",
+      "a": "Bombardovanje",
+      "wrong": [
+        "Poplava",
+        "Vojna parada",
+        "Zemljotres"
+      ],
+      "note": "Stižu 6. aprila 1941, usred napada nemačke avijacije na grad.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 2,
+      "q": "U kakvom su srodstvu kondukter Krstić i vozač Miško?",
+      "a": "Otac i sin",
+      "wrong": [
+        "Braća",
+        "Stric i sinovac",
+        "Deda i unuk"
+      ],
+      "note": "Otac je kondukter i vlasnik, a sin Miško „vozač neslućenih mogućnosti“.",
+      "src": "https://web.archive.org/web/20150927201139/http://politikin-zabavnik.rs/pz/tekstovi/misko-i"
+    },
+    {
+      "level": 2,
+      "q": "Ko je napisao scenario za film?",
+      "a": "Dušan Kovačević",
+      "wrong": [
+        "Gordan Mihić",
+        "Ljubomir Simović",
+        "Aleksandar Popović"
+      ],
+      "note": "Kovačević kaže da je priča inspirisana istinitim događajem: taj autobus je zaista vozio tog dana.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 2,
+      "q": "Koje godine se odvija radnja filma?",
+      "a": "1941.",
+      "wrong": [
+        "1914.",
+        "1939.",
+        "1944."
+      ],
+      "note": "Radnja se dešava dan pred napad sila Osovine na Kraljevinu Jugoslaviju (Aprilski rat).",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 2,
+      "q": "Koji glumac igra Brku?",
+      "a": "Danilo Bata Stojković",
+      "wrong": [
+        "Bora Todorović",
+        "Mija Aleksić",
+        "Taško Načić"
+      ],
+      "note": "Brka je uštogljeni gospodin koji sve vreme drži predavanja ostalim putnicima.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 2,
+      "q": "Koja dvojica putnika jedina preživljavaju bombu koja pogodi autobus?",
+      "a": "Romski muzikanti",
+      "wrong": [
+        "Pevač i mlada",
+        "Krstić i Miško",
+        "Brka i lovac"
+      ],
+      "note": "Preživeli su baš zato što su ih ostali putnici, tukući ih, izbacili iz autobusa.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 3,
+      "q": "Koji natpis (ime firme) stoji na autobusu?",
+      "a": "Krstić i sin",
+      "wrong": [
+        "Krstić i drug",
+        "Braća Krstić",
+        "Krstić-prevoz"
+      ],
+      "note": "Jadran film, koji i danas čuva autobus, odbio je više ponuda da ga proda.",
+      "src": "https://www.danas.rs/kultura/sta-se-dogodilo-s-najpoznatijim-jugoslovenskim-autobusom/"
+    },
+    {
+      "level": 3,
+      "q": "Dovršite stih kojim počinje pesma muzikanata: „Sviće zora u …“",
+      "a": "subotu",
+      "wrong": [
+        "nedelju",
+        "petak",
+        "ponedeljak"
+      ],
+      "note": "Pesma „Za Beograd“ poznata je i po tom početnom stihu; muzikanti je pevaju pravo u kameru.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 3,
+      "q": "Koji glumac igra šlager-pevača?",
+      "a": "Dragan Nikolić",
+      "wrong": [
+        "Ljubiša Samardžić",
+        "Predrag Miki Manojlović",
+        "Žarko Laušević"
+      ],
+      "note": "Ljubiša Samardžić je odbio ulogu, a Nikolić je uskočio svega nekoliko dana pred snimanje.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 3,
+      "q": "Dovršite čuveni dijalog iz šume. Miško: „Tata, ja bih ovo radio.“ Krstić: „I tata bi, …“",
+      "a": "sine",
+      "wrong": [
+        "Miško",
+        "sinko",
+        "dete"
+      ],
+      "note": "Prema snimatelju Boti Nikoliću, ljubavna scena uz koju ide ova replika dopisana je naknadno.",
+      "src": "https://sr.wikiquote.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 3,
+      "q": "Šta se desi Brki dok ubeđuje putnike da je klimavi drveni most siguran?",
+      "a": "Padne u reku",
+      "wrong": [
+        "Slomi nogu",
+        "Upadne u blato",
+        "Ostane zaglavljen na mostu"
+      ],
+      "note": "Kasnije izroni živ uz reči „Umalo se ne udavih“.",
+      "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"
+    },
+    {
+      "level": 4,
+      "q": "Ko je kompozitor muzike za film, uključujući pesmu „Za Beograd“?",
+      "a": "Vojislav Voki Kostić",
+      "wrong": [
+        "Zoran Simjanović",
+        "Kornelije Kovač",
+        "Goran Bregović"
+      ],
+      "note": "Muzikanti Miodrag i Nenad Kostić nisu u srodstvu sa kompozitorom, iako nose isto prezime.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 4,
+      "q": "Dovršite Brkinu repliku kod mosta: „Da se ja pitam, ja bih … autobus ovuda.“",
+      "a": "proterao",
+      "wrong": [
+        "vratio",
+        "zaustavio",
+        "okrenuo"
+      ],
+      "note": "Odmah zatim Brka proverava jednu letvu, ona pukne i on padne u reku.",
+      "src": "https://sr.wikiquote.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 4,
+      "q": "Koji glumac igra Miška, Krstićevog sina i vozača?",
+      "a": "Aleksandar Berček",
+      "wrong": [
+        "Bogdan Diklić",
+        "Slavko Štimac",
+        "Radoš Bajić"
+      ],
+      "note": "Za ovu ulogu Berček je dobio Zlatnu arenu u Puli za epizodnu ulogu.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 4,
+      "q": "Koji par se usput ukrcava u autobus, pravo sa venčanja?",
+      "a": "Mladenci",
+      "wrong": [
+        "Pop i popadija",
+        "Majka i ćerka",
+        "Dva vojnika"
+      ],
+      "note": "Pevač odmah počinje da se udvara mladoj, a nezreli mladoženja jede piletinu.",
+      "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"
+    },
+    {
+      "level": 4,
+      "q": "Koje životinje Krstić usput kupuje i unosi u autobus?",
+      "a": "Prasiće",
+      "wrong": [
+        "Kokoške",
+        "Jagnjad",
+        "Ćurke"
+      ],
+      "note": "Autobus ima poseban odeljak za svinje i peć na drva; zbog dima i živih prasića snimanje je bilo veoma teško.",
+      "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"
+    },
+    {
+      "level": 5,
+      "q": "Koji instrument svira mlađi muzikant (stariji svira harmoniku)?",
+      "a": "Drombulje",
+      "wrong": [
+        "Frulu",
+        "Tamburicu",
+        "Usnu harmoniku"
+      ],
+      "note": "Mali Nenad Kostić nije umeo da svira drombulje, pa je samo držao instrument u ustima.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 5,
+      "q": "Koju zemlju Brka neprestano hvali kao uzor reda i discipline?",
+      "a": "Nemačku",
+      "wrong": [
+        "Englesku",
+        "Francusku",
+        "Italiju"
+      ],
+      "note": "Brka je germanofil – ironija je u tome što ga na kraju ubije upravo nemačka bomba.",
+      "src": "http://www.shaviro.com/Blog/?p=558"
+    },
+    {
+      "level": 5,
+      "q": "Kojim izgovorom kondukter odbija da pusti lovca u autobus koji je upravo stao?",
+      "a": "Nije stanica",
+      "wrong": [
+        "Nema kartu",
+        "Autobus je pun",
+        "Pijan je"
+      ],
+      "note": "Lovac mora da trči do propisane stanice da bi uhvatio autobus.",
+      "src": "http://www.shaviro.com/Blog/?p=558"
+    },
+    {
+      "level": 5,
+      "q": "Koja glumica igra mladu?",
+      "a": "Neda Arnerić",
+      "wrong": [
+        "Milena Dravić",
+        "Svetlana Bojković",
+        "Ljiljana Blagojević"
+      ],
+      "note": "Pri montaži su Šijanu predlagali da izbaci ljubavnu scenu u šumi, ali on je to odbio.",
+      "src": "https://www.nportal.rs/vest/16416/vesti/kultura/film-ko-to-tamo-peva-nepoznatih-cinjenica"
+    },
+    {
+      "level": 5,
+      "q": "Zašto ujutru 6. aprila autobus vozi sam kondukter Krstić?",
+      "a": "Miška je mobilisala vojska",
+      "wrong": [
+        "Miško je ranjen",
+        "Miško je zaspao",
+        "Miško je pobegao s mladom"
+      ],
+      "note": "Poručnik je noću mobilisao Miška zajedno sa autobusom.",
+      "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"
+    },
+    {
+      "level": 6,
+      "q": "Koliko kilometara je, prema Krstiću, Miško jednom za opkladu vozio vezanih očiju?",
+      "a": "Dva",
+      "wrong": [
+        "Pet",
+        "Deset",
+        "Jedan"
+      ],
+      "note": "Kad mu Brka ne veruje, Krstić sinu veže oči i vikne „Vozi, Miško!“.",
+      "src": "https://mondo.ba/Magazin/Showtime/a607087/Ko-to-tamo-peva-citati.html"
+    },
+    {
+      "level": 6,
+      "q": "Dovršite repliku uvređenog čiče: „Ma ko bre sirotinja? Ja? Daj … karata!“",
+      "a": "pet",
+      "wrong": [
+        "dve",
+        "deset",
+        "sve"
+      ],
+      "note": "Pevač je čiču nazvao sirotinjom kada se ovaj cenkao oko karte.",
+      "src": "https://sr.wikiquote.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 6,
+      "q": "Za kojom životinjom trči Brka („Pustite mene, ja sam brži i spretniji!“), pa ga lovac umalo upuca?",
+      "a": "Zecom",
+      "wrong": [
+        "Lisicom",
+        "Fazanom",
+        "Srnom"
+      ],
+      "note": "Baš dok se snimala ova scena, ekipi su ljudi u civilu oduzeli kameru – vlasti su sumnjale da je Tito umro.",
+      "src": "https://www.kurir.rs/zabava/kultura/9609413/ekipi-filma-ko-to-tamo-peva-oduzeli-kameru"
+    },
+    {
+      "level": 6,
+      "q": "Čija se sahrana odvija dok Krstić menja probušenu gumu?",
+      "a": "Učitelja",
+      "wrong": [
+        "Popa",
+        "Kmeta",
+        "Žandara"
+      ],
+      "note": "Ceremoniju prekida pucnjava zavađenih porodica, pa i pop beži u autobus.",
+      "src": "https://tabanovic.com/0.peva.htm"
+    },
+    {
+      "level": 6,
+      "q": "Od koje bolesti boluje Ćelavi, putnik koji stalno kašlje?",
+      "a": "Tuberkuloze",
+      "wrong": [
+        "Astme",
+        "Upale pluća",
+        "Kolere"
+      ],
+      "note": "U filmu se ta bolest naziva i „grudobolja“.",
+      "src": "https://hr.wikipedia.org/wiki/Tko_to_tamo_pjeva"
+    },
+    {
+      "level": 7,
+      "q": "Brka stalno skuplja kamenje. Čime se bavi po zanimanju?",
+      "a": "Geolog",
+      "wrong": [
+        "Apotekar",
+        "Notar",
+        "Učitelj"
+      ],
+      "note": "Kad padne u reku, putnici misle da se udavio jer je imao „pune džepove kamenja“.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 7,
+      "q": "Kojom rečju orač, smejući se, naređuje sinovima šta da rade sa gumama autobusa?",
+      "a": "Buši",
+      "wrong": [
+        "Seci",
+        "Udri",
+        "Puštaj"
+      ],
+      "note": "Najkrupnijeg sina igra Milovan Tasić (214 cm), košarkaš šampionske generacije Radničkog.",
+      "src": "https://www.balkanspress.com/index.php/magazin/umetnost-kultura/2724-ovo-niste-znali-otkrivamo-sve-tajne-filma-ko-to-tamo-peva-video"
+    },
+    {
+      "level": 7,
+      "q": "Koji glumac igra Aleksu Simića, starog ratnika?",
+      "a": "Milivoje Mića Tomić",
+      "wrong": [
+        "Mija Aleksić",
+        "Stevo Žigon",
+        "Rastislav Jović"
+      ],
+      "note": "Ulogu starca prvobitno je trebalo da igra Mija Aleksić, u verziji zamišljenoj kao TV drama.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 7,
+      "q": "Aleksa Simić se ponosno predstavlja kao bivši vojnik kog čuvenog puka?",
+      "a": "Gvozdenog puka",
+      "wrong": [
+        "Kraljeve garde",
+        "Drinske divizije",
+        "Moravske divizije"
+      ],
+      "note": "Ceo naziv je Drugi pešadijski gvozdeni puk; Simić tom prilikom pokazuje ratno odlikovanje.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 7,
+      "q": "Kuda mladenci putuju na medeni mesec?",
+      "a": "Na more",
+      "wrong": [
+        "U Beč",
+        "Na Zlatibor",
+        "U Pariz"
+      ],
+      "note": "Mladenci se putnicima pridružuju tek usput; pevač odmah počinje da se udvara mladoj.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 8,
+      "q": "Prema Kovačeviću, na čemu je izvedena Vokijeva muzika za film umesto na pravim instrumentima?",
+      "a": "Na flašama",
+      "wrong": [
+        "Na limenim kantama",
+        "Na testeri",
+        "Na češljevima"
+      ],
+      "note": "Kovačević kaže da je zbog toga zvuk „vrlo neobičan“.",
+      "src": "https://www.novosti.rs/kultura/vesti/902912/cenzorima-smetali-naslov-songovi-dusan-kovacevic-filmu-tamo-peva-koji-odabran-kan-klasik"
+    },
+    {
+      "level": 8,
+      "q": "Gde Miško moli oca da ga opet odvede kada stignu u Beograd?",
+      "a": "U zoološki vrt",
+      "wrong": [
+        "U bioskop",
+        "Na vašar",
+        "U cirkus"
+      ],
+      "note": "Prvobitni kraj sa životinjama koje beže iz bombardovanog zoo-vrta nije snimljen zbog Titove smrti, pa je kasnije otvorio „Underground“.",
+      "src": "https://zabavnik.com/zabava/filmovi-i-serije/ko-to-tamo-peva-kviz-dovrsi-replike-iz-legendarnog-jugoslovenskog-filma-ko-to-tamo-peva"
+    },
+    {
+      "level": 8,
+      "q": "Dovršite lovčevu repliku: „Ne brinite, puška je …!“",
+      "a": "zakočena",
+      "wrong": [
+        "ispravna",
+        "stara",
+        "pokvarena"
+      ],
+      "note": "Puška ipak opali, pa ga Krstić izbaci iz autobusa.",
+      "src": "https://sr.wikiquote.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 8,
+      "q": "Koji reditelj je bio prvi izbor za režiju, ali je odustao zbog filma „Zemaljski dani teku“?",
+      "a": "Goran Paskaljević",
+      "wrong": [
+        "Živojin Pavlović",
+        "Goran Marković",
+        "Srđan Karanović"
+      ],
+      "note": "Tada je to trebalo da bude TV drama od 50 minuta u gradskom autobusu.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 8,
+      "q": "Na kom lokalitetu je snimljen najveći deo filma?",
+      "a": "Deliblatska peščara",
+      "wrong": [
+        "Fruška gora",
+        "Obedska bara",
+        "Carska bara"
+      ],
+      "note": "Ekipa je svakog jutra oko 5 sati kretala ispred crkve Svetog Marka u Beogradu.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 9,
+      "q": "Koliko kod konduktera Krstića košta karta do Beograda?",
+      "a": "Dve banke",
+      "wrong": [
+        "Jedna banka",
+        "Tri banke",
+        "Pet banaka"
+      ],
+      "note": "„Ma pusti čiču, nećeš da propadneš zbog dve banke“, dobacuje pevač.",
+      "src": "https://zabavnik.com/zabava/filmovi-i-serije/ko-to-tamo-peva-kviz-dovrsi-replike-iz-legendarnog-jugoslovenskog-filma-ko-to-tamo-peva"
+    },
+    {
+      "level": 9,
+      "q": "Šta lovac noću „samo razgleda“, a ono opali i podigne sve na noge?",
+      "a": "Top",
+      "wrong": [
+        "Mitraljez",
+        "Ručnu bombu",
+        "Raketu"
+      ],
+      "note": "Svi, pa i vojnici, skaču misleći da je rat počeo; lovac se pravda da ga „nije ni pipnuo“.",
+      "src": "https://tabanovic.com/0.peva.htm"
+    },
+    {
+      "level": 9,
+      "q": "Koja zagrebačka grupa ima pesmu „Tko to tamo pjeva“?",
+      "a": "Azra",
+      "wrong": [
+        "Prljavo kazalište",
+        "Haustor",
+        "Film"
+      ],
+      "note": "Pesma je na albumu „Filigranski pločnici“.",
+      "src": "https://sr.wikipedia.org/sr-el/Ko_to_tamo_peva"
+    },
+    {
+      "level": 9,
+      "q": "Ko neprimetno sedi na zadnjem sedištu pored prasića, a nije potpisan na špici?",
+      "a": "Baba u crnini",
+      "wrong": [
+        "Deda sa šajkačom",
+        "Seljanka sa kokoškom",
+        "Žandar"
+      ],
+      "note": "Šijan kaže da je to obična starica nađena usput; kad je „nema“, to je samo zbog lošeg osvetljenja.",
+      "src": "https://web.archive.org/web/20150927201139/http://politikin-zabavnik.rs/pz/tekstovi/misko-i"
+    },
+    {
+      "level": 9,
+      "q": "Koje marke je autobus korišćen u filmu?",
+      "a": "Mercedes-Benz",
+      "wrong": [
+        "TAM",
+        "FAP",
+        "Škoda"
+      ],
+      "note": "Model O 3500 proizvodi se tek od 1949, pa je autobus zapravo anahronizam za 1941.",
+      "src": "https://www.danas.rs/kultura/sta-se-dogodilo-s-najpoznatijim-jugoslovenskim-autobusom/"
+    },
+    {
+      "level": 10,
+      "q": "Ko je u studiju zaista odsvirao instrument mlađeg muzikanta umesto malog Nenada Kostića?",
+      "a": "Mića Đorđević",
+      "wrong": [
+        "Voki Kostić",
+        "Miodrag Kostić",
+        "Bora Dugić"
+      ],
+      "note": "Nenad je u filmu samo „kobajagi“ držao drombulje u ustima.",
+      "src": "https://www.telegraf.rs/jetset/muzicka-apoteka/3575552-upoznajte-ga-i-van-filma"
+    },
+    {
+      "level": 10,
+      "q": "Mlađi muzikant Nenad Kostić kasnije je postao vozač GSP-a. Na kojoj liniji je vozio?",
+      "a": "Na liniji 17",
+      "wrong": [
+        "Na liniji 26",
+        "Na liniji 7",
+        "Na liniji 65"
+      ],
+      "note": "U filmu je imao 11 godina; za ulogu je dobio 1,5 miliona dinara.",
+      "src": "https://www.nportal.rs/vest/16416/vesti/kultura/film-ko-to-tamo-peva-nepoznatih-cinjenica"
+    },
+    {
+      "level": 10,
+      "q": "Od koje filmske kuće je iznajmljen autobus, koja ga i danas čuva u Zagrebu?",
+      "a": "Jadran film",
+      "wrong": [
+        "Centar film",
+        "Avala film",
+        "Vardar film"
+      ],
+      "note": "Isti autobus pojavio se i u filmovima „Okupacija u 26 slika“ i „Doviđenja u sledećem ratu“.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 10,
+      "q": "Na festivalu u kom gradu je film 1981. dobio specijalnu nagradu žirija?",
+      "a": "Montreal",
+      "wrong": [
+        "Toronto",
+        "Čikago",
+        "Njujork"
+      ],
+      "note": "Iste godine prikazan je i u programu „Izvestan pogled“ u Kanu.",
+      "src": "https://en.wikipedia.org/wiki/Who%27s_Singin%27_Over_There%3F"
+    },
+    {
+      "level": 10,
+      "q": "U kom beogradskom bioskopu, koji više ne postoji, je film imao premijeru?",
+      "a": "Kozara",
+      "wrong": [
+        "Zvezda",
+        "Balkan",
+        "Jadran"
+      ],
+      "note": "Na projekciji pred Umetničkim većem niko se nije nasmejao, a na premijeri se sala tresla od smeha.",
+      "src": "https://web.archive.org/web/20150927201139/http://politikin-zabavnik.rs/pz/tekstovi/misko-i"
+    }
   ]
 }

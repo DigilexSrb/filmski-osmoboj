@@ -217,11 +217,11 @@ details.st .a{font-family:var(--serif);font-weight:700;color:var(--gold2);font-s
   <button class="chip" id="scriptBtn" title="Latinica / Ćirilica">Ћирилица</button>
 </div></header>
 <main class="wrap" id="app"></main>
-<script src="quiz-data.js?v=4"></script>
+<script src="quiz-data.js?v=5"></script>
 <script>
 /* automatsko osvežavanje kad izađe nova verzija (zaobilazi keš pregledača) */
 (function () {
-  var APP_VERSION = "4";
+  var APP_VERSION = "5";
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (v) {
     v = (v || "").trim();
     if (v && v !== APP_VERSION && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v);
@@ -421,7 +421,6 @@ function viewFilm() {
     <div class="kicker">${h(`Oblast ${f.num}`)}</div>
     <h2>${h(f.title)}</h2>
     <p class="meta2">${h(`${f.year} · režija: ${f.director}`)}</p>
-    ${f.blurb ? `<p>${h(f.blurb)}</p>` : ""}
   </div>
   <div class="big" style="grid-template-columns:1fr;margin-top:16px">
     <button class="bigbtn gold" data-round="rand"><b>${h("🎲 Nova runda")}</b><span>${h("10 nasumičnih pitanja, po jedno sa svakog nivoa — prvo ona koja još niste videli")}</span></button>
