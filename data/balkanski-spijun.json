@@ -1,0 +1,369 @@
+{
+  "id": "balkanski-spijun",
+  "title": "Balkanski špijun",
+  "year": 1984,
+  "director": "Dušan Kovačević i Božidar Nikolić",
+  "blurb": "Crna komedija o bivšem staljinisti Iliji Čvoroviću koji, posle rutinskog razgovora u policiji, postaje ubeđen da je njegov podstanar, krojač koji se vratio iz Francuske, strani špijun.",
+  "questions": [
+    {
+      "level": 1,
+      "q": "Koji glumac igra glavnu ulogu, paranoičnog Iliju Čvorovića?",
+      "a": "Danilo Bata Stojković",
+      "wrong": [
+        "Pavle Vuisić",
+        "Zoran Radmilović",
+        "Taško Načić"
+      ],
+      "note": "Bata Stojković je Iliju igrao i u pozorišnoj praizvedbi drame 1983, a za filmsku ulogu dobio je Zlatnu arenu u Puli.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 1,
+      "q": "Koga Ilija Čvorović sumnjiči da je strani špijun i neprijatelj države?",
+      "a": "Svog podstanara Petra Jakovljevića",
+      "wrong": [
+        "Svog brata Đuru",
+        "Inspektora Dražića",
+        "Svog komšiju molera"
+      ],
+      "note": "Sumnja počinje kada policija Iliju na rutinskom razgovoru pita o njegovom podstanaru.",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 1,
+      "q": "Ko je napisao istoimenu dramu po kojoj je film snimljen, a potpisuje i scenario?",
+      "a": "Dušan Kovačević",
+      "wrong": [
+        "Aleksandar Popović",
+        "Ljubomir Simović",
+        "Gordan Mihić"
+      ],
+      "note": "Kovačević je film i režirao, zajedno sa Božidarom Nikolićem.",
+      "src": "https://sr.wikipedia.org/sr-el/Dušan_Kovačević"
+    },
+    {
+      "level": 2,
+      "q": "Iz koje zemlje se Petar Jakovljević vratio posle dvadeset godina provedenih tamo?",
+      "a": "Iz Francuske",
+      "wrong": [
+        "Iz Nemačke",
+        "Iz Švajcarske",
+        "Iz Italije"
+      ],
+      "note": "Petar je 20 godina živeo i radio u Parizu, što ga u Ilijinim očima čini agentom „imperijalističkih sila“.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 2,
+      "q": "Koji glumac igra podstanara Petra Jakovljevića?",
+      "a": "Bora Todorović",
+      "wrong": [
+        "Ljubiša Samardžić",
+        "Dragan Nikolić",
+        "Rade Šerbedžija"
+      ],
+      "note": "Petar dolazi kod Ilije da se oprosti pred let za Njujork, a završi vezan za stolicu.",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 2,
+      "q": "U kom gradu se odvija radnja filma?",
+      "a": "U Beogradu",
+      "wrong": [
+        "U Novom Sadu",
+        "U Zagrebu",
+        "U Nišu"
+      ],
+      "note": "Ilija je Beograđanin koga lokalna policija poziva na „rutinski razgovor“.",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 3,
+      "q": "Koja glumica igra Ilijinu ženu Danicu Čvorović?",
+      "a": "Mira Banjac",
+      "wrong": [
+        "Olivera Marković",
+        "Ružica Sokić",
+        "Gordana Kosanović"
+      ],
+      "note": "Danica je više zabrinuta zbog ćerke koja godinama ne može da nađe posao nego zbog „špijuna“.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 3,
+      "q": "Kako se zove Ilijin brat koji mu pomaže u praćenju i „saslušavanju“ osumnjičenih?",
+      "a": "Đura",
+      "wrong": [
+        "Mitar",
+        "Laza",
+        "Bora"
+      ],
+      "note": "Đura u svom podrumu vezuje i tuče Petrove poznanike dok ne „priznaju“.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 3,
+      "q": "Kojim zanatom se bavi Petar Jakovljević?",
+      "a": "Krojač",
+      "wrong": [
+        "Obućar",
+        "Časovničar",
+        "Frizer"
+      ],
+      "note": "Krojač povratnik iz Francuske je, po Iliji, idealna „maska“ za špijuna.",
+      "src": "https://kinotuskanac.hr/movie/balkanski-spijun"
+    },
+    {
+      "level": 4,
+      "q": "Koji glumac igra Ilijinog brata Đuru Čvorovića?",
+      "a": "Zvonko Lepetić",
+      "wrong": [
+        "Pavle Vuisić",
+        "Petar Kralj",
+        "Taško Načić"
+      ],
+      "note": "U pozorišnoj praizvedbi u JDP-u Đuru je igrao Josif Tatić.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 4,
+      "q": "Koja glumica igra Ilijinu ćerku Sonju?",
+      "a": "Sonja Savić",
+      "wrong": [
+        "Anica Dobra",
+        "Gorica Popović",
+        "Mirjana Karanović"
+      ],
+      "note": "Lik i glumica nose isto ime – Sonja.",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 4,
+      "q": "Na kom zloglasnom ostrvu-zatvoru je Ilija robijao zbog svog staljinizma?",
+      "a": "Na Golom otoku",
+      "wrong": [
+        "Na Svetom Grguru",
+        "Na Mamuli",
+        "Na Visu"
+      ],
+      "note": "Ilija je stradao posle raskida Tita sa Staljinom, pa sada želi da „popravi“ grešku iz prošlosti.",
+      "src": "https://kinotuskanac.hr/movie/balkanski-spijun"
+    },
+    {
+      "level": 5,
+      "q": "Dopunite poznatu rečenicu iz filma: „Oni sve rade javno, da ne bi izgledalo …!“",
+      "a": "tajno",
+      "wrong": [
+        "sumnjivo",
+        "opasno",
+        "čudno"
+      ],
+      "note": "Jedna od najcitiranijih rečenica filma, koja sažima Ilijinu paranoju.",
+      "src": "https://sr.wikiquote.org/wiki/Балкански_шпијун"
+    },
+    {
+      "level": 5,
+      "q": "Šta Ilija kupuje da bi uhodio Petra i njegove prijatelje?",
+      "a": "Fotoaparat sa teleobjektivom",
+      "wrong": [
+        "Dvogled",
+        "Magnetofon",
+        "Radio-stanicu"
+      ],
+      "note": "S aparatom prati Petra i društvo od banje do šetnje po šumi.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 5,
+      "q": "Ko prati Iliju dok u završnoj sceni na sve četiri puzi ulicom za Petrom?",
+      "a": "Njegov pas",
+      "wrong": [
+        "Brat Đura",
+        "Žena Danica",
+        "Inspektor Dražić"
+      ],
+      "note": "Pre toga Ilija doživljava srčani udar, a Petar, još vezan za stolicu, pozove hitnu pomoć i ode na avion.",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 6,
+      "q": "Kako se preziva inspektor državne bezbednosti s kojim Ilija razgovara?",
+      "a": "Dražić",
+      "wrong": [
+        "Popović",
+        "Simić",
+        "Marković"
+      ],
+      "note": "Posle razgovora s inspektorom Dražićem Ilija kreće u sopstvenu „istragu“.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 6,
+      "q": "Koje godine je film „Balkanski špijun“ premijerno prikazan?",
+      "a": "1984.",
+      "wrong": [
+        "1981.",
+        "1983.",
+        "1986."
+      ],
+      "note": "Premijera je bila 23. februara 1984, godinu dana posle pozorišne praizvedbe drame.",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 6,
+      "q": "Na kom domaćem filmskom festivalu je film 1984. proglašen najboljim filmom, a Bata Stojković najboljim glumcem?",
+      "a": "U Puli",
+      "wrong": [
+        "U Nišu",
+        "U Herceg Novom",
+        "Na FEST-u u Beogradu"
+      ],
+      "note": "Film je dobio Veliku zlatnu arenu za najbolji film, a Stojković Zlatnu arenu za glavnu mušku ulogu.",
+      "src": "https://kinotuskanac.hr/movie/balkanski-spijun"
+    },
+    {
+      "level": 7,
+      "q": "Koji glumac igra inspektora Dražića?",
+      "a": "Milan Štrljić",
+      "wrong": [
+        "Ljuba Tadić",
+        "Petar Božović",
+        "Svetozar Cvetković"
+      ],
+      "note": "U pozorišnoj praizvedbi inspektora Dražića igrao je Branislav Lečić.",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 7,
+      "q": "Ko je, pored Dušana Kovačevića, korežirao film?",
+      "a": "Božidar Nikolić",
+      "wrong": [
+        "Slobodan Šijan",
+        "Goran Marković",
+        "Srđan Karanović"
+      ],
+      "note": "Kovačević nije imao dovoljno režijskog iskustva, pa mu se kao korežiser pridružio iskusni snimatelj.",
+      "src": "https://kinotuskanac.hr/movie/balkanski-spijun"
+    },
+    {
+      "level": 7,
+      "q": "Koji legendarni glumac se u filmu pojavljuje u maloj ulozi prodavca palačinki (palačinkara)?",
+      "a": "Velimir Bata Živojinović",
+      "wrong": [
+        "Pavle Vuisić",
+        "Ljubiša Samardžić",
+        "Dragomir Bojanić Gidra"
+      ],
+      "note": "U filmu tako igraju dva „Bate“ – Stojković i Živojinović.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 8,
+      "q": "Ko je komponovao muziku za film?",
+      "a": "Vojislav Voki Kostić",
+      "wrong": [
+        "Zoran Simjanović",
+        "Kornelije Kovač",
+        "Zoran Hristić"
+      ],
+      "note": "Vojislav Kostić je jedan od najznačajnijih kompozitora filmske muzike u jugoslovenskoj kinematografiji.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 8,
+      "q": "Koji fakultet je završila Ilijina ćerka Sonja, koja godinama ne može da nađe posao?",
+      "a": "Stomatologiju",
+      "wrong": [
+        "Pravo",
+        "Farmaciju",
+        "Arhitekturu"
+      ],
+      "note": "Sonja je jedina u kući koja oca otvoreno smatra bolesnim čovekom.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    },
+    {
+      "level": 8,
+      "q": "Koji glumac igra profesora, jednog od Petrovih prijatelja koji „priznaje sve“?",
+      "a": "Predrag Laković",
+      "wrong": [
+        "Ljuba Tadić",
+        "Rade Marković",
+        "Mihajlo Bata Paskaljević"
+      ],
+      "note": "Đura odlazi po profesora koji je „sve priznao“ dok Ilija i Petar ostaju sami – tada Ilija dobija srčani udar.",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 9,
+      "q": "Dopunite puno ime podstanara: Petar … Jakovljević?",
+      "a": "Markov",
+      "wrong": [
+        "Jovanov",
+        "Pavlov",
+        "Ilijin"
+      ],
+      "note": "U nekim izvorima lik se navodi samo kao Petar Jakovljević.",
+      "src": "https://kinotuskanac.hr/movie/balkanski-spijun"
+    },
+    {
+      "level": 9,
+      "q": "Na festivalu u kom inostranom gradu je film 1984. nagrađen za najbolji scenario?",
+      "a": "U Montrealu",
+      "wrong": [
+        "U Kanu",
+        "U Veneciji",
+        "U Karlovim Varima"
+      ],
+      "note": "Reč je o Svetskom filmskom festivalu u Montrealu (Montréal World Film Festival).",
+      "src": "https://en.wikipedia.org/wiki/Balkan_Spy"
+    },
+    {
+      "level": 9,
+      "q": "Koju je funkciju na filmu, pored korežije, imao Božidar Nikolić?",
+      "a": "Direktor fotografije (snimatelj)",
+      "wrong": [
+        "Montažer",
+        "Scenograf",
+        "Kompozitor"
+      ],
+      "note": "Nikolić je bio iskusan snimatelj, pa je preuzeo i kameru i deo režije.",
+      "src": "https://kinotuskanac.hr/movie/balkanski-spijun"
+    },
+    {
+      "level": 10,
+      "q": "U kom beogradskom pozorištu je drama „Balkanski špijun“ praizvedena 1983, godinu dana pre filma?",
+      "a": "U Jugoslovenskom dramskom pozorištu",
+      "wrong": [
+        "U Ateljeu 212",
+        "U Narodnom pozorištu",
+        "U Beogradskom dramskom pozorištu"
+      ],
+      "note": "Premijera je bila 12. aprila 1983, u režiji Dušana Jovanovića, a predstava je doživela oko 250 izvođenja.",
+      "src": "https://teatroslov.mpus.org.rs/predstave.php?id=4788"
+    },
+    {
+      "level": 10,
+      "q": "Koja glumica, koja u filmu igra novinarku, je u pozorišnoj praizvedbi drame igrala Danicu Čvorović?",
+      "a": "Branka Petrić",
+      "wrong": [
+        "Ružica Sokić",
+        "Olivera Marković",
+        "Stanislava Pešić"
+      ],
+      "note": "U filmu je ulogu Danice preuzela Mira Banjac, a Branka Petrić je dobila manju ulogu novinarke.",
+      "src": "https://teatroslov.mpus.org.rs/predstave.php?id=4788"
+    },
+    {
+      "level": 10,
+      "q": "Ko je montirao film „Balkanski špijun“?",
+      "a": "Andrija Zafranović",
+      "wrong": [
+        "Snežana Ivanović",
+        "Branka Čeperac",
+        "Petar Putniković"
+      ],
+      "note": "Film traje 95 minuta, a producirao ga je beogradski Union film.",
+      "src": "https://sr.wikipedia.org/sr-el/Balkanski_špijun"
+    }
+  ]
+}
