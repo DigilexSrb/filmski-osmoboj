@@ -453,13 +453,13 @@ window.QUIZ_DATA = [
    {
     "level": 8,
     "q": "U tuči sa huliganima jedan fudbaler dobacuje: „Pazi mu na košulju, …”",
-    "a": "ljutiće se tata",
+    "a": "tatica će da se ljuti (ljutiće se tata)",
     "wrong": [
      "nije njegova",
      "skupa je",
      "mama će da plače"
     ],
-    "note": "Replika je upućena bahatom Radetu Pašiću.",
+    "note": "Replika je upućena bahatom Radetu Pašiću. Vikipedija je navodi kao „ljutiće se tata”, a u filmu se čuje „tatica će da se ljuti”; priznaje se oba.",
     "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!_(TV_serija)"
    },
    {
