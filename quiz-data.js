@@ -1890,7 +1890,7 @@ window.QUIZ_DATA = [
    {
     "level": 2,
     "q": "Protiv kog favorizovanog engleskog kluba igra Istvič u utakmici koju junaci prate iz kladionice?",
-    "a": "Mančester junajted",
+    "a": "Mančester junajted (Manchester United)",
     "wrong": [
      "Liverpul",
      "Arsenal",
@@ -2190,7 +2190,7 @@ window.QUIZ_DATA = [
    {
     "level": 10,
     "q": "Koji fudbaler Mančester junajteda, prema eksplikaciji reditelja, puca penal Kenguru?",
-    "a": "Pol Skols",
+    "a": "Pol Skols (Paul Scholes)",
     "wrong": [
      "Rajan Gigs",
      "Rud van Nistelroj",

@@ -12,7 +12,8 @@ Trening za „Filmski osmoboj" (Random pab kviz, Pivnica Portirnica): 8 kultnih 
 8. Zona Zamfirova
 
 ## Načini igre
-- **Pub kviz**: sami odgovarate, pa otkrijete odgovor i označite da li ste znali.
+- **Upiši odgovor**: kucate odgovor, aplikacija proverava (prašta kvačice, padeže i sitne greške); ako je netačno, prikaže tačan odgovor.
+- **Usmeno**: odgovarate naglas, otkrijete odgovor i sami označite da li ste znali.
 - **Ponuđeni odgovori**: 4 ponuđena odgovora.
 - **Veliki osmoboj**: simulacija celog kviza (8 × 10 pitanja, nasumično iz baze).
 - **Ponovi greške**: samo pitanja koja niste znali.

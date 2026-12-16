@@ -5,129 +5,208 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Filmski osmoboj — trening</title>
 <meta name="description" content="Trening kviz: 8 kultnih domaćih filmova, pitanja od lakših ka težim.">
-<meta name="theme-color" content="#0a1a26">
+<meta name="theme-color" content="#13100d">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0a1a26; --bg2:#0f2535; --card:#132e42; --card2:#183a53; --line:#24506e;
-  --ink:#eaf4fa; --muted:#93b3c7; --teal:#35b6d6; --gold:#f3c74f; --gold2:#ffdf85;
-  --ok:#3ccf8e; --bad:#ff6b6b; --radius:16px;
+  --bg:#13100d; --surface:#1d1915; --surface2:#26211b; --surface3:#302920; --line:#3b3329; --line2:#4a4034;
+  --ink:#f4ead6; --ink2:#d9ccb4; --muted:#9e917c; --dim:#6f6555;
+  --red:#d2483b; --red2:#e8604f; --gold:#e6b04a; --gold2:#f5cd7a; --teal:#6aa99f;
+  --ok:#7dbb76; --bad:#e2655a; --radius:18px;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:Manrope,Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
 body{
-  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-  background:radial-gradient(1200px 600px at 50% -200px,#16415f 0%,var(--bg) 60%) fixed,var(--bg);
-  color:var(--ink); min-height:100vh; line-height:1.45;
-  -webkit-tap-highlight-color:transparent;
+  font-family:var(--sans); color:var(--ink); line-height:1.5; min-height:100vh;
+  background:
+    radial-gradient(900px 520px at 50% -140px, rgba(230,176,74,.16), transparent 70%),
+    radial-gradient(700px 500px at 100% 100%, rgba(210,72,59,.10), transparent 70%),
+    var(--bg);
+  background-attachment:fixed;
+  -webkit-tap-highlight-color:transparent; -webkit-font-smoothing:antialiased;
 }
-button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
-a{color:var(--teal)}
-.wrap{max-width:860px;margin:0 auto;padding:12px 16px 60px}
-header.top{position:sticky;top:0;z-index:5;background:rgba(10,26,38,.88);backdrop-filter:blur(8px);border-bottom:1px solid #18384f}
-header .bar{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
-.brand{font-family:"Playfair Display",Georgia,serif;font-weight:900;color:var(--gold);font-size:20px;letter-spacing:.3px;flex:1;text-align:left;padding:0}
-.chip{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--muted);background:var(--bg2)}
-.chip.on{color:var(--bg);background:var(--gold);border-color:var(--gold);font-weight:700}
-.hero{text-align:center;padding:26px 0 8px}
-.hero h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(34px,7vw,56px);margin:0;color:var(--gold);
-  text-shadow:0 2px 0 #7a5a00,0 6px 24px rgba(243,199,79,.25);letter-spacing:.5px}
-.hero p{margin:6px 0 0;color:var(--muted)}
-.countdown{display:inline-block;margin-top:12px;padding:6px 14px;border-radius:999px;background:rgba(53,182,214,.12);border:1px solid rgba(53,182,214,.35);color:#bfeaf6;font-size:14px}
-.section-title{font-size:13px;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted);margin:26px 0 10px;font-weight:600}
-.seg{display:flex;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px}
-.seg button{flex:1;padding:10px 8px;border-radius:9px;font-weight:600;font-size:14px;color:var(--muted)}
-.seg button.on{background:var(--card2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--teal)}
-.big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.bigbtn{background:linear-gradient(135deg,#1c4b6a,#123247);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:left}
-.bigbtn b{display:block;font-size:16px;margin-bottom:2px}
+body::before{ /* filmsko zrno */
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.07; mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:var(--gold2);text-decoration-color:rgba(245,205,122,.4)}
+.wrap{position:relative;z-index:1;max-width:820px;margin:0 auto;padding:8px 18px 70px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:5;background:rgba(19,16,13,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(74,64,52,.6)}
+header .bar{max-width:820px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:10px}
+.brand{font-family:var(--serif);font-weight:900;font-style:italic;color:var(--ink);font-size:19px;flex:1;text-align:left;padding:0;letter-spacing:.2px}
+.brand::before{content:"●";color:var(--red);font-style:normal;font-size:11px;margin-right:8px;vertical-align:3px}
+.chip{border:1px solid var(--line2);border-radius:999px;padding:6px 13px;font-size:13px;color:var(--ink2);background:var(--surface);font-weight:600;transition:border-color .15s,color .15s}
+.chip:hover{border-color:var(--gold);color:var(--gold2)}
+
+/* hero */
+.hero{text-align:center;padding:34px 0 10px}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.eyebrow::before,.eyebrow::after{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.eyebrow::after{transform:scaleX(-1)}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(46px,11vw,84px);line-height:.95;margin:14px 0 0;letter-spacing:-.5px;
+  background:linear-gradient(180deg,#fff3d6 0%,var(--gold2) 45%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 26px rgba(230,176,74,.22))}
+.hero h1 em{font-style:italic;display:block;background:linear-gradient(180deg,#ffd9cf,var(--red2) 60%,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+.strip{height:22px;margin:22px auto 0;max-width:420px;border-radius:4px;background:#0b0907;position:relative;
+  box-shadow:inset 0 0 0 1px #2a241d}
+.strip::before{content:"";position:absolute;inset:5px 8px;background:repeating-linear-gradient(90deg,var(--surface3) 0 10px,transparent 10px 20px);border-radius:2px;opacity:.9}
+.hero p{margin:16px 0 0;color:var(--ink2);font-size:15px}
+.countdown{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 16px;border-radius:999px;background:rgba(210,72,59,.12);border:1px solid rgba(210,72,59,.38);color:#ffd2c9;font-size:14px;font-weight:600}
+.countdown::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red2);box-shadow:0 0 0 4px rgba(232,96,79,.2);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(232,96,79,0)}}
+
+.section-title{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin:30px 0 12px;font-weight:700;display:flex;align-items:center;gap:12px}
+.section-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+
+/* izbor načina igre */
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:5px;gap:5px}
+.seg button{padding:10px 6px;border-radius:12px;font-weight:700;font-size:14px;color:var(--ink2);line-height:1.25;transition:background .15s}
+.seg button small{display:block;font-weight:500;font-size:11.5px;color:var(--dim);margin-top:2px}
+.seg button:hover{background:var(--surface2)}
+.seg button.on{background:linear-gradient(180deg,var(--surface3),var(--surface2));color:var(--ink);box-shadow:inset 0 0 0 1px var(--gold),0 6px 18px rgba(0,0,0,.25)}
+.seg button.on small{color:var(--gold)}
+
+.big{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-top:14px}
+.bigbtn{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:left;transition:transform .15s,border-color .15s}
+.bigbtn:hover:not(:disabled){transform:translateY(-2px);border-color:var(--line2)}
+.bigbtn b{display:block;font-size:17px;margin-bottom:3px;font-weight:800}
 .bigbtn span{font-size:13px;color:var(--muted)}
-.bigbtn.gold{background:linear-gradient(135deg,#f3c74f,#d9a422);color:#2a1d00;border-color:#f3c74f}
-.bigbtn.gold span{color:#5a4300}
-.bigbtn:disabled{opacity:.45;cursor:default}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.film{position:relative;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px 18px;overflow:hidden;transition:transform .12s,border-color .12s}
-.film:hover{transform:translateY(-2px);border-color:var(--teal)}
-.film::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--accent)}
-.film .num{font-family:"Playfair Display",serif;font-weight:900;font-size:28px;color:var(--accent);opacity:.9;line-height:1}
-.film .t{font-weight:700;font-size:17px;margin:6px 0 2px}
-.film .m{font-size:13px;color:var(--muted)}
+.bigbtn.gold{position:relative;overflow:hidden;background:linear-gradient(135deg,#b8352a 0%,#d2483b 55%,#e0703d 100%);border-color:#e0604f;color:#fff6ea;box-shadow:0 12px 30px -10px rgba(210,72,59,.55)}
+.bigbtn.gold::after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;border:16px solid rgba(255,255,255,.08)}
+.bigbtn.gold span{color:#ffd9cc}
+.bigbtn:disabled{opacity:.5;cursor:default}
+
+/* filmovi kao bioskopske karte */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.film{position:relative;display:flex;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .15s,border-color .15s,box-shadow .15s;padding:0}
+.film:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 14px 30px -16px var(--accent)}
+.film .stub{flex:none;width:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--accent);color:#1a130c;position:relative}
+.film .stub::after{content:"";position:absolute;right:-1px;top:8px;bottom:8px;border-right:2px dashed rgba(26,19,12,.35)}
+.film .stub .num{font-family:var(--serif);font-weight:900;font-size:32px;line-height:1}
+.film .stub .yr{font-size:11px;font-weight:800;letter-spacing:1px;opacity:.75}
+.film .fbody{padding:14px 16px 13px;min-width:0;flex:1}
+.film .t{font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.2}
+.film .m{font-size:13px;color:var(--muted);margin-top:3px}
 .pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.pill{font-size:12px;padding:3px 8px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
-.pill.good{color:#bff5dc;border-color:#2c7a58;background:#123a2c}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-.film-head{display:flex;gap:14px;align-items:flex-start}
-.film-head .num{font-family:"Playfair Display",serif;font-weight:900;font-size:46px;color:var(--accent);line-height:1}
-.film-head h2{margin:0;font-family:"Playfair Display",serif;font-size:clamp(24px,5vw,34px)}
-.film-head p{margin:4px 0 0;color:var(--muted)}
-.rounds{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
-.round{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left}
-.round:hover{border-color:var(--teal)}
-.round b{display:block;font-size:16px}
+.pill{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);color:var(--muted)}
+.pill.good{color:#d7f0cf;border-color:rgba(125,187,118,.5);background:rgba(125,187,118,.14)}
+
+/* film strana */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.film-hero{position:relative;overflow:hidden;border-radius:22px;padding:26px 22px;border:1px solid var(--line);
+  background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 22%,var(--surface)) 0%,var(--surface) 70%)}
+.film-hero .num{font-family:var(--serif);font-weight:900;font-size:110px;line-height:.8;position:absolute;right:16px;top:14px;color:var(--accent);opacity:.1}
+.film-hero .kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:800;color:var(--accent)}
+.film-hero h2{margin:6px 0 0;font-family:var(--serif);font-size:clamp(28px,6vw,42px);line-height:1.05;position:relative}
+.film-hero p{margin:8px 0 0;color:var(--ink2);position:relative;max-width:560px}
+.film-hero .meta2{color:var(--muted);font-size:14px}
+.rounds{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px}
+.round{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 16px;text-align:left;transition:transform .15s,border-color .15s}
+.round:hover{border-color:var(--accent,var(--gold));transform:translateY(-2px)}
+.round b{display:block;font-size:16px;font-weight:800}
 .round span{font-size:13px;color:var(--muted)}
-/* play */
-.progress{height:6px;border-radius:9px;background:var(--bg2);overflow:hidden;margin:4px 0 14px}
-.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .25s}
-.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap}
-.score{font-weight:700;color:var(--ink)}
-.qcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin-top:8px}
-.lvl{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:600}
-.dots{display:flex;gap:4px}
-.dots i{width:12px;height:8px;border-radius:3px;background:#21465f}
+.round.main{background:linear-gradient(180deg,var(--surface2),var(--surface))}
+.round .rn{font-family:var(--serif);font-weight:900;font-size:26px;color:var(--accent);line-height:1;margin-bottom:6px}
+
+/* igra */
+.progress{height:4px;border-radius:9px;background:var(--surface2);overflow:hidden;margin:6px 0 16px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--red2));transition:width .3s}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap;margin-top:10px}
+.score{font-weight:800;color:var(--gold2);background:rgba(230,176,74,.1);border:1px solid rgba(230,176,74,.3);padding:3px 10px;border-radius:999px}
+.qcard{position:relative;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:24px;padding:24px 22px;box-shadow:0 20px 50px -24px rgba(0,0,0,.7)}
+.qcard::before{content:"";position:absolute;left:22px;right:22px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--accent)}
+.lvl{display:flex;align-items:center;gap:10px;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:1.4px;font-weight:800}
+.dots{display:flex;gap:3px}
+.dots i{width:14px;height:6px;border-radius:3px;background:var(--surface3)}
 .dots i.f{background:var(--lc)}
-.qfilm{font-size:13px;color:var(--accent);font-weight:600;margin-top:12px}
-.qtext{font-size:clamp(20px,4.2vw,26px);font-weight:600;margin:8px 0 4px;line-height:1.35}
+.qfilm{font-size:13px;color:var(--accent);font-weight:800;margin-top:14px}
+.qtext{font-family:var(--serif);font-size:clamp(22px,4.6vw,29px);font-weight:700;margin:10px 0 4px;line-height:1.3}
 .actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
-.btn{flex:1;min-width:140px;padding:14px 16px;border-radius:12px;font-weight:700;font-size:16px;background:var(--card2);border:1px solid var(--line)}
-.btn.primary{background:var(--teal);border-color:var(--teal);color:#04202b}
-.btn.ok{background:var(--ok);border-color:var(--ok);color:#03281a}
+.btn{flex:1;min-width:140px;padding:14px 18px;border-radius:14px;font-weight:800;font-size:16px;background:var(--surface2);border:1px solid var(--line2);transition:transform .1s,filter .15s}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:linear-gradient(180deg,var(--gold2),var(--gold));border-color:var(--gold);color:#2b1d06;box-shadow:0 10px 24px -12px rgba(230,176,74,.8)}
+.btn.primary:hover{filter:brightness(1.06)}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#10240d}
 .btn.bad{background:transparent;border-color:var(--bad);color:var(--bad)}
-.btn.ghost{background:transparent}
-.kbd{font-size:11px;opacity:.6;font-weight:500;margin-left:6px}
-.answer{margin-top:16px;padding:16px;border-radius:14px;background:rgba(243,199,79,.08);border:1px solid rgba(243,199,79,.35);animation:pop .18s ease-out}
-.answer .a{font-size:22px;font-weight:800;color:var(--gold2)}
-.note{color:#cfe2ee;font-size:15px;margin-top:6px}
-.src{font-size:12px;color:var(--muted);margin-top:8px}
-.opts{display:grid;gap:10px;margin-top:16px}
-.opt{text-align:left;padding:14px 16px;border-radius:12px;background:var(--card2);border:1px solid var(--line);font-size:17px;font-weight:500;display:flex;gap:12px;align-items:center}
-.opt:hover:not(:disabled){border-color:var(--teal)}
-.opt .k{flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--bg2);font-size:13px;color:var(--muted);font-weight:700}
-.opt.right{background:#123a2c;border-color:var(--ok);color:#d5ffeb}
-.opt.wrongpick{background:#3a1717;border-color:var(--bad);color:#ffd9d9}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--ink2)}
+.btn.small{flex:0 1 auto;font-size:14px;font-weight:600;min-width:0}
+.kbd{font-size:11px;opacity:.55;font-weight:600;margin-left:8px}
+.ansinput{width:100%;margin-top:18px;padding:16px 18px;border-radius:14px;border:1px solid var(--line2);background:#120f0c;color:var(--ink);font-size:19px;font-weight:600;outline:none;transition:border-color .15s,box-shadow .15s}
+.ansinput::placeholder{color:var(--dim);font-weight:500}
+.ansinput:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(230,176,74,.15)}
+.verdict{margin-top:18px;padding:14px 16px;border-radius:14px;animation:pop .2s ease-out}
+.verdict .vhead{font-size:22px;font-weight:900}
+.verdict .yours{font-size:14px;color:var(--ink2);margin-top:2px}
+.verdict.ok{background:rgba(125,187,118,.13);border:1px solid rgba(125,187,118,.5)}
+.verdict.ok .vhead{color:#a6dc9e}
+.verdict.bad{background:rgba(226,101,90,.12);border:1px solid rgba(226,101,90,.5)}
+.verdict.bad .vhead{color:#ff9d93}
+.verdict.bad .yours b{text-decoration:line-through;text-decoration-color:rgba(255,157,147,.7)}
+.answer{margin-top:12px;padding:16px 18px;border-radius:14px;background:rgba(230,176,74,.07);border:1px solid rgba(230,176,74,.3);animation:pop .2s ease-out}
+.answer .lbl{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:2px}
+.answer .a{font-family:var(--serif);font-size:24px;font-weight:700;color:var(--gold2);line-height:1.25}
+.note{color:var(--ink2);font-size:15px;margin-top:8px}
+.src{font-size:12px;color:var(--dim);margin-top:8px}
+.opts{display:grid;gap:10px;margin-top:18px}
+.opt{text-align:left;padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:17px;font-weight:600;display:flex;gap:12px;align-items:center;transition:border-color .15s,background .15s}
+.opt:hover:not(:disabled){border-color:var(--gold);background:var(--surface2)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:var(--surface3);font-size:13px;color:var(--ink2);font-weight:800}
+.opt.right{background:rgba(125,187,118,.15);border-color:var(--ok);color:#dff3da}
+.opt.right .k{background:var(--ok);color:#10240d}
+.opt.wrongpick{background:rgba(226,101,90,.13);border-color:var(--bad);color:#ffd9d4}
+.opt.wrongpick .k{background:var(--bad);color:#2a0b07}
 .opt:disabled{cursor:default}
-@keyframes pop{from{transform:scale(.98);opacity:0}to{transform:none;opacity:1}}
-/* result */
-.res{text-align:center;padding:10px 0 4px}
-.res .big-score{font-family:"Playfair Display",serif;font-weight:900;font-size:72px;color:var(--gold);line-height:1}
+.opt:disabled:not(.right):not(.wrongpick){opacity:.55}
+@keyframes pop{from{transform:translateY(4px);opacity:0}to{transform:none;opacity:1}}
+
+/* rezultat */
+.res{text-align:center;padding:24px 0 6px}
+.res .big-score{font-family:var(--serif);font-weight:900;font-size:88px;line-height:1;background:linear-gradient(180deg,#fff3d6,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.res .big-score span{font-size:36px;-webkit-text-fill-color:var(--dim)}
 .res p{color:var(--muted);margin:6px 0 0}
-.bars{display:grid;gap:6px;margin-top:10px}
-.barrow{display:grid;grid-template-columns:minmax(110px,190px) 1fr 52px;gap:10px;align-items:center;font-size:14px}
-.barrow .b{height:10px;background:var(--bg2);border-radius:9px;overflow:hidden}
-.barrow .b i{display:block;height:100%;background:var(--accent)}
-.barrow .n{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
-.miss{border-top:1px solid var(--line);padding:12px 0}
-.miss:first-child{border-top:0}
+.res .msg{color:var(--ink);font-family:var(--serif);font-size:22px;font-style:italic;margin-top:12px}
+.bars{display:grid;gap:9px}
+.barrow{display:grid;grid-template-columns:minmax(110px,200px) 1fr 48px;gap:12px;align-items:center;font-size:14px}
+.barrow .b{height:8px;background:var(--surface3);border-radius:9px;overflow:hidden}
+.barrow .b i{display:block;height:100%;background:var(--accent);border-radius:9px}
+.barrow .n{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:700}
+.miss{border-top:1px solid var(--line);padding:13px 0}
+.miss:first-child{border-top:0;padding-top:0}
+.miss:last-child{padding-bottom:0}
 .miss .q{font-weight:600}
-.miss .a{color:var(--gold2);font-weight:700;margin-top:2px}
-.miss .f{font-size:12px;color:var(--accent);font-weight:600}
-/* study */
-details.st{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
-details.st summary{list-style:none;padding:12px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+.miss .a{color:var(--gold2);font-weight:800;margin-top:3px}
+.miss .f{font-size:12px;color:var(--accent);font-weight:800}
+.yours{font-size:13px;color:var(--muted)}
+
+/* bubalica */
+details.st{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;transition:border-color .15s}
+details.st[open]{border-color:var(--line2)}
+details.st summary{list-style:none;padding:13px 15px;cursor:pointer;display:flex;gap:12px;align-items:flex-start;font-weight:600}
 details.st summary::-webkit-details-marker{display:none}
-details.st summary .lv{flex:none;font-size:11px;font-weight:700;border-radius:6px;padding:2px 6px;background:var(--bg2);color:var(--lc);border:1px solid var(--lc);margin-top:2px}
-details.st[open] summary{border-bottom:1px dashed var(--line)}
-details.st .body{padding:10px 14px 14px}
-details.st .a{font-weight:800;color:var(--gold2);font-size:17px}
-.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
-.foot{text-align:center;color:#58788c;font-size:12px;margin-top:40px}
-.back{color:var(--muted);font-size:14px;padding:6px 0;margin-bottom:6px}
-@media (max-width:520px){
+details.st summary .lv{flex:none;font-size:11px;font-weight:900;border-radius:7px;width:24px;height:22px;display:grid;place-items:center;background:var(--lc);color:#1a130c;margin-top:1px}
+details.st .body{padding:0 15px 14px 51px}
+details.st .a{font-family:var(--serif);font-weight:700;color:var(--gold2);font-size:19px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+.foot{text-align:center;color:var(--dim);font-size:12px;margin-top:44px}
+.back{color:var(--muted);font-size:14px;font-weight:600;padding:8px 0;margin:6px 0 8px}
+.back:hover{color:var(--gold2)}
+.h2{font-family:var(--serif);margin:4px 0;font-size:28px}
+@media (max-width:560px){
   .big{grid-template-columns:1fr}
-  .wrap{padding:8px 12px 50px}
-  .qcard{padding:18px 16px}
+  .grid{grid-template-columns:1fr}
+  .wrap{padding:6px 14px 60px}
+  .qcard{padding:20px 17px}
+  .seg button{font-size:13px;padding:9px 4px}
+  .seg button small{font-size:10.5px}
 }
 </style>
 </head>
@@ -142,7 +221,7 @@ details.st .a{font-weight:800;color:var(--gold2);font-size:17px}
 (() => {
 "use strict";
 const FILMS = (window.QUIZ_DATA || []).filter(f => f && f.questions && f.questions.length);
-const ACCENTS = ["#35b6d6","#f39c4f","#e85d75","#a98bff","#3ccf8e","#ffd166","#4fa3f3","#ff8fb1"];
+const ACCENTS = ["#e6b04a","#d2483b","#6aa99f","#d9824a","#9b8ac4","#93b36a","#5f93c0","#d17b93"];
 const QUIZ_DATE = new Date(2026, 11, 21, 20, 30); // ponedeljak 21. decembar, 20.30
 
 FILMS.forEach((f, fi) => {
@@ -169,7 +248,8 @@ const KEY = "osmoboj.v1";
 let store;
 try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { store = {}; }
 store.best = store.best || {}; store.wrong = store.wrong || {};
-store.mode = store.mode || "open"; store.cyr = !!store.cyr;
+if (store.modeV !== 2) { store.mode = "type"; store.modeV = 2; }
+store.cyr = !!store.cyr;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
 
 /* ---------- latinica -> ćirilica ---------- */
@@ -187,6 +267,65 @@ function toCyr(s) {
   return out;
 }
 const T = s => store.cyr ? toCyr(String(s)) : String(s);
+
+/* ---------- provera upisanog odgovora ---------- */
+const C2L = {"а":"a","б":"b","в":"v","г":"g","д":"d","ђ":"đ","е":"e","ж":"ž","з":"z","и":"i","ј":"j","к":"k","л":"l","љ":"lj","м":"m","н":"n","њ":"nj","о":"o","п":"p","р":"r","с":"s","т":"t","ћ":"ć","у":"u","ф":"f","х":"h","ц":"c","ч":"č","џ":"dž","ш":"š"};
+const STOP = new Set(["u","iz","na","sa","s","od","za","i","a","je","se","po","ka","kod","do","to","the","of","oko","svog","svoga","svoju","svoje","njegov","njegova","njegovog","njen","njena","film","filmu","grad","gradu","selo","selu"]);
+function norm(s) {
+  s = String(s).toLowerCase().replace(/[Ѐ-ӿ]/g, c => C2L[c] || c);
+  s = s.replace(/đ/g, "dj").replace(/dž/g, "dz").replace(/[čć]/g, "c").replace(/š/g, "s").replace(/ž/g, "z").replace(/w/g, "v").replace(/y/g, "j").replace(/q/g, "k").replace(/ch/g, "c");
+  s = s.normalize("NFD").replace(/[̀-ͯ]/g, "");
+  return s.replace(/[^a-z0-9]+/g, " ").trim();
+}
+const toks = s => norm(s).split(" ").filter(t => t && !STOP.has(t));
+function osa(a, b) {
+  const m = a.length, n = b.length, d = [];
+  for (let i = 0; i <= m; i++) { d[i] = [i]; }
+  for (let j = 0; j <= n; j++) d[0][j] = j;
+  for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) {
+    const c = a[i-1] === b[j-1] ? 0 : 1;
+    d[i][j] = Math.min(d[i-1][j] + 1, d[i][j-1] + 1, d[i-1][j-1] + c);
+    if (i > 1 && j > 1 && a[i-1] === b[j-2] && a[i-2] === b[j-1]) d[i][j] = Math.min(d[i][j], d[i-2][j-2] + 1);
+  }
+  return d[m][n];
+}
+function tokMatch(u, c) {
+  if (u === c) return true;
+  if (/\d/.test(u) || /\d/.test(c)) return u.replace(/^0+/, "") === c.replace(/^0+/, "");
+  const L = Math.max(u.length, c.length), tol = L <= 3 ? 0 : L <= 6 ? 1 : 2;
+  if (osa(u, c) <= tol) return true;
+  const s = Math.min(u.length, c.length);
+  if (s >= 4 && Math.abs(u.length - c.length) <= 3 && (u.startsWith(c) || c.startsWith(u))) return true;
+  let k = 0; while (k < s && u[k] === c[k]) k++;            // padeži: golom/goli, vozom/voz
+  return k >= 3 && k >= L - 3;
+}
+function candidates(a) {
+  const out = [a], noPar = a.replace(/\([^)]*\)/g, " ");
+  out.push(noPar);
+  (a.match(/\(([^)]*)\)/g) || []).forEach(p => out.push(p.slice(1, -1).replace(/^danas\s+/i, "")));
+  noPar.split(/\s*[\/,;–—]\s*|\s+ili\s+/).forEach(x => out.push(x));
+  return [...new Set(out.map(x => x.trim()).filter(Boolean))];
+}
+function checkAnswer(user, answer) {
+  const nu = norm(user);
+  if (!nu) return false;
+  const ut = toks(user);
+  return candidates(answer).some(cand => {
+    const nc = norm(cand);
+    if (!nc) return false;
+    if (nu === nc || nu.replace(/ /g, "") === nc.replace(/ /g, "")) return true;
+    const ct = toks(cand);
+    if (!ut.length || !ct.length) return false;
+    const used = new Set();
+    for (const u of ut) {
+      const k = ct.findIndex((c, i) => !used.has(i) && tokMatch(u, c));
+      if (k < 0) return false;
+      used.add(k);
+    }
+    return used.has(ct.length - 1) || used.size * 2 >= ct.length;
+  });
+}
+window.__checkAnswer = checkAnswer;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const h = s => esc(T(s));
 
@@ -194,7 +333,7 @@ const h = s => esc(T(s));
 const $app = document.getElementById("app");
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pick = a => a[Math.random() * a.length | 0];
-const lvlColor = lv => `hsl(${Math.round(140 - (lv - 1) * 15.5)},75%,58%)`;
+const lvlColor = lv => `hsl(${Math.round(100 - (lv - 1) * 10.5)},${55 + lv}%,${60 - lv}%)`;
 const dots = lv => `<span class="dots" style="--lc:${lvlColor(lv)}">${Array.from({length:10},(_, i)=>`<i class="${i < lv ? "f" : ""}"></i>`).join("")}</span>`;
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
 const wrongCount = () => Object.keys(store.wrong).filter(id => QBYID[id]).length;
@@ -219,15 +358,14 @@ function viewHome() {
   const totalQ = ALLQ.length;
   return `
   <section class="hero">
-    <h1>${h("Filmski osmoboj")}</h1>
-    <p>${h(`Trening za kviz · ${FILMS.length} filmova · ${totalQ} pitanja · svaka tema od lakšeg ka težem`)}</p>
+    <div class="eyebrow">${h("Random pab kviz · Pivnica Portirnica")}</div>
+    <h1>${h("Filmski")}<em>${h("osmoboj")}</em></h1>
+    <div class="strip"></div>
+    <p>${h(`Trening za kviz · ${FILMS.length} filmova · ${totalQ} pitanja · od lakših ka težim`)}</p>
     <div class="countdown">${h(countdown())}</div>
   </section>
   <div class="section-title">${h("Način igre")}</div>
-  <div class="seg" id="modeSeg">
-    <button data-mode="open" class="${store.mode==="open"?"on":""}">${h("✍️ Pub kviz (sami odgovarate)")}</button>
-    <button data-mode="mc" class="${store.mode==="mc"?"on":""}">${h("🔘 Ponuđeni odgovori")}</button>
-  </div>
+  ${modeSeg()}
   <div class="big">
     <button class="bigbtn gold" data-act="grand"><b>${h("🏆 Veliki osmoboj")}</b><span>${h(`Simulacija kviza: ${FILMS.length} oblasti × 10 pitanja, nasumično iz baze`)}</span></button>
     <button class="bigbtn" data-act="wrong" ${wc ? "" : "disabled"}><b>${h("🔁 Ponovi greške")}</b><span>${h(wc ? `${wc} ${plural(wc,"pitanje","pitanja","pitanja")} koja niste znali` : "Još nema grešaka — igrajte prvo neku rundu")}</span></button>
@@ -236,47 +374,55 @@ function viewHome() {
   <div class="grid">
     ${FILMS.map(f => `
       <button class="film" data-film="${f.id}" style="--accent:${f.accent}">
-        <div class="num">${f.num}</div>
+        <div class="stub"><span class="num">${f.num}</span><span class="yr">${f.year}</span></div>
+        <div class="fbody">
         <div class="t">${h(f.title)}</div>
-        <div class="m">${h(`${f.year} · ${f.director}`)}</div>
+        <div class="m">${h(f.director)}</div>
         <div class="pills">${f.rounds.map((r, i) => {
           const b = store.best[f.id + ":" + i];
           return `<span class="pill ${b != null && b >= r.length * .8 ? "good" : ""}">${h(`R${i+1}`)} ${b != null ? `${b}/${r.length}` : "–"}</span>`;
-        }).join("")}<span class="pill">${f.questions.length} ${h("pit.")}</span></div>
+        }).join("")}<span class="pill">${f.questions.length} ${h("pit.")}</span></div></div>
       </button>`).join("")}
   </div>
   ${FILMS.length ? "" : `<div class="panel">${h("Pitanja još nisu učitana (quiz-data.js).")}</div>`}
-  <div class="foot">${h("Napredak se čuva u ovom pregledaču. Tastatura: razmak = prikaži odgovor, 1/2 = tačno/netačno, 1–4 = ponuđeni odgovori.")}</div>`;
+  <div class="foot">${h("Napredak se čuva u ovom pregledaču. Tastatura: Enter = proveri / dalje, 1–4 = ponuđeni odgovori.")}</div>`;
 }
 
 function viewFilm() {
   const f = FILMS.find(x => x.id === S.film);
   return `
   <button class="back" data-act="home">← ${h("Sve oblasti")}</button>
-  <div class="panel" style="--accent:${f.accent}">
-    <div class="film-head"><div class="num">${f.num}</div><div>
-      <h2>${h(f.title)}</h2>
-      <p>${h(`${f.year} · režija: ${f.director}`)}</p>
-      ${f.blurb ? `<p style="color:var(--ink);margin-top:8px">${h(f.blurb)}</p>` : ""}
-    </div></div>
+  <div style="--accent:${f.accent}">
+  <div class="film-hero">
+    <div class="num">${f.num}</div>
+    <div class="kicker">${h(`Oblast ${f.num}`)}</div>
+    <h2>${h(f.title)}</h2>
+    <p class="meta2">${h(`${f.year} · režija: ${f.director}`)}</p>
+    ${f.blurb ? `<p>${h(f.blurb)}</p>` : ""}
   </div>
   <div class="section-title">${h("Runde (po 10 pitanja, od lakšeg ka težem)")}</div>
   <div class="rounds">
     ${f.rounds.map((r, i) => {
       const b = store.best[f.id + ":" + i];
-      return `<button class="round" data-round="${i}"><b>${h(`Runda ${i+1}`)}</b><span>${h(`${r.length} pitanja · najbolje: ${b != null ? b + "/" + r.length : "—"}`)}</span></button>`;
+      return `<button class="round main" data-round="${i}"><div class="rn">${i+1}</div><b>${h(`Runda ${i+1}`)}</b><span>${h(`${r.length} pitanja · najbolje: ${b != null ? b + "/" + r.length : "—"}`)}</span></button>`;
     }).join("")}
-    <button class="round" data-round="all"><b>${h("Sva pitanja")}</b><span>${h(`${f.questions.length} pitanja, od nivoa 1 do 10`)}</span></button>
-    <button class="round" data-round="rand"><b>${h("Nasumična runda")}</b><span>${h("po jedno pitanje sa svakog nivoa")}</span></button>
+    <button class="round" data-round="all"><div class="rn">✦</div><b>${h("Sva pitanja")}</b><span>${h(`${f.questions.length} pitanja, od nivoa 1 do 10`)}</span></button>
+    <button class="round" data-round="rand"><div class="rn">⤨</div><b>${h("Nasumična runda")}</b><span>${h("po jedno pitanje sa svakog nivoa")}</span></button>
   </div>
   <div class="section-title">${h("Bubalica")}</div>
   <div class="big" style="grid-template-columns:1fr">
     <button class="bigbtn" data-act="study"><b>${h("📖 Pregled svih pitanja i odgovora")}</b><span>${h("Za učenje pre kviza — kliknite pitanje da vidite odgovor")}</span></button>
   </div>
   <div class="section-title">${h("Način igre")}</div>
-  <div class="seg" id="modeSeg">
-    <button data-mode="open" class="${store.mode==="open"?"on":""}">${h("✍️ Pub kviz")}</button>
-    <button data-mode="mc" class="${store.mode==="mc"?"on":""}">${h("🔘 Ponuđeni odgovori")}</button>
+  ${modeSeg()}
+  </div>`;
+}
+function modeSeg() {
+  const b = (m, label, sub) => `<button data-mode="${m}" class="${store.mode === m ? "on" : ""}">${h(label)}<small>${h(sub)}</small></button>`;
+  return `<div class="seg" id="modeSeg">
+    ${b("type", "⌨️ Upiši odgovor", "aplikacija proverava")}
+    ${b("mc", "🔘 Ponuđeni", "4 odgovora")}
+    ${b("open", "🙋 Usmeno", "sami ocenjujete")}
   </div>`;
 }
 
@@ -284,7 +430,7 @@ function viewStudy() {
   const f = FILMS.find(x => x.id === S.film);
   return `
   <button class="back" data-act="film">← ${h(f.title)}</button>
-  <h2 style="font-family:'Playfair Display',serif;margin:4px 0">${h("Bubalica: " + f.title)}</h2>
+  <h2 class="h2">${h("Bubalica: " + f.title)}</h2>
   <div class="toolbar">
     <button class="chip" data-act="openall">${h("Otvori sve")}</button>
     <button class="chip" data-act="closeall">${h("Zatvori sve")}</button>
@@ -306,6 +452,7 @@ function startPlay(queue, label, opts) {
 function prepQuestion() {
   const q = playState.queue[playState.idx];
   playState.revealed = false; playState.picked = null;
+  playState.checked = false; playState.verdict = false; playState.typed = "";
   playState.opts = q ? shuffle([q.a, ...q.wrong.slice(0, 3)]) : null;
 }
 
@@ -321,6 +468,26 @@ function viewPlay() {
       return `<button class="opt ${cls}" data-opt="${i}" ${P.picked != null ? "disabled" : ""}><span class="k">${i+1}</span><span>${h(o)}</span></button>`;
     }).join("")}</div>
     ${P.picked != null ? `${noteBox(q)}<div class="actions"><button class="btn primary" data-act="next">${h(P.idx + 1 < n ? "Dalje →" : "Rezultat →")}<span class="kbd">Enter</span></button></div>` : ""}`;
+  } else if (store.mode === "type") {
+    if (!P.checked) {
+      body = `<form class="typeform" autocomplete="off">
+        <input id="ans" class="ansinput" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${esc(T("Upišite odgovor…"))}" enterkeyhint="done">
+        <div class="actions">
+          <button type="submit" class="btn primary">${h("Proveri")}<span class="kbd">Enter</span></button>
+          <button type="button" class="btn ghost" data-act="dunno">${h("Ne znam")}</button>
+        </div></form>`;
+    } else {
+      const ok = P.verdict;
+      body = `<div class="verdict ${ok ? "ok" : "bad"}">
+          <div class="vhead">${ok ? "✓ " + h("Tačno!") : "✗ " + h(P.typed ? "Netačno" : "Bez odgovora")}</div>
+          ${P.typed ? `<div class="yours">${h("Vaš odgovor")}: <b>${esc(P.typed)}</b></div>` : ""}
+        </div>
+        <div class="answer"><div class="lbl">${h("Tačan odgovor")}</div><div class="a">${h(q.a)}</div>${q.note ? `<div class="note">${h(q.note)}</div>` : ""}${srcLine(q)}</div>
+        <div class="actions">
+          <button class="btn primary" data-act="next">${h(P.idx + 1 < n ? "Dalje →" : "Rezultat →")}<span class="kbd">Enter</span></button>
+          ${P.typed ? `<button class="btn ghost small" data-act="flip">${h(ok ? "Ipak nije tačno" : "Priznaj mi, to je to")}</button>` : ""}
+        </div>`;
+    }
   } else if (!P.revealed) {
     body = `<div class="actions"><button class="btn primary" data-act="reveal">${h("Prikaži odgovor")}<span class="kbd">${h("razmak")}</span></button></div>`;
   } else {
@@ -346,7 +513,7 @@ function noteBox(q) { return q.note ? `<div class="answer" style="background:rgb
 
 function grade(ok) {
   const P = playState, q = P.queue[P.idx];
-  P.results.push({ q, ok });
+  P.results.push({ q, ok, typed: store.mode === "type" ? P.typed : "" });
   if (ok) delete store.wrong[q.id]; else store.wrong[q.id] = 1;
   save();
   P.idx++;
@@ -375,9 +542,9 @@ function viewResult() {
   const misses = P.results.filter(r => !r.ok);
   return `
   <div class="res">
-    <div class="big-score">${score}<span style="font-size:32px;color:var(--muted)">/${n}</span></div>
+    <div class="big-score">${score}<span>/${n}</span></div>
     <p>${h(`${pct}% · ${P.label}`)}</p>
-    <p style="color:var(--ink);margin-top:10px;font-size:18px">${h(msg)}</p>
+    <p class="msg">${h(msg)}</p>
   </div>
   <div class="actions">
     <button class="btn primary" data-act="again">${h("Igraj ponovo")}</button>
@@ -390,7 +557,7 @@ function viewResult() {
     <div class="barrow" style="--accent:${lvlColor(l)}"><span>${h(`Nivo ${l}`)}</span><span class="b"><i style="width:${lv[l].ok / lv[l].n * 100}%"></i></span><span class="n">${lv[l].ok}/${lv[l].n}</span></div>`).join("")}</div></div>
   ${misses.length ? `<div class="section-title">${h(`Za ponavljanje (${misses.length})`)}</div><div class="panel">${misses.map(r => `
     <div class="miss" style="--accent:${r.q.film.accent}">${P.multi ? `<div class="f">${h(r.q.film.title)} · ${h(`nivo ${r.q.level}`)}</div>` : `<div class="f">${h(`Nivo ${r.q.level}`)}</div>`}
-      <div class="q">${h(r.q.q)}</div><div class="a">${h(r.q.a)}</div></div>`).join("")}</div>` : ""}`;
+      <div class="q">${h(r.q.q)}</div><div class="a">${h(r.q.a)}</div>${r.typed ? `<div class="yours">${h("Vaš odgovor")}: ${esc(r.typed)}</div>` : ""}</div>`).join("")}</div>` : ""}`;
 }
 
 /* ---------- game builders ---------- */
@@ -422,6 +589,7 @@ function render() {
   const v = { home: viewHome, film: viewFilm, study: viewStudy, play: viewPlay, result: viewResult }[S.view] || viewHome;
   if (S.view === "play" && !playState) S.view = "home";
   $app.innerHTML = v();
+  if (S.view === "play" && store.mode === "type" && playState && !playState.checked) { const a = document.getElementById("ans"); if (a) a.focus({ preventScroll: true }); }
 }
 
 document.getElementById("homeBtn").onclick = () => go("home");
@@ -445,7 +613,9 @@ $app.addEventListener("click", e => {
     case "grand": return playGrand();
     case "wrong": return playWrong();
     case "reveal": playState.revealed = true; return render();
-    case "next": { const P = playState, q = P.queue[P.idx]; return grade(P.opts[P.picked] === q.a); }
+    case "next": return nextFromPlay();
+    case "dunno": playState.checked = true; playState.verdict = false; playState.typed = ""; return render();
+    case "flip": playState.verdict = !playState.verdict; return render();
     case "again": return playState.rebuild();
     case "quit": if (confirm(T("Prekinuti ovu rundu?"))) { const fid = playState.filmId; playState = null; return fid ? go("film", { film: fid }) : go("home"); } return;
     case "openall": document.querySelectorAll("details.st").forEach(x => x.open = true); return;
@@ -453,12 +623,28 @@ $app.addEventListener("click", e => {
   }
 });
 
+function nextFromPlay() {
+  const P = playState, q = P.queue[P.idx];
+  if (store.mode === "mc") return grade(P.opts[P.picked] === q.a);
+  return grade(P.verdict);
+}
+$app.addEventListener("submit", e => {
+  e.preventDefault();
+  const P = playState; if (!P || P.checked) return;
+  const val = (document.getElementById("ans").value || "").trim();
+  if (!val) return;
+  P.typed = val; P.checked = true; P.verdict = checkAnswer(val, P.queue[P.idx].a);
+  render();
+});
+
 document.addEventListener("keydown", e => {
   if (S.view !== "play" || !playState || e.ctrlKey || e.metaKey || e.altKey) return;
   const P = playState;
-  if (store.mode === "mc") {
+  if (store.mode === "type") {
+    if (P.checked && e.key === "Enter" && e.target.tagName !== "BUTTON") { e.preventDefault(); nextFromPlay(); }
+  } else if (store.mode === "mc") {
     if (P.picked == null && /^[1-4]$/.test(e.key) && +e.key <= P.opts.length) { P.picked = +e.key - 1; render(); e.preventDefault(); }
-    else if (P.picked != null && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); grade(P.opts[P.picked] === P.queue[P.idx].a); }
+    else if (P.picked != null && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); nextFromPlay(); }
   } else if (!P.revealed && (e.key === " " || e.key === "Enter")) { e.preventDefault(); P.revealed = true; render(); }
   else if (P.revealed && e.key === "1") grade(true);
   else if (P.revealed && e.key === "2") grade(false);
