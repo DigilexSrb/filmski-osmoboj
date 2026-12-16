@@ -216,7 +216,17 @@ details.st .a{font-family:var(--serif);font-weight:700;color:var(--gold2);font-s
   <button class="chip" id="scriptBtn" title="Latinica / Ćirilica">Ћирилица</button>
 </div></header>
 <main class="wrap" id="app"></main>
-<script src="quiz-data.js"></script>
+<script src="quiz-data.js?v=3"></script>
+<script>
+/* automatsko osvežavanje kad izađe nova verzija (zaobilazi keš pregledača) */
+(function () {
+  var APP_VERSION = "3";
+  fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (v) {
+    v = (v || "").trim();
+    if (v && v !== APP_VERSION && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v);
+  }).catch(function () {});
+})();
+</script>
 <script>
 (() => {
 "use strict";

@@ -22,3 +22,5 @@ Trening za „Filmski osmoboj" (Random pab kviz, Pivnica Portirnica): 8 kultnih 
 
 ## Izmena pitanja
 Pitanja su u `data/*.json`. Posle izmene pokrenite `python build.py`, koji ih spaja u `quiz-data.js`.
+
+Posle svake izmene povećajte broj u `version.txt` i `APP_VERSION` u `index.html`, pa će se otvorene stranice same osvežiti.
