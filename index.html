@@ -75,7 +75,8 @@ header .bar{max-width:820px;margin:0 auto;padding:10px 18px;display:flex;align-i
 .seg button.on{background:linear-gradient(180deg,var(--surface3),var(--surface2));color:var(--ink);box-shadow:inset 0 0 0 1px var(--gold),0 6px 18px rgba(0,0,0,.25)}
 .seg button.on small{color:var(--gold)}
 
-.big{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-top:14px}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.big > .gold:first-child{grid-column:1/-1}
 .bigbtn{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:left;transition:transform .15s,border-color .15s}
 .bigbtn:hover:not(:disabled){transform:translateY(-2px);border-color:var(--line2)}
 .bigbtn b{display:block;font-size:17px;margin-bottom:3px;font-weight:800}
@@ -216,11 +217,11 @@ details.st .a{font-family:var(--serif);font-weight:700;color:var(--gold2);font-s
   <button class="chip" id="scriptBtn" title="Latinica / Ćirilica">Ћирилица</button>
 </div></header>
 <main class="wrap" id="app"></main>
-<script src="quiz-data.js?v=3"></script>
+<script src="quiz-data.js?v=4"></script>
 <script>
 /* automatsko osvežavanje kad izađe nova verzija (zaobilazi keš pregledača) */
 (function () {
-  var APP_VERSION = "3";
+  var APP_VERSION = "4";
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (v) {
     v = (v || "").trim();
     if (v && v !== APP_VERSION && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v);
@@ -242,11 +243,16 @@ FILMS.forEach((f, fi) => {
   const byLevel = {};
   f.questions.forEach(q => (byLevel[q.level] = byLevel[q.level] || []).push(q));
   f.byLevel = byLevel;
+  // fiksne runde: pitanja istog nivoa se mešaju (uvek isto), da runde budu raznovrsne
+  let seed = [...f.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+  const mixed = {};
+  Object.keys(byLevel).forEach(lv => { const a = byLevel[lv].slice(); for (let i = a.length - 1; i > 0; i--) { const j = rnd() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } mixed[lv] = a; });
   const n = Math.max(...Object.values(byLevel).map(a => a.length));
   f.rounds = [];
   for (let r = 0; r < n; r++) {
     const qs = [];
-    for (let lv = 1; lv <= 10; lv++) if (byLevel[lv] && byLevel[lv][r]) qs.push(byLevel[lv][r]);
+    for (let lv = 1; lv <= 10; lv++) if (mixed[lv] && mixed[lv][r]) qs.push(mixed[lv][r]);
     if (qs.length) f.rounds.push(qs);
   }
 });
@@ -257,7 +263,7 @@ const QBYID = Object.fromEntries(ALLQ.map(q => [q.id, q]));
 const KEY = "osmoboj.v1";
 let store;
 try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { store = {}; }
-store.best = store.best || {}; store.wrong = store.wrong || {};
+store.best = store.best || {}; store.wrong = store.wrong || {}; store.seen = store.seen || {};
 if (store.modeV !== 2) { store.mode = "type"; store.modeV = 2; }
 store.cyr = !!store.cyr;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
@@ -343,6 +349,12 @@ const h = s => esc(T(s));
 const $app = document.getElementById("app");
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pick = a => a[Math.random() * a.length | 0];
+/* bira pitanje koje ste najređe videli (neviđena prvo), nasumično među njima */
+const pickFresh = (a, taken) => {
+  const pool = a.filter(q => !(taken && taken.has(q.id)));
+  const min = Math.min(...pool.map(q => store.seen[q.id] || 0));
+  return pick(pool.filter(q => (store.seen[q.id] || 0) === min));
+};
 const lvlColor = lv => `hsl(${Math.round(100 - (lv - 1) * 10.5)},${55 + lv}%,${60 - lv}%)`;
 const dots = lv => `<span class="dots" style="--lc:${lvlColor(lv)}">${Array.from({length:10},(_, i)=>`<i class="${i < lv ? "f" : ""}"></i>`).join("")}</span>`;
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
@@ -378,6 +390,7 @@ function viewHome() {
   ${modeSeg()}
   <div class="big">
     <button class="bigbtn gold" data-act="grand"><b>${h("🏆 Veliki osmoboj")}</b><span>${h(`Simulacija kviza: ${FILMS.length} oblasti × 10 pitanja, nasumično iz baze`)}</span></button>
+    <button class="bigbtn" data-act="mix"><b>${h("🔀 Miks")}</b><span>${h("20 nasumičnih pitanja iz svih filmova, od lakših ka težim")}</span></button>
     <button class="bigbtn" data-act="wrong" ${wc ? "" : "disabled"}><b>${h("🔁 Ponovi greške")}</b><span>${h(wc ? `${wc} ${plural(wc,"pitanje","pitanja","pitanja")} koja niste znali` : "Još nema grešaka — igrajte prvo neku rundu")}</span></button>
   </div>
   <div class="section-title">${h("Oblasti")}</div>
@@ -410,14 +423,16 @@ function viewFilm() {
     <p class="meta2">${h(`${f.year} · režija: ${f.director}`)}</p>
     ${f.blurb ? `<p>${h(f.blurb)}</p>` : ""}
   </div>
-  <div class="section-title">${h("Runde (po 10 pitanja, od lakšeg ka težem)")}</div>
+  <div class="big" style="grid-template-columns:1fr;margin-top:16px">
+    <button class="bigbtn gold" data-round="rand"><b>${h("🎲 Nova runda")}</b><span>${h("10 nasumičnih pitanja, po jedno sa svakog nivoa — prvo ona koja još niste videli")}</span></button>
+  </div>
+  <div class="section-title">${h("Fiksne runde (po 10 pitanja, od lakšeg ka težem)")}</div>
   <div class="rounds">
     ${f.rounds.map((r, i) => {
       const b = store.best[f.id + ":" + i];
       return `<button class="round main" data-round="${i}"><div class="rn">${i+1}</div><b>${h(`Runda ${i+1}`)}</b><span>${h(`${r.length} pitanja · najbolje: ${b != null ? b + "/" + r.length : "—"}`)}</span></button>`;
     }).join("")}
-    <button class="round" data-round="all"><div class="rn">✦</div><b>${h("Sva pitanja")}</b><span>${h(`${f.questions.length} pitanja, od nivoa 1 do 10`)}</span></button>
-    <button class="round" data-round="rand"><div class="rn">⤨</div><b>${h("Nasumična runda")}</b><span>${h("po jedno pitanje sa svakog nivoa")}</span></button>
+    <button class="round" data-round="all"><div class="rn">✦</div><b>${h("Sva pitanja")}</b><span>${h(`${f.questions.length} pitanja, izmešana, od lakših ka težim`)}</span></button>
   </div>
   <div class="section-title">${h("Bubalica")}</div>
   <div class="big" style="grid-template-columns:1fr">
@@ -525,6 +540,7 @@ function grade(ok) {
   const P = playState, q = P.queue[P.idx];
   P.results.push({ q, ok, typed: store.mode === "type" ? P.typed : "" });
   if (ok) delete store.wrong[q.id]; else store.wrong[q.id] = 1;
+  store.seen[q.id] = (store.seen[q.id] || 0) + 1;
   save();
   P.idx++;
   if (P.idx >= P.queue.length) finish(); else { prepQuestion(); render(); }
@@ -572,9 +588,12 @@ function viewResult() {
 
 /* ---------- game builders ---------- */
 function playRound(f, which) {
-  if (which === "all") return startPlay(f.questions.slice(), `${f.title} · sva pitanja`, { filmId: f.id, rebuild: () => playRound(f, "all") });
+  if (which === "all") {
+    const qs = []; for (let lv = 1; lv <= 10; lv++) if (f.byLevel[lv]) qs.push(...shuffle(f.byLevel[lv]));
+    return startPlay(qs, `${f.title} · sva pitanja`, { filmId: f.id, rebuild: () => playRound(f, "all") });
+  }
   if (which === "rand") {
-    const qs = []; for (let lv = 1; lv <= 10; lv++) if (f.byLevel[lv]) qs.push(pick(f.byLevel[lv]));
+    const qs = []; for (let lv = 1; lv <= 10; lv++) if (f.byLevel[lv]) qs.push(pickFresh(f.byLevel[lv]));
     return startPlay(qs, `${f.title} · nasumična runda`, { filmId: f.id, rebuild: () => playRound(f, "rand") });
   }
   const i = +which;
@@ -582,8 +601,16 @@ function playRound(f, which) {
 }
 function playGrand() {
   const qs = [];
-  FILMS.forEach(f => { for (let lv = 1; lv <= 10; lv++) if (f.byLevel[lv]) qs.push(pick(f.byLevel[lv])); });
+  FILMS.forEach(f => { for (let lv = 1; lv <= 10; lv++) if (f.byLevel[lv]) qs.push(pickFresh(f.byLevel[lv])); });
   startPlay(qs, "Veliki osmoboj", { multi: true, rebuild: playGrand });
+}
+function playMix() {
+  const qs = [], taken = new Set();
+  for (let lv = 1; lv <= 10; lv++) {
+    const pool = ALLQ.filter(q => q.level === lv);
+    for (let k = 0; k < 2 && pool.length; k++) { const q = pickFresh(pool, taken); if (!q) break; taken.add(q.id); qs.push(q); }
+  }
+  startPlay(qs, "Miks svih filmova", { multi: true, rebuild: playMix });
 }
 function playWrong() {
   const qs = ALLQ.filter(q => store.wrong[q.id]);
@@ -621,6 +648,7 @@ $app.addEventListener("click", e => {
     case "film": return go("film", { film: S.film || (playState && playState.filmId) });
     case "study": return go("study", { film: S.film });
     case "grand": return playGrand();
+    case "mix": return playMix();
     case "wrong": return playWrong();
     case "reveal": playState.revealed = true; return render();
     case "next": return nextFromPlay();

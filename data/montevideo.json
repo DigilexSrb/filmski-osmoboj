@@ -5,44 +5,605 @@
   "director": "Dragan Bjelogrlić",
   "blurb": "Priča o mladim beogradskim fudbalerima, Tirketu i Moši, koji se 1930. godine spremaju za put na prvo Svetsko prvenstvo u fudbalu u Urugvaju.",
   "questions": [
-    {"level": 1, "q": "Ko je režirao film „Montevideo, Bog te video!”?", "a": "Dragan Bjelogrlić", "wrong": ["Srđan Dragojević", "Emir Kusturica", "Goran Marković"], "note": "Film je rediteljski debi Dragana Bjelogrlića, dotad poznatog kao glumac i producent.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 1, "q": "Koji glumac tumači Aleksandra Tirnanića Tirketa?", "a": "Miloš Biković", "wrong": ["Petar Strugar", "Viktor Savić", "Milan Marić"], "note": "Tirke je u filmu talentovani momak iz siromašne porodice, jedan od dvojice glavnih junaka.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-    {"level": 1, "q": "Za koje takmičenje se spremaju fudbaleri u filmu?", "a": "Prvo Svetsko prvenstvo u fudbalu", "wrong": ["Olimpijske igre u Amsterdamu", "Balkanski kup", "Mitropa kup"], "note": "Film prati put jugoslovenske reprezentacije ka prvom Mundijalu, održanom 1930. u Urugvaju.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-
-    {"level": 2, "q": "Koji glumac tumači Blagoja Marjanovića Mošu?", "a": "Petar Strugar", "wrong": ["Miloš Biković", "Nebojša Ilić", "Vojin Ćetković"], "note": "Moša je u filmu zvezda i zavodnik, Tirketov rival u ljubavi.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 2, "q": "Koje godine je održano Svetsko prvenstvo na koje se spremaju junaci filma?", "a": "1930.", "wrong": ["1928.", "1934.", "1938."], "note": "Radnja filma traje od kraja 1929. do početka septembra 1930.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 2, "q": "Koja država je bila domaćin prvenstva na koje putuju junaci filma?", "a": "Urugvaj", "wrong": ["Argentina", "Brazil", "Italija"], "note": "Urugvaj je i osvojio to prvenstvo, pobedivši Argentinu 4:2 u finalu.", "src": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"},
-
-    {"level": 3, "q": "Koja glumica tumači Rosu, devojku zaljubljenu u Tirketa?", "a": "Danina Jeftić", "wrong": ["Nina Janković", "Tamara Dragičević", "Anja Alač"], "note": "Za ovu ulogu Danina Jeftić je bila nominovana za FIPRESCI nagradu Srbije.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-    {"level": 3, "q": "Koja glumica tumači Valeriju, bogatu i ekscentričnu umetnicu?", "a": "Nina Janković", "wrong": ["Danina Jeftić", "Anita Mančić", "Tamara Dragičević"], "note": "Valerija se poigrava i sa Tirketom i sa Mošom.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-    {"level": 3, "q": "Kako glasi nadimak Boška Simonovića, lika koji u filmu postaje trener reprezentacije?", "a": "Dunster", "wrong": ["Brica", "Gusar", "Balerina"], "note": "Boška Simonovića Dunstera igra Nebojša Ilić.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-
-    {"level": 4, "q": "Koji glumac tumači Rajka Maletkovića, vlasnika kafane?", "a": "Milutin Mima Karadžić", "wrong": ["Branimir Brstina", "Nikola Đuričko", "Srđan Todorović"], "note": "Rajkovu ženu Đurđu igra Anita Mančić.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 4, "q": "Po knjizi kog sportskog novinara je snimljen film?", "a": "Vladimir Stanković", "wrong": ["Duško Radović", "Toma Mihajlović", "Radivoje Marković"], "note": "Knjiga nosi isti naslov kao film – „Montevideo, Bog te video”.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-    {"level": 4, "q": "Koji glumac tumači kralja Aleksandra Karađorđevića?", "a": "Branislav Lečić", "wrong": ["Boris Komnenić", "Dragan Petrović", "Sergej Trifunović"], "note": "Lečić je u filmu jedan od mnogih poznatih glumaca u sporednim ulogama.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-
-    {"level": 5, "q": "Ko je glavni scenarista filma?", "a": "Srđan Dragojević", "wrong": ["Dušan Kovačević", "Gordan Mihić", "Goran Marković"], "note": "Scenario je pisao sa Rankom Božićem.", "src": "https://www.fcs.rs/en/movies/montevideo-bog-te-video/"},
-    {"level": 5, "q": "Koji glumac tumači Mihaila Andrejevića Andrejku?", "a": "Vojin Ćetković", "wrong": ["Nebojša Ilić", "Nikola Đuričko", "Branimir Brstina"], "note": "Iz memoara stvarnog dr Mihaila Andrejevića potiče i telegram po kome je film dobio ime.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 5, "q": "Koji glumac tumači načelnika Anđelka Komatinu?", "a": "Sergej Trifunović", "wrong": ["Srđan Todorović", "Nikola Đuričko", "Marko Živić"], "note": "Trifunović je jedan od mnogih poznatih glumaca u sporednim ulogama ovog filma.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-
-    {"level": 6, "q": "Koji mladi glumac tumači malog Stanoja?", "a": "Predrag Vasić", "wrong": ["Uroš Jovčić", "Ivan Zekić", "Bojan Krivokapić"], "note": "Mali Stanoje je u filmu dečak čistač cipela.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-    {"level": 6, "q": "Kako se zove Tirketova majka u filmu?", "a": "Rajna", "wrong": ["Đurđa", "Milena", "Danica"], "note": "Rajnu igra Gordana Đurđević-Dimić.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 6, "q": "Koji nadimak u filmu nosi fudbaler Dragoslav Mihajlović?", "a": "Vampir", "wrong": ["Gusar", "Nosonja", "Balerina"], "note": "Vampira igra Nenad Heraković.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-
-    {"level": 7, "q": "Koji glumac tumači Boru Jovanovića, novinara „Politike”?", "a": "Srđan Todorović", "wrong": ["Slobodan Boda Ninković", "Sergej Trifunović", "Marko Živić"], "note": "Njegovog kolegu, novinara „Pravde” Đorđa Kustudića, igra Slobodan Boda Ninković.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 7, "q": "Ko je autor muzike za film?", "a": "Robert Pešut Magnifiko", "wrong": ["Goran Bregović", "Dejan Pejović", "Aleksandar Ranđelović"], "note": "Magnifiko se u filmu pojavljuje i kao pevač u sceni u klubu.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 7, "q": "Kako se zove nastavak filma, snimljen 2014. godine?", "a": "Montevideo, vidimo se!", "wrong": ["Montevideo, Bog nas video!", "Povratak iz Montevidea", "Montevideo, ukus sna"], "note": "Nastavak prati put brodom i utakmice na prvenstvu, sve do borbe za treće mesto.", "src": "https://en.wikipedia.org/wiki/See_You_in_Montevideo"},
-
-    {"level": 8, "q": "Koji glumac je bio prvi Bjelogrlićev izbor za ulogu Tirketa, ali je odustao pred snimanje?", "a": "Marko Janketić", "wrong": ["Milan Marić", "Nikola Rakočević", "Viktor Savić"], "note": "Janketić se posvetio predstavi „Prljave ruke”, a Biković, koji je trebalo da igra Ivicu Beka, dobio je glavnu ulogu.", "src": "https://www.kurir.rs/zabava/pop-kultura/3617315/njemu-je-bjela-prvo-poverio-ulogu-tirketa-bikovic-je-trebalo-da-igra-ivicu-beka-a-evo-zasto-je-marko-janketic-odbio-glavnu-ulogu"},
-    {"level": 8, "q": "Koji glumac tumači fudbalera Ivicu Beka?", "a": "Ivan Zekić", "wrong": ["Andrija Kuzmanović", "Aleksandar Radojičić", "Nenad Heraković"], "note": "Ulogu Ivice Beka prvobitno je trebalo da dobije Miloš Biković.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-    {"level": 8, "q": "Koja glumica tumači Đurđu, ženu kafedžije Rajka?", "a": "Anita Mančić", "wrong": ["Gordana Đurđević-Dimić", "Branka Pujić", "Nina Janković"], "note": "Rajka Maletkovića igra Mima Karadžić.", "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"},
-
-    {"level": 9, "q": "Ko je direktor fotografije filma?", "a": "Goran Volarević", "wrong": ["Dušan Joksimović", "Radoslav Vladić", "Milan Spasić"], "note": "Volarević je za ovaj film dobio FIPRESCI nagradu Srbije za najbolju fotografiju 2010.", "src": "https://www.fcs.rs/en/movies/montevideo-bog-te-video/"},
-    {"level": 9, "q": "Ko je montirao film?", "a": "Marko Glušac", "wrong": ["Petar Marković", "Lazar Predojev", "Jelena Maksimović"], "note": "Film u bioskopskoj verziji traje 140 minuta.", "src": "https://www.fcs.rs/en/movies/montevideo-bog-te-video/"},
-    {"level": 9, "q": "Na kom međunarodnom filmskom festivalu je film 2011. dobio nagradu publike za najbolji film glavnog programa?", "a": "Moskovski filmski festival", "wrong": ["Sarajevo film festival", "Festival u Karlovim Varima", "Festival u Puli"], "note": "Bio je to 33. Moskovski međunarodni filmski festival.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-
-    {"level": 10, "q": "Naslov filma potiče iz navijačkog telegrama upućenog reprezentaciji 1930. Dovršite ga: „Jugoslavijo u Montevideo, Bog te video, …”", "a": "ugruvaj Urugvaj", "wrong": ["osvoji svet ceo", "pobedi Urugvaj", "vrati se sa zlatom"], "note": "Telegram navodi dr Mihailo Andrejević u svojim memoarima; pošiljalac je ostao nepoznat.", "src": "https://vreme.com/kultura/montevideo-bog-nas-video"},
-    {"level": 10, "q": "Koliko je otprilike gledalaca film imao u bioskopima u Srbiji?", "a": "Oko 520.000 (više od pola miliona)", "wrong": ["Oko 150.000", "Oko 300.000", "Oko milion"], "note": "Po izveštaju FNE iz 2011, film je imao dvostruko više gledalaca od „Avatara” u Srbiji.", "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"},
-    {"level": 10, "q": "U kom selu je za snimanje napravljena replika čuburske ulice iz 1930-ih?", "a": "Baranda", "wrong": ["Zemun Polje", "Ovča", "Padinska Skela"], "note": "Igralište BSK iz 1930. rekonstruisano je na stadionu „Poleta” na Dorćolu.", "src": "https://vreme.com/kultura/montevideo-bog-nas-video"}
+    {
+      "level": 1,
+      "q": "Ko je režirao film „Montevideo, Bog te video!”?",
+      "a": "Dragan Bjelogrlić",
+      "wrong": [
+        "Srđan Dragojević",
+        "Emir Kusturica",
+        "Goran Marković"
+      ],
+      "note": "Film je rediteljski prvenac Dragana Bjelogrlića, dotad poznatog kao glumac i producent.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 1,
+      "q": "Za koje takmičenje se spremaju fudbaleri u filmu?",
+      "a": "Svetsko prvenstvo",
+      "wrong": [
+        "Olimpijske igre",
+        "Balkanski kup",
+        "Mitropa kup"
+      ],
+      "note": "Film prati put reprezentacije Kraljevine Jugoslavije ka prvom Mundijalu u istoriji.",
+      "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"
+    },
+    {
+      "level": 1,
+      "q": "Koji glumac tumači Aleksandra Tirnanića Tirketa?",
+      "a": "Miloš Biković",
+      "wrong": [
+        "Petar Strugar",
+        "Viktor Savić",
+        "Milan Marić"
+      ],
+      "note": "Tirke je talentovani momak iz siromašne porodice, jedan od dvojice glavnih junaka.",
+      "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"
+    },
+    {
+      "level": 1,
+      "q": "U kom gradu se odvija radnja filma?",
+      "a": "Beograd",
+      "wrong": [
+        "Montevideo",
+        "Zagreb",
+        "Novi Sad"
+      ],
+      "note": "Radnja prvog filma odvija se u Beogradu od kraja 1929. do septembra 1930; Montevideo je tek san.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 1,
+      "q": "Koje godine je održano prvenstvo na koje putuju junaci filma?",
+      "a": "1930.",
+      "wrong": [
+        "1928.",
+        "1934.",
+        "1938."
+      ],
+      "note": "Prvo Svetsko prvenstvo u fudbalu održano je u julu 1930.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 2,
+      "q": "Iz kog beogradskog kvarta je Tirke?",
+      "a": "Čubura",
+      "wrong": [
+        "Dorćol",
+        "Savamala",
+        "Palilula"
+      ],
+      "note": "Tirke je „prirodan talenat sa čuburske kaldrme”.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 2,
+      "q": "Za koji beogradski klub igraju Tirke i Moša?",
+      "a": "BSK",
+      "wrong": [
+        "Jugoslavija",
+        "Obilić",
+        "Jedinstvo"
+      ],
+      "note": "Njih dvojica u BSK-u postaju nerazdvojni prijatelji i legendarni tandem.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 2,
+      "q": "Koja država je bila domaćin prvenstva na koje se junaci spremaju?",
+      "a": "Urugvaj",
+      "wrong": [
+        "Argentina",
+        "Brazil",
+        "Italija"
+      ],
+      "note": "Urugvaj je i osvojio to prvenstvo, pobedivši Argentinu 4:2 u finalu.",
+      "src": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
+    },
+    {
+      "level": 2,
+      "q": "Koji glumac tumači Blagoja Marjanovića Mošu?",
+      "a": "Petar Strugar",
+      "wrong": [
+        "Miloš Biković",
+        "Nebojša Ilić",
+        "Vojin Ćetković"
+      ],
+      "note": "Moša je u filmu zvezda BSK-a i zavodnik iz elitnih klubova.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 2,
+      "q": "Na početku filma Tirke mora da bira između fudbala i posla gde?",
+      "a": "U fabrici",
+      "wrong": [
+        "U kafani",
+        "U berbernici",
+        "Na železnici"
+      ],
+      "note": "Tirke na kraju bira fudbal umesto rada u fabrici.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 3,
+      "q": "Koji automobil vozi Moša – kao prvi takav u Beogradu?",
+      "a": "Ford T",
+      "wrong": [
+        "Mercedes",
+        "Fiat",
+        "Bugatti"
+      ],
+      "note": "Moša se oblači po poslednjoj modi i provodi se u najelitnijim noćnim klubovima.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 3,
+      "q": "Kako se zove najpoznatija pesma iz filma, koja se i danas peva po kafanama i slavljima?",
+      "a": "Pukni zoro",
+      "wrong": [
+        "Savski valcer",
+        "Tango Mango",
+        "Marija Ana"
+      ],
+      "note": "Na soundtracku se nalazi dva puta: kao pesma i kao instrumental.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 3,
+      "q": "Čime se bavi Valerija, ekscentrična devojka iz beogradske elite?",
+      "a": "Slikarka",
+      "wrong": [
+        "Pevačica",
+        "Glumica",
+        "Novinarka"
+      ],
+      "note": "Valerija postaje Mošina devojka, ali iz dokolice odlučuje da „čistu dušu” Tirketa dovede u iskušenje.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 3,
+      "q": "Gde radi Rosa kada iz unutrašnjosti dođe u Beograd?",
+      "a": "U kafani",
+      "wrong": [
+        "U fabrici",
+        "U pekari",
+        "U krojačkoj radnji"
+      ],
+      "note": "Rosa dolazi da pomogne teči Rajku i tetki Đurđi u njihovoj kafani.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 3,
+      "q": "Protiv koje reprezentacije Jugoslavija u filmu igra revijalnu utakmicu u Beogradu, prikazanu kao ključnu za odlazak u Urugvaj?",
+      "a": "Bugarska",
+      "wrong": [
+        "Rumunija",
+        "Grčka",
+        "Mađarska"
+      ],
+      "note": "U stvarnosti ta utakmica nije imala nikakve veze sa odlaskom u Montevideo.",
+      "src": "https://noizz.rs/sport/istorijske-netacnosti-u-montevideu-nisu-tu-bez-razloga/9rvkth9"
+    },
+    {
+      "level": 4,
+      "q": "Ko je autor muzike za film?",
+      "a": "Magnifiko",
+      "wrong": [
+        "Goran Bregović",
+        "Vlado Kreslin",
+        "Dejan Cukić"
+      ],
+      "note": "Magnifiko (Robert Pešut) je slovenački muzičar; soundtrack ima 21 numeru.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 4,
+      "q": "Čime se bavi Bogdan, Rajkov komšija s kojim se stalno nadgornjava oko fudbala?",
+      "a": "Berberin",
+      "wrong": [
+        "Krojač",
+        "Pekar",
+        "Obućar"
+      ],
+      "note": "Bogdan i kafedžija Rajko se stalno zadirkuju, a ostaju veliki prijatelji.",
+      "src": "https://hr.wikipedia.org/wiki/Montevideo,_Bog_te_video!_(televizijska_serija)"
+    },
+    {
+      "level": 4,
+      "q": "Koje ptice gaji trener Boško Simonović Dunster?",
+      "a": "Golubove",
+      "wrong": [
+        "Papagaje",
+        "Kanarince",
+        "Sokolove"
+      ],
+      "note": "Stvarni Simonović nije imao golubove – hobi mu je bila fotografija.",
+      "src": "https://noizz.rs/sport/istorijske-netacnosti-u-montevideu-nisu-tu-bez-razloga/9rvkth9"
+    },
+    {
+      "level": 4,
+      "q": "Po knjizi kog sportskog novinara je snimljen film?",
+      "a": "Vladimir Stanković",
+      "wrong": [
+        "Duško Radović",
+        "Toma Mihajlović",
+        "Radivoje Marković"
+      ],
+      "note": "Knjiga nosi isti naslov kao film.",
+      "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"
+    },
+    {
+      "level": 4,
+      "q": "Koja glumica tumači Rosu?",
+      "a": "Danina Jeftić",
+      "wrong": [
+        "Nina Janković",
+        "Tamara Dragičević",
+        "Anja Alač"
+      ],
+      "note": "Za ovu ulogu bila je nominovana za FIPRESCI nagradu Srbije.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 5,
+      "q": "Za kog fudbalera Rosin teča Rajko želi da je uda?",
+      "a": "Moša",
+      "wrong": [
+        "Tirke",
+        "Milutinac",
+        "Ivica Bek"
+      ],
+      "note": "Rosa, međutim, voli Tirketa.",
+      "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"
+    },
+    {
+      "level": 5,
+      "q": "Moša je jedini profesionalac tog vremena – po čemu je plaćen?",
+      "a": "Po golu",
+      "wrong": [
+        "Po utakmici",
+        "Po treningu",
+        "Po pobedi"
+      ],
+      "note": "Upravo zato mu je svaki gol u derbiju bio bitan – dugovi su mu stalno rasli.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 5,
+      "q": "Ko odbija da finansira „krnju” reprezentaciju sastavljenu samo od igrača iz Srbije?",
+      "a": "Kralj Aleksandar",
+      "wrong": [
+        "Predsednik vlade",
+        "Patrijarh",
+        "Gradonačelnik"
+      ],
+      "note": "Fudbaleri su pre prijema na dvoru završili u zatvoru zbog tuče.",
+      "src": "https://sr.wikipedia.org/sr-el/Spisak_epizoda_serije_Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 5,
+      "q": "Koji lik je narator filma?",
+      "a": "Mali Stanoje",
+      "wrong": [
+        "Tirke",
+        "Rajko",
+        "Dunster"
+      ],
+      "note": "Stanoja igra trinaestogodišnji Predrag Vasić.",
+      "src": "https://www.b92.net/o/kultura/moj_ugao?nav_id=480334"
+    },
+    {
+      "level": 5,
+      "q": "Kako se zove filmski nastavak iz 2014. godine?",
+      "a": "Montevideo, vidimo se!",
+      "wrong": [
+        "Montevideo, Bog nas video!",
+        "Povratak iz Montevidea",
+        "Na putu za Montevideo"
+      ],
+      "note": "„Na putu za Montevideo” je naziv druge sezone TV serije, ne filma.",
+      "src": "https://en.wikipedia.org/wiki/See_You_in_Montevideo"
+    },
+    {
+      "level": 6,
+      "q": "Koji orden je Tirketu jedina uspomena na oca poginulog u Velikom ratu?",
+      "a": "Karađorđeva zvezda",
+      "wrong": [
+        "Beli orao",
+        "Orden Svetog Save",
+        "Albanska spomenica"
+      ],
+      "note": "Tirke odrasta sa majkom, bez oca.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 6,
+      "q": "Čime se bavi Tirketov najmlađi drug, siromašni dečak sa deformitetom noge?",
+      "a": "Čistač cipela",
+      "wrong": [
+        "Raznosač novina",
+        "Kočijaš",
+        "Pikolo u kafani"
+      ],
+      "note": "On sebe smatra Tirketovim najboljim prijateljem.",
+      "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"
+    },
+    {
+      "level": 6,
+      "q": "Gde Tirke i Milutinac, posle zajedničke tuče, postaju dobri prijatelji?",
+      "a": "U zatvoru",
+      "wrong": [
+        "U bolnici",
+        "U kafani",
+        "U vozu"
+      ],
+      "note": "U tuči su Mošu branili i igrači BSK-a i igrači rivalske Jugoslavije.",
+      "src": "https://filmsteri.wordpress.com/category/dragan-bjelogrlic/"
+    },
+    {
+      "level": 6,
+      "q": "Fudbaleri iz kog grada bojkotuju reprezentaciju, pa u njoj igraju samo igrači iz Srbije?",
+      "a": "Zagreb",
+      "wrong": [
+        "Ljubljana",
+        "Sarajevo",
+        "Split"
+      ],
+      "note": "Vest donosi zagrebački funkcioner Josip Riboli.",
+      "src": "https://sr.wikipedia.org/sr-el/Spisak_epizoda_serije_Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 6,
+      "q": "Koja glumica tumači Valeriju?",
+      "a": "Nina Janković",
+      "wrong": [
+        "Danina Jeftić",
+        "Anita Mančić",
+        "Tamara Dragičević"
+      ],
+      "note": "Valerija je čest gost Džokej-kluba.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 7,
+      "q": "Koji nadimak nosi fudbaler Dragoslav Mihajlović?",
+      "a": "Vampir",
+      "wrong": [
+        "Gusar",
+        "Nosonja",
+        "Balerina"
+      ],
+      "note": "U stvarnosti je Mihajlović bio i policijski službenik.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 7,
+      "q": "U kom elitnom beogradskom klubu se autor muzike filma pojavljuje kao pevač?",
+      "a": "Džokej klub",
+      "wrong": [
+        "Ruski car",
+        "Kasina",
+        "Lotos"
+      ],
+      "note": "U istom klubu Moša upoznaje Valeriju; klub je za film rekonstruisan.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 7,
+      "q": "Koji fakultet studira Milutinac, igrač rivalske Jugoslavije?",
+      "a": "Medicinu",
+      "wrong": [
+        "Prava",
+        "Arhitekturu",
+        "Filozofiju"
+      ],
+      "note": "Stvarni Milutin Ivković diplomirao je medicinu 1934. i bio kapiten na Mundijalu.",
+      "src": "https://en.wikipedia.org/wiki/Milutin_Ivkovi%C4%87"
+    },
+    {
+      "level": 7,
+      "q": "Koju funkciju ima Anđelko Komatina, koji stalno psuje?",
+      "a": "Načelnik policije",
+      "wrong": [
+        "Ministar sporta",
+        "Predsednik kluba",
+        "Sudija"
+      ],
+      "note": "Ulogu je odigrao Sergej Trifunović.",
+      "src": "https://www.b92.net/o/kultura/moj_ugao?nav_id=480334"
+    },
+    {
+      "level": 7,
+      "q": "Kojim rezultatom je prava reprezentacija Jugoslavije 1930. izgubila polufinale od domaćina?",
+      "a": "1:6",
+      "wrong": [
+        "0:4",
+        "2:6",
+        "1:3"
+      ],
+      "note": "Pre toga je pobedila Brazil 2:1 i Boliviju 4:0.",
+      "src": "https://vreme.com/kultura/montevideo-bog-nas-video"
+    },
+    {
+      "level": 8,
+      "q": "Koji glumac je bio prvi izbor za ulogu Tirketa, ali je odustao pred snimanje?",
+      "a": "Marko Janketić",
+      "wrong": [
+        "Milan Marić",
+        "Nikola Rakočević",
+        "Viktor Savić"
+      ],
+      "note": "Biković je trebalo da igra Ivicu Beka, pa je dobio glavnu ulogu.",
+      "src": "https://www.kurir.rs/zabava/pop-kultura/3617315/njemu-je-bjela-prvo-poverio-ulogu-tirketa-bikovic-je-trebalo-da-igra-ivicu-beka-a-evo-zasto-je-marko-janketic-odbio-glavnu-ulogu"
+    },
+    {
+      "level": 8,
+      "q": "Huligane koji napadaju Mošu predvodi Rade Pašić – sin kog političara?",
+      "a": "Nikola Pašić",
+      "wrong": [
+        "Ljuba Davidović",
+        "Stjepan Radić",
+        "Milan Stojadinović"
+      ],
+      "note": "Anahronizam: Nikola Pašić je umro 1926, a radnja je 1930.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!_(TV_serija)"
+    },
+    {
+      "level": 8,
+      "q": "U tuči sa huliganima jedan fudbaler dobacuje: „Pazi mu na košulju, …”",
+      "a": "ljutiće se tata",
+      "wrong": [
+        "nije njegova",
+        "skupa je",
+        "mama će da plače"
+      ],
+      "note": "Replika je upućena bahatom Radetu Pašiću.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!_(TV_serija)"
+    },
+    {
+      "level": 8,
+      "q": "Kako se zove Tirketova majka?",
+      "a": "Rajna",
+      "wrong": [
+        "Đurđa",
+        "Milena",
+        "Danica"
+      ],
+      "note": "Rajnu igra Gordana Đurđević-Dimić.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 8,
+      "q": "Na kom međunarodnom festivalu je film 2011. dobio nagradu publike za najbolji film glavnog programa?",
+      "a": "Moskovski filmski festival",
+      "wrong": [
+        "Sarajevo film festival",
+        "Karlovi Vari",
+        "Pula"
+      ],
+      "note": "Bio je to 33. Moskovski festival; film je bio i srpski kandidat za Oskara.",
+      "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"
+    },
+    {
+      "level": 9,
+      "q": "Koja španska pevačica gostuje na dve numere sa soundtracka filma?",
+      "a": "Luz Casal",
+      "wrong": [
+        "Rosalía",
+        "Mónica Naranjo",
+        "Ana Belén"
+      ],
+      "note": "Proslavila se pesmom „Piensa en mí” iz Almodovarovog filma „Visoke potpetice”.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 9,
+      "q": "Sa kojim orkestrom je snimljena muzika za film?",
+      "a": "Stanislav Binički",
+      "wrong": [
+        "Beogradska filharmonija",
+        "RTS Big Band",
+        "Simfonijski orkestar RTS"
+      ],
+      "note": "Reč je o orkestru Vojske Srbije koji nosi ime kompozitora „Marša na Drinu”.",
+      "src": "https://www.24ur.com/ekskluziv/glasba/avdio-magnifico-ponuja-v-poslusanje-cel-album.html"
+    },
+    {
+      "level": 9,
+      "q": "Kojim sportom se bavi Brankica u filmu?",
+      "a": "Hazena",
+      "wrong": [
+        "Odbojka",
+        "Košarka",
+        "Tenis"
+      ],
+      "note": "Hazena je češka preteča rukometa, popularna među devojkama između dva rata.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!"
+    },
+    {
+      "level": 9,
+      "q": "Dovršite repliku trgovca o kralju: „Ne može čovek u ovoj zemlji ni da se … na miru!”",
+      "a": "obogati",
+      "wrong": [
+        "odmori",
+        "napije",
+        "oženi"
+      ],
+      "note": "Trgovac se „bunio” što mora da daje novac za bolnice i zadužbine.",
+      "src": "https://sr.wikipedia.org/sr-el/Montevideo,_Bog_te_video!_(TV_serija)"
+    },
+    {
+      "level": 9,
+      "q": "Na kom stadionu na Dorćolu je rekonstruisano igralište BSK iz 1930?",
+      "a": "Polet",
+      "wrong": [
+        "Tašmajdan",
+        "Obilić",
+        "Radnički"
+      ],
+      "note": "Ceo kvart Čubura je pak napravljen u jednom banatskom selu.",
+      "src": "https://vreme.com/kultura/montevideo-bog-nas-video"
+    },
+    {
+      "level": 10,
+      "q": "Naslov filma potiče iz navijačkog telegrama upućenog reprezentaciji 1930. Dovršite: „Jugoslavijo u Montevideo, Bog te video, …”",
+      "a": "Ugruvaj Urugvaj",
+      "wrong": [
+        "Osvoji svet ceo",
+        "Pobedi Urugvaj",
+        "Vrati se sa zlatom"
+      ],
+      "note": "Telegram navodi dr Mihailo Andrejević u memoarima; pošiljalac je ostao nepoznat.",
+      "src": "https://vreme.com/kultura/montevideo-bog-nas-video"
+    },
+    {
+      "level": 10,
+      "q": "U kom selu je za snimanje izgrađena replika starog beogradskog kvarta iz 1930-ih?",
+      "a": "Baranda",
+      "wrong": [
+        "Zemun Polje",
+        "Ovča",
+        "Padinska Skela"
+      ],
+      "note": "Napravljene su uske ulice, prizemne kuće, ulične svetiljke, berbernica i kafana.",
+      "src": "https://www.novosti.rs/vesti/kultura.71.html:311971-Montevideo-Bog-te-video--premijerno-u-Sava-centru"
+    },
+    {
+      "level": 10,
+      "q": "Koja numera sa soundtracka je španska verzija glavne pesme filma?",
+      "a": "Madrugadas",
+      "wrong": [
+        "Al Viento",
+        "Para mi, para ti",
+        "Tango Mango"
+      ],
+      "note": "Španske stihove napisala je Luz Casal.",
+      "src": "https://svet24.si/druzabno/magnifico-navdusuje-spanijo-299931-1799682"
+    },
+    {
+      "level": 10,
+      "q": "Stvarni Tirke nije otkriven na Čuburi – u kom malom klubu je počeo da igra sa 13 godina?",
+      "a": "Olimpija",
+      "wrong": [
+        "Obilić",
+        "Soko",
+        "Jedinstvo"
+      ],
+      "note": "Iz Olimpije je prešao u Jugoslaviju, a 1924. u BSK.",
+      "src": "https://noizz.rs/sport/istorijske-netacnosti-u-montevideu-nisu-tu-bez-razloga/9rvkth9"
+    },
+    {
+      "level": 10,
+      "q": "Pisac knjige inspirisao se američkim filmom o senzacionalnoj pobedi SAD nad kojom reprezentacijom na Mundijalu 1950?",
+      "a": "Engleska",
+      "wrong": [
+        "Brazil",
+        "Italija",
+        "Španija"
+      ],
+      "note": "Taj film je „The Game of Their Lives” (2005).",
+      "src": "https://en.wikipedia.org/wiki/Montevideo,_God_Bless_You!"
+    }
   ]
 }

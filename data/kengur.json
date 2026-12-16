@@ -7,27 +7,15 @@
   "questions": [
     {
       "level": 1,
-      "q": "Ko je režirao film „Kad porastem biću kengur“?",
+      "q": "Ko je režirao film „Kad porastem biću Kengur“?",
       "a": "Radivoje Raša Andrić",
       "wrong": [
         "Srđan Dragojević",
         "Goran Marković",
         "Dejan Zečević"
       ],
-      "note": "Andrić je tri godine ranije snimio hit „Munje!“, sa velikim delom iste ekipe.",
-      "src": "https://web.archive.org/web/20210619072618/https://www.fcs.rs/filmovi/filmska-baza/?page=film&id=76"
-    },
-    {
-      "level": 1,
-      "q": "Koji glumac igra Bracu, studenta koji pokušava da osvoji manekenku Iris?",
-      "a": "Sergej Trifunović",
-      "wrong": [
-        "Nikola Đuričko",
-        "Gordan Kičić",
-        "Nebojša Glogovac"
-      ],
-      "note": "Trifunović je pre toga sa Andrićem snimio i „Munje!“ (2001).",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Andrić kaže da ovo nikako nije nastavak „Munja!“, ali da je po duhu i humoru gotovo isti, a i ekipa je praktično ista.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/komunikacija/s/faq.html"
     },
     {
       "level": 1,
@@ -38,92 +26,164 @@
         "Zemun",
         "Karaburma"
       ],
-      "note": "Sve tri isprepletene priče filma odvijaju se na Voždovcu.",
-      "src": "https://web.archive.org/web/20210619072618/https://www.fcs.rs/filmovi/filmska-baza/?page=film&id=76"
+      "note": "Andrić je taj kraj dobro znao – na Voždovcu je dve godine išao u Dvanaestu gimnaziju.",
+      "src": "https://www.kurir.rs/zabava/kultura/4190814/kako-je-aleksandar-sapic-dobio-ulogu-u-kenrugu"
     },
     {
-      "level": 2,
-      "q": "Protiv kog favorizovanog engleskog kluba igra Istvič u utakmici koju junaci prate iz kladionice?",
-      "a": "Mančester junajted (Manchester United)",
-      "wrong": [
-        "Liverpul",
-        "Arsenal",
-        "Čelsi"
-      ],
-      "note": "Šomi i Duje se klade na autsajdera Istvič jer u njemu brani njihov drug.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
-    },
-    {
-      "level": 2,
-      "q": "Čime se bavi Iris, devojka koju Braca pokušava da „smuva“?",
-      "a": "Manekenka",
-      "wrong": [
-        "Stjuardesa",
-        "Glumica",
-        "TV voditeljka"
-      ],
-      "note": "Po sinopsisu, Iris je manekenka „iz centra grada“, a Braca voždovački „urođenik“.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
-    },
-    {
-      "level": 2,
-      "q": "Na kojoj poziciji u engleskom klubu Istvič igra Kengur, drug iz detinjstva junaka?",
+      "level": 1,
+      "q": "Na kojoj poziciji igra Kengur, drug iz detinjstva junaka, u svom engleskom klubu?",
       "a": "Golman",
       "wrong": [
         "Centarfor",
         "Štoper",
         "Levo krilo"
       ],
-      "note": "Kengur je „imaginarni golman u Premijer ligi“, kako ga je opisao nedeljnik Vreme.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Prema zvaničnom sajtu filma, Kengur je iz FK Voždovac prešao u engleski FC Eastwich (Istvič).",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-kengur.html"
     },
     {
-      "level": 3,
-      "q": "Koji glumac igra Kengura?",
+      "level": 1,
+      "q": "Šta Avaks ugleda na nebu, što mu poremeti dan gluvarenja?",
+      "a": "NLO (leteći tanjir)",
+      "wrong": [
+        "Pomračenje Sunca",
+        "Avion u plamenu",
+        "Vatromet"
+      ],
+      "note": "Andrić: „Leteći tanjir proleti nad gradom i – nestane“ – spas nam niko neće pokloniti, ni s neba ni odozgo.",
+      "src": "https://vreme.com/kultura/o-svakom-i-o-svima/"
+    },
+    {
+      "level": 1,
+      "q": "Koji glumac igra Bracu, junaka ljubavne priče u filmu?",
+      "a": "Sergej Trifunović",
+      "wrong": [
+        "Nikola Đuričko",
+        "Gordan Kičić",
+        "Nebojša Glogovac"
+      ],
+      "note": "Kritičar FIPRESCI-ja je posebno istakao „izvanrednog Sergeja Trifunovića“.",
+      "src": "https://fipresci.org/?p=11295"
+    },
+    {
+      "level": 2,
+      "q": "Protiv kog favorizovanog engleskog kluba igra Kengurov tim u utakmici koju junaci prate?",
+      "a": "Mančester junajted",
+      "wrong": [
+        "Liverpul",
+        "Arsenal",
+        "Čelsi"
+      ],
+      "note": "Šomi i Duje se klade na autsajdera jer u njemu brani njihov školski drug.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/sinopsis.html"
+    },
+    {
+      "level": 2,
+      "q": "Čime se bavi Iris, devojka koju Braca pokušava da osvoji?",
+      "a": "Manekenka",
+      "wrong": [
+        "Stjuardesa",
+        "Glumica",
+        "TV voditeljka"
+      ],
+      "note": "Prema zvaničnom sajtu, Iris je šetala modnim pistama Pariza, Milana i Njujorka.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-iris.html"
+    },
+    {
+      "level": 2,
+      "q": "Koji glumac igra naslovnog junaka – golmana Kengura?",
       "a": "Nikola Đuričko",
       "wrong": [
         "Boris Milivojević",
         "Nikola Vujović",
-        "Lazar Strugar"
+        "Gordan Kičić"
       ],
-      "note": "Đuričko se ne pojavljuje u filmu „Kengur se vraća kući“ (2026), što su fanovi primetili.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Andrić je Đuričku u „Munjama!“ dao ulogu negativca i tada shvatio koliko vredi glumca izmestiti iz njegovog „faha“.",
+      "src": "https://www.kurir.rs/zabava/kultura/4190814/kako-je-aleksandar-sapic-dobio-ulogu-u-kenrugu"
     },
     {
-      "level": 3,
-      "q": "Koji slavni vaterpolista igra lokalnog kriminalca Gangulu?",
-      "a": "Aleksandar Šapić",
+      "level": 2,
+      "q": "Gde Šomi i Duje prate utakmicu na koju su se kladili?",
+      "a": "U kladionici",
       "wrong": [
-        "Vladimir Vujasinović",
-        "Dejan Savić",
-        "Vanja Udovičić"
+        "Na stadionu",
+        "U Dujevom stanu",
+        "U bioskopu"
       ],
-      "note": "Prema zvaničnom sajtu filma, Gangula je kao dete trenirao vaterpolo na Banjici.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Kladionica u kojoj je sniman film bila je zapravo frizerski salon u preuređenju – vlasnici su odložili radove mesec dana.",
+      "src": "https://www.kurir.rs/zabava/kultura/4190814/kako-je-aleksandar-sapic-dobio-ulogu-u-kenrugu"
     },
     {
-      "level": 3,
-      "q": "Gde Avaks i Hibrid „kradu bogu dane“ čekajući da se nešto desi?",
+      "level": 2,
+      "q": "Gde Avaks i Hibrid provode ceo dan čekajući da se nešto desi?",
       "a": "Na krovu solitera",
       "wrong": [
         "U kladionici",
-        "U bioskopu",
+        "U parku",
         "Na terasi kafića"
       ],
       "note": "Na kraju filma se svi junaci sreću upravo na tom krovu.",
       "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
     },
     {
-      "level": 4,
-      "q": "Koja glumica igra manekenku Iris?",
-      "a": "Marija Karan",
+      "level": 3,
+      "q": "Dopunite repliku – Braca: „Ej, ona sija!“ Sumpor: „Pa vodi je u ___ da ti sija!“",
+      "a": "Mrak",
       "wrong": [
-        "Branka Katić",
-        "Jelena Đokić",
-        "Nataša Tapušković"
+        "Podrum",
+        "Bioskop",
+        "Kafanu"
       ],
-      "note": "Marija Karan je navedena odmah posle Sergeja Trifunovića na čelu glumačke ekipe.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Po priči, ove rečenice nije bilo u scenariju – Gordan Kičić ju je improvizovao na snimanju.",
+      "src": "https://sinemanija.com/provale-iz-filma-kad-porastem-bicu-kengur/"
+    },
+    {
+      "level": 3,
+      "q": "Šta Sumpor tokom filma pokušava da proda, između ostalih i Banjaluki?",
+      "a": "Merač (krvnog) pritiska",
+      "wrong": [
+        "Mobilne telefone",
+        "Ručne satove",
+        "Usisivače"
+      ],
+      "note": "Banjaluka mu odbrusi da ga, posle izgubljene zemlje, pritisak najmanje zanima.",
+      "src": "https://sinemanija.com/provale-iz-filma-kad-porastem-bicu-kengur/"
+    },
+    {
+      "level": 3,
+      "q": "Kojim poslom se bavi večito nervozni Živac?",
+      "a": "Taksista",
+      "wrong": [
+        "Mesar",
+        "Policajac",
+        "Kuvar"
+      ],
+      "note": "Kad su ga kao malog pitali šta želi da bude kad poraste, Živac je, prema zvaničnom sajtu, odgovorio – policijski pas.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-zivac.html"
+    },
+    {
+      "level": 3,
+      "q": "Koji slavni vaterpolista igra lokalnog siledžiju Gangulu?",
+      "a": "Aleksandar Šapić",
+      "wrong": [
+        "Vladimir Vujasinović",
+        "Dejan Savić",
+        "Vanja Udovičić"
+      ],
+      "note": "Prema zvaničnom sajtu, Gangula je kao dete trenirao vaterpolo na Banjici.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-gangula.html"
+    },
+    {
+      "level": 3,
+      "q": "Gde Šomi i Duje odlaze da se pomole da Kengur „izdrži na golu“?",
+      "a": "U crkvu",
+      "wrong": [
+        "Kod gatare",
+        "Na groblje",
+        "Kod Kengurove majke"
+      ],
+      "note": "Duje se buni što sveće nemaju istu cenu: „Što bi bilo od dinar, od pet, od deset?“",
+      "src": "https://sr.wikiquote.org/sr-el/Kad_porastem_bi%C4%87u_Kengur"
     },
     {
       "level": 4,
@@ -134,83 +194,47 @@
         "Glumu",
         "Arhitekturu"
       ],
-      "note": "Na zvaničnom sajtu filma piše da je jedna od Bracinih životnih želja „Oskar za montažu“.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Jedna od Bracinih životnih želja, prema zvaničnom sajtu, jeste – Oskar za montažu.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-braca.html"
     },
     {
       "level": 4,
-      "q": "Šta Avaksu i Hibridu poremeti dan na krovu?",
-      "a": "NLO (neobična pojava na nebu)",
+      "q": "Dopunite filozofiju sa krova: „Ja sam najrentabilniji kad sam ovde. Ja nemam prihoda, a nemam ni ___.“",
+      "a": "Rashoda",
       "wrong": [
-        "Pomračenje Sunca",
-        "Požar u susednoj zgradi",
-        "Pad aviona"
+        "Dugova",
+        "Briga",
+        "Kredita"
       ],
-      "note": "Reditelj u eksplikaciji pominje i „plavu magmu na nebu“ i zemljotres.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
-    },
-    {
-      "level": 5,
-      "q": "Koji glumac igra Avaksa?",
-      "a": "Lazar Strugar",
-      "wrong": [
-        "Miodrag Fišeković",
-        "Boris Milivojević",
-        "Srđan Miletić"
-      ],
-      "note": "Na zvaničnom sajtu Avaks je opisan kao „svevideći svedok istorije“ kraja.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
-    },
-    {
-      "level": 5,
-      "q": "Koji glumac igra nervoznog taksistu Živca?",
-      "a": "Nebojša Glogovac",
-      "wrong": [
-        "Gordan Kičić",
-        "Boris Komnenić",
-        "Mladen Andrejević"
-      ],
-      "note": "Na zvaničnom sajtu stoji da je mali Živac, kad su ga pitali šta bi bio kad poraste, odgovorio – policijski pas.",
-      "src": "https://en.wikipedia.org/wiki/When_I_Grow_Up,_I%27ll_Be_a_Kangaroo"
-    },
-    {
-      "level": 5,
-      "q": "Dopunite rečenicu jednog od junaka filma: „Ja sam najrentabilniji kad ništa ne radim. Nemam prihode, ali nemam ni ___.“",
-      "a": "Rashode",
-      "wrong": [
-        "Dugove",
-        "Brige",
-        "Kredite"
-      ],
-      "note": "Ovu „filozofiju“ reditelj navodi u svojoj eksplikaciji; sinopsis je pripisuje Avaksu i Hibridu.",
+      "note": "Reditelj je ovu rečenicu izdvojio u svojoj eksplikaciji kao ključ za junake koji spas nalaze u „potpunom prepuštanju“.",
       "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/rec_reditelja.html"
     },
     {
-      "level": 6,
-      "q": "Koji glumac igra Hibrida?",
-      "a": "Miodrag Fišeković",
+      "level": 4,
+      "q": "Sa kojim holivudskim glumcem je Iris, prema tračevima, slikana u zagrljaju?",
+      "a": "Bred Pit",
       "wrong": [
-        "Lazar Strugar",
-        "Nikola Vujović",
-        "Miloš Samolov"
+        "Džoni Dep",
+        "Leonardo Dikaprio",
+        "Džordž Kluni"
       ],
-      "note": "Hibrid je na zvaničnom sajtu opisan kao „malo telo, velika glava i još veće srce“.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Kad je Braca pita, ispostavi se da su samo razgovarali na jednoj reviji, a neko je od toga napravio veliku priču.",
+      "src": "https://en.wikipedia.org/wiki/When_I_Grow_Up,_I%27ll_Be_a_Kangaroo"
     },
     {
-      "level": 6,
-      "q": "Ko je napisao scenario filma?",
-      "a": "Miroslav Momčilović",
+      "level": 4,
+      "q": "U kakvom objektu, ofucanom i skoro praznom, Braca provodi sastanak sa Iris?",
+      "a": "U bioskopu",
       "wrong": [
-        "Srđan Koljević",
-        "Dimitrije Vojnov",
-        "Milutin Petrović"
+        "U kladionici",
+        "U pozorištu",
+        "U diskoteci"
       ],
-      "note": "Momčilović je 2026. režirao film „Kengur se vraća kući“, za koji kaže da nije nastavak.",
-      "src": "https://web.archive.org/web/20210619072618/https://www.fcs.rs/filmovi/filmska-baza/?page=film&id=76"
+      "note": "Radnik bioskopa ih tera na numerisana sedišta iako je sala potpuno prazna.",
+      "src": "https://en.wikipedia.org/wiki/When_I_Grow_Up,_I%27ll_Be_a_Kangaroo"
     },
     {
-      "level": 6,
+      "level": 4,
       "q": "Ko je autor originalne muzike za film?",
       "a": "Vasil Hadžimanov",
       "wrong": [
@@ -218,95 +242,107 @@
         "Vlatko Stefanovski",
         "Goran Bregović"
       ],
-      "note": "Hadžimanov je rekao da mu je to bila prva filmska muzika i da je insistirao na snimanju uživo sa bendom.",
+      "note": "Bila mu je to prva filmska muzika i insistirao je da se snima uživo, sa njegovim bendom.",
       "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/mm/e/rec_kompozitora.html"
     },
     {
-      "level": 7,
-      "q": "Koji glumac igra Šomija, koji sa Dujem prati utakmicu u kladionici?",
-      "a": "Boris Milivojević",
+      "level": 5,
+      "q": "Koja glumica igra Iris, devojku „iz centra grada“ koju Braca pokušava da osvoji?",
+      "a": "Marija Karan",
       "wrong": [
-        "Nikola Vujović",
-        "Lazar Strugar",
-        "Srđan Miletić"
-      ],
-      "note": "Duja igra Nikola Vujović.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
-    },
-    {
-      "level": 7,
-      "q": "Koja glumica igra gospođu Radu, Kengurovu majku?",
-      "a": "Olga Odanović",
-      "wrong": [
-        "Mirjana Karanović",
-        "Danica Maksimović",
-        "Svetlana Bojković"
-      ],
-      "note": "Prema zvaničnom sajtu, Radin glavni životni problem je kako da spakuje sarme i pošalje ih sinu u London.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
-    },
-    {
-      "level": 7,
-      "q": "U kom gradu je Miroslav Momčilović 2004. nagrađen za najbolji scenario za ovaj film?",
-      "a": "Vrnjačka Banja",
-      "wrong": [
-        "Pula",
-        "Sopot",
-        "Herceg Novi"
-      ],
-      "note": "Nagrada je dodeljena na Festivalu filmskog scenarija u Vrnjačkoj Banji.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
-    },
-    {
-      "level": 8,
-      "q": "Koja glumica igra Ljubicu, radnicu u kladionici i Kengurovu bivšu devojku?",
-      "a": "Ana Marković",
-      "wrong": [
+        "Branka Katić",
         "Ana Sofrenović",
-        "Jelena Đokić",
-        "Nada Macura"
+        "Nataša Tapušković"
       ],
-      "note": "Na zvaničnom sajtu za Ljubicu piše „Imala Kengura“, a za Gangulu – „Ima Ljubicu“.",
+      "note": "Na zvaničnoj listi uloga Marija Karan stoji odmah posle Sergeja Trifunovića.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/ekipa/s/uloge.html"
+    },
+    {
+      "level": 5,
+      "q": "Šta Hibrid pronađe u svom pivu, pa smisli da tuži pivaru i obogati se?",
+      "a": "Embrion miša",
+      "wrong": [
+        "Zub",
+        "Bubašvabu",
+        "Ekser"
+      ],
+      "note": "Avaks ga odmah otpiše: „Ti da ih tužiš, pa ti si moralni patuljak.“",
+      "src": "https://sinemanija.com/provale-iz-filma-kad-porastem-bicu-kengur/"
+    },
+    {
+      "level": 5,
+      "q": "Braca pokušava da podmiti radnika u bioskopu. Dopunite odgovor: „Rakiju ne pijem, al' ___ derem!“",
+      "a": "Vinjak",
+      "wrong": [
+        "Viski",
+        "Pivo",
+        "Pelinkovac"
+      ],
+      "note": "Replika je postala toliko poznata da je portal SD njome naslovio izbor najboljih citata iz filma.",
+      "src": "https://www.sd.rs/clanak/najbolje-replike-iz-filma-kad-poratsem-bicu-kengur-11-08-2015"
+    },
+    {
+      "level": 5,
+      "q": "Kako se zove Bracina majka, koja „božanstveno gužva pitu gužvaru“?",
+      "a": "Slavka",
+      "wrong": [
+        "Rada",
+        "Stana",
+        "Vukosava"
+      ],
+      "note": "Igra je Ljiljana Dragutinović; Bracin otac je u filmu zabrinut da li je Slavka isključila šporet.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-braca.html"
+    },
+    {
+      "level": 5,
+      "q": "Ko je napisao scenario filma?",
+      "a": "Miroslav Momčilović",
+      "wrong": [
+        "Srđan Koljević",
+        "Dimitrije Vojnov",
+        "Milutin Petrović"
+      ],
+      "note": "Za ovaj scenario Momčilović je 2004. nagrađen na Festivalu filmskog scenarija u Vrnjačkoj Banji.",
       "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
     },
     {
-      "level": 8,
-      "q": "Koji glumac igra Bracinog oca – a to mu je i otac u stvarnom životu?",
-      "a": "Tomislav (Toma) Trifunović",
+      "level": 6,
+      "q": "Bracin drug Šone kaže da ga tako zovu jer mu je pravo ime „malo pederski“. Kako se zapravo zove?",
+      "a": "Nebojša",
       "wrong": [
-        "Branislav Trifunović",
-        "Petar Kralj",
-        "Velimir Bata Živojinović"
+        "Slobodan",
+        "Dragoslav",
+        "Srboljub"
       ],
-      "note": "Bracinu majku igra Ljiljana Dragutinović.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Šonetova replika „Šone, brate, Šone“ jedna je od najcitiranijih u filmu.",
+      "src": "https://en.wikipedia.org/wiki/When_I_Grow_Up,_I%27ll_Be_a_Kangaroo"
     },
     {
-      "level": 8,
-      "q": "Kako se zove nagrada koju je film osvojio na Motovunskom filmskom festivalu?",
-      "a": "Propeler Motovuna",
+      "level": 6,
+      "q": "Prema Baronovoj neverovatnoj priči, koji auto vozi fudbaler Gabrijel Batistuta?",
+      "a": "Jugo",
       "wrong": [
-        "Zlatna arena",
-        "Srce Sarajeva",
-        "Kristalni globus"
+        "Ferari",
+        "Fića",
+        "Mercedes"
       ],
-      "note": "Dobio ju je u konkurenciji „Od A do A“ – za najbolji film regiona od Austrije do Albanije.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "„Crni 65 A kabrio, ja mu lično dovez'o iz Kragujevca“, tvrdi Baron.",
+      "src": "https://sr.wikiquote.org/sr-el/Kad_porastem_bi%C4%87u_Kengur"
     },
     {
-      "level": 9,
-      "q": "Ko je direktor fotografije filma?",
-      "a": "Dušan Joksimović",
+      "level": 6,
+      "q": "Doktor predviđa da će lopta ući „u gornji desni“. Dopunite Živčevu pretnju: „Ako ovo ode u gornji desni, ti ćeš da ideš u gornji ___!“",
+      "a": "Urgentni",
       "wrong": [
-        "Radoslav Vladić",
-        "Milan Spasić",
-        "Goran Volarević"
+        "Ćošak",
+        "Sprat",
+        "Levi"
       ],
-      "note": "Scenograf filma bio je Goran Joksimović.",
-      "src": "https://web.archive.org/web/20210619072618/https://www.fcs.rs/filmovi/filmska-baza/?page=film&id=76"
+      "note": "Doktor je jedini u lokalu koji navija za Mančester, pa zbog toga ima problema sa Živcem.",
+      "src": "https://ananasmag.com/kultura/citati/14-citata-iz-filma-kad-porastem-bicu-kengur/"
     },
     {
-      "level": 9,
+      "level": 6,
       "q": "Koji reper je napisao tekst i otpevao pesmu na odjavnoj špici filma?",
       "a": "Wikluh Sky",
       "wrong": [
@@ -314,15 +350,111 @@
         "Škabo",
         "Bvana"
       ],
-      "note": "U snimanju muzike učestvovao je i DJ Uce (skrečovanje), a muzika je snimana u studiju „Music Factory“.",
+      "note": "DJ Uce je zadužen za skrečovanje, a muzika je snimana u studiju „Music Factory“.",
       "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/mm/muzika.html"
     },
     {
-      "level": 9,
+      "level": 6,
+      "q": "Ljubica, radnica u kladionici i Kengurova bivša devojka, sada je u vezi sa kim?",
+      "a": "Sa Gangulom",
+      "wrong": [
+        "Sa Cileom",
+        "Sa Baronom",
+        "Sa Bracom"
+      ],
+      "note": "Na zvaničnom sajtu za Ljubicu piše „Imala Kengura“, a za Gangulu – „Ima Ljubicu“.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-ljubica.html"
+    },
+    {
+      "level": 7,
+      "q": "Dopunite repliku penzionera Sretena Žujkića u radio-emisiji: „A da ja vas pitam, šta je sa petsto miliona neprijavljenih ___? A? Ćutimo.“",
+      "a": "Kineza",
+      "wrong": [
+        "Indijaca",
+        "Rusa",
+        "Japanaca"
+      ],
+      "note": "Prema zvaničnom sajtu, ovaj „ufolog-zaverolog“ je i predsednik kućnog saveta; igra ga Petar Kralj.",
+      "src": "https://www.sd.rs/clanak/najbolje-replike-iz-filma-kad-poratsem-bicu-kengur-11-08-2015"
+    },
+    {
+      "level": 7,
+      "q": "Dok je Živac u kladionici, šta se dešava s njegovim parkiranim automobilom?",
+      "a": "Odnese ga pauk",
+      "wrong": [
+        "Ukradu ga",
+        "Izgori",
+        "Udari ga autobus"
+      ],
+      "note": "Živac moli policajca da spusti auto: „E, ja od ovoga živim!“ – „A od čega ja da živim?“",
+      "src": "https://sinemanija.com/provale-iz-filma-kad-porastem-bicu-kengur/"
+    },
+    {
+      "level": 7,
+      "q": "Kome Šomi proda svoj tiket?",
+      "a": "Cileu",
+      "wrong": [
+        "Baronu",
+        "Burgiji",
+        "Živcu"
+      ],
+      "note": "Prema engleskoj Vikipediji, prodao ga je za 500 evra – Šomi više voli sigurno nego rizik.",
+      "src": "https://en.wikipedia.org/wiki/When_I_Grow_Up,_I%27ll_Be_a_Kangaroo"
+    },
+    {
+      "level": 7,
+      "q": "Pesme koje Avaks i Hibrid slušaju na krovu muzički urednik je birao po prepoznatljivom zvuku jedne radio-stanice. Koje?",
+      "a": "Radio B92",
+      "wrong": [
+        "Studio B",
+        "Radio S",
+        "Radio Beograd 202"
+      ],
+      "note": "Muzički urednik filma bio je Miloš „Kepa“ Ivanović.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/mm/e/rec_muzickog_urednika.html"
+    },
+    {
+      "level": 7,
+      "q": "Gde je, prema svojoj biografiji, Mile – gazda lokala u kom se prati utakmica – radio kao kaskader?",
+      "a": "U Holivudu",
+      "wrong": [
+        "U Bolivudu",
+        "U Rimu (Činečita)",
+        "U Avala filmu"
+      ],
+      "note": "U lokalu drži slike sa holivudskim zvezdama i ubacuje engleske reči: „Alo bre, tejk et izi.“",
+      "src": "https://en.wikipedia.org/wiki/When_I_Grow_Up,_I%27ll_Be_a_Kangaroo"
+    },
+    {
+      "level": 8,
+      "q": "Ko je Raši Andriću predložio da lokalnog siledžiju Gangulu igra vaterpolista Aleksandar Šapić?",
+      "a": "Sergej Trifunović",
+      "wrong": [
+        "Miroslav Momčilović",
+        "Milko Josifov",
+        "Nikola Đuričko"
+      ],
+      "note": "Andrić je hteo nekog iz muzičkog biznisa, a Sergej je rekao: „Ma ne, bre, zvaćemo vaterpolistu Aleksandra Šapića!“",
+      "src": "https://www.kurir.rs/zabava/kultura/4190814/kako-je-aleksandar-sapic-dobio-ulogu-u-kenrugu"
+    },
+    {
+      "level": 8,
+      "q": "Kako je glasio prvobitni naslov scenarija, po kraju koji Momčilović obožava?",
+      "a": "Novi Beograd",
+      "wrong": [
+        "Blokovi",
+        "Zemun",
+        "Bežanijska kosa"
+      ],
+      "note": "Producent Milko Josifov je na Voždovcu našao lokacije besplatno, pa je film sniman tamo.",
+      "src": "https://www.kurir.rs/zabava/kultura/4190814/kako-je-aleksandar-sapic-dobio-ulogu-u-kenrugu"
+    },
+    {
+      "level": 8,
       "q": "Šta je, prema reditelju, značio radni naslov filma „120 sa 80“?",
       "a": "Normalan krvni pritisak",
       "wrong": [
-        "Kvotu na pobedu Istviča",
+        "Kvotu na pobedu Kengurovog tima",
         "Broj sprata solitera",
         "Cenu karte u bioskopu"
       ],
@@ -330,7 +462,67 @@
       "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/komunikacija/s/faq.html"
     },
     {
-      "level": 10,
+      "level": 8,
+      "q": "Na soundtracku je pesma hip-hop grupe V.I.P. čiji naslov kao da odgovara na Avaksovo „Hoće nekad nešto da se desi?“. Kako se zove?",
+      "a": "Nešto se dešava",
+      "wrong": [
+        "Ekipa stigla",
+        "Dan kao i svaki",
+        "Čekam"
+      ],
+      "note": "Pesma je sa albuma „Ekipa stigla“ (Bassivity, 2002).",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/mm/muzika.html"
+    },
+    {
+      "level": 8,
+      "q": "Koji glumac igra Bracinog oca – a to mu je i otac u stvarnom životu?",
+      "a": "Tomislav Trifunović",
+      "wrong": [
+        "Branislav Trifunović",
+        "Petar Kralj",
+        "Velimir Bata Živojinović"
+      ],
+      "note": "Na zvaničnom sajtu Bracin otac se zove Živadin, a majku Slavku igra Ljiljana Dragutinović.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/ekipa/s/ostali_uloge.html"
+    },
+    {
+      "level": 9,
+      "q": "Zbog tehničke greške na bioskopskim kopijama, u jednoj sceni na krovu ne čuje se ništa iako spiker govori o letećem tanjiru. Iz kog aparata?",
+      "a": "Iz radija",
+      "wrong": [
+        "Iz televizora",
+        "Iz mobilnog telefona",
+        "Iz voki-tokija"
+      ],
+      "note": "Nove kopije koštale bi 20–30 hiljada evra; Andrić kaže da film zato nije gledao od novinarske projekcije 2004.",
+      "src": "https://www.kurir.rs/zabava/kultura/4190814/kako-je-aleksandar-sapic-dobio-ulogu-u-kenrugu"
+    },
+    {
+      "level": 9,
+      "q": "Koja grupa izvodi pesmu „Kolotečina“, koju je muzički urednik ubacio kao lični favorit?",
+      "a": "Darkwood Dub",
+      "wrong": [
+        "Jarboli",
+        "Bukvar",
+        "Eyesburn"
+      ],
+      "note": "Uz nju je, kao drugi „prošvercovani“ favorit, i „Samo reci ne“ grupe Bukvar.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/mm/e/rec_muzickog_urednika.html"
+    },
+    {
+      "level": 9,
+      "q": "Lik Kengura delom je inspirisan stvarnim golmanom rođenim u Australiji, koji je branio za Čarlton. Kako se zove?",
+      "a": "Saša Ilić",
+      "wrong": [
+        "Vladimir Stojković",
+        "Ivica Kralj",
+        "Dragoje Leković"
+      ],
+      "note": "U sezoni 1997/98. Ilić je imao niz od 10 utakmica bez primljenog gola.",
+      "src": "https://citymagazine.danas.rs/popkultura/film-tv/kad-porastem-bicu-kengur/"
+    },
+    {
+      "level": 9,
       "q": "Kako se Kengur zove pravim imenom i prezimenom?",
       "a": "Zoran Paunović",
       "wrong": [
@@ -338,13 +530,25 @@
         "Dragan Paunović",
         "Milan Pavlović"
       ],
-      "note": "Prema zvaničnom sajtu, Kengur je iz FK Voždovac prešao u FC Eastwich (Istvič).",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Prema zvaničnom sajtu, Kengur je „neustrašivi div među stativama, princ Dunava i Save“.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-kengur.html"
+    },
+    {
+      "level": 9,
+      "q": "Duje je posle srednje škole upisao kurs za menadžment jer je želeo da postane menadžer fabrike papirića za duvan. Koje?",
+      "a": "Rizla",
+      "wrong": [
+        "OCB",
+        "Smoking",
+        "Drina"
+      ],
+      "note": "Na soundtracku je i pesma Extra*va*ganje „Jolly Boy menadžer Rizle“; Duje je od kursa odustao posle mesec i četiri dana.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-duje.html"
     },
     {
       "level": 10,
       "q": "Koji fudbaler Mančester junajteda, prema eksplikaciji reditelja, puca penal Kenguru?",
-      "a": "Pol Skols (Paul Scholes)",
+      "a": "Pol Skols",
       "wrong": [
         "Rajan Gigs",
         "Rud van Nistelroj",
@@ -355,15 +559,51 @@
     },
     {
       "level": 10,
-      "q": "Producent filma Milko Josifov pojavljuje se u maloj ulozi. Koga igra?",
-      "a": "Komšiju Radeta, koji je Kenguru kupio prve golmanske rukavice",
+      "q": "Mile je, prema biografiji sa zvaničnog sajta, proteran iz Amerike jer je na snimanju nokautirao jednog glumca. Kog?",
+      "a": "Džejms Spejder",
       "wrong": [
-        "Milicionera",
-        "Portira u bioskopu",
-        "Sveštenika"
+        "Džejms Vuds",
+        "Kevin Bejkon",
+        "Vudi Harelson"
       ],
-      "note": "Milicionera igra drugi producent, glumac Zoran Cvijanović.",
-      "src": "https://sr.wikipedia.org/wiki/Kad_porastem_bi%C4%87u_Kengur"
+      "note": "Ista biografija kaže da Mile engleski jezik nikad nije naučio.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-mile.html"
+    },
+    {
+      "level": 10,
+      "q": "Ko je idol Tome Baksuza, redovnog gosta kladionice kog svi pipaju po glavi za sreću?",
+      "a": "Safet Sušić",
+      "wrong": [
+        "Dragan Džajić",
+        "Dragan Stojković Piksi",
+        "Zvonimir Boban"
+      ],
+      "note": "Prema zvaničnom sajtu, otac mu je bio ekonom fudbalske reprezentacije SFRJ.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-baskuz.html"
+    },
+    {
+      "level": 10,
+      "q": "Prema biografiji sa sajta, Kengurov otac ga je kao šestogodišnjaka terao da trenira čak i dok su trajale sirene povodom kog događaja?",
+      "a": "Titove smrti",
+      "wrong": [
+        "Pomračenja Sunca",
+        "Proslave Dana mladosti",
+        "Vežbe „Ništa nas ne sme iznenaditi“"
+      ],
+      "note": "Kenguru je prve golmanske rukavice kupio komšija Rade – u filmu ga igra producent Milko Josifov.",
+      "src": "https://web.archive.org/web/2010/http://www.kengur.b92.net/film/s/l-kengur.html"
+    },
+    {
+      "level": 10,
+      "q": "Scena u kojoj Kengur posle odbranjenog penala ulazi u gol zajedno s loptom da uzme kačket inspirisana je kojim našim golmanom Čelsija?",
+      "a": "Petar Borota",
+      "wrong": [
+        "Ratko Svilar",
+        "Dragan Pantelić",
+        "Ivan Ćurković"
+      ],
+      "note": "Borota je ponekad degažirao loptu tako što je prvo „ispucao“ u prečku, na užas Čelsijeve klupe.",
+      "src": "https://citymagazine.danas.rs/popkultura/film-tv/kad-porastem-bicu-kengur/"
     }
   ]
 }

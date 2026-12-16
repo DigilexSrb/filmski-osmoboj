@@ -5,44 +5,605 @@
   "director": "Zdravko Šotra",
   "blurb": "Romantična komedija o poslednje dve nedelje školske godine maturanata odeljenja IV-2 u gimnaziji izmišljenog gradića Moravski Karlovci 1963. godine, u kojoj Filozof uporno osvaja drugaricu iz razreda Danicu.",
   "questions": [
-    {"level": 1, "q": "Ko je režirao film „Lajanje na zvezde“?", "a": "Zdravko Šotra", "wrong": ["Goran Marković", "Srđan Dragojević", "Dragoslav Lazić"], "note": "Scenario je Šotra pisao zajedno sa Milovanom Vitezovićem, autorom istoimenog romana.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-    {"level": 1, "q": "Koji glumac igra glavnog junaka, maturanta Mihaila Kneževića?", "a": "Dragan Mićanović", "wrong": ["Nikola Đuričko", "Nebojša Glogovac", "Sergej Trifunović"], "note": "Mićanović je kasnije igrao i Zorana Đinđića u seriji „Sablja“ i Mihajla Pupina u seriji „Pupin“.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-    {"level": 1, "q": "Kojim nadimkom drugovi zovu Mihaila Kneževića, najpametnijeg đaka u razredu?", "a": "Filozof", "wrong": ["Tupa", "Piki", "Profesor"], "note": "Filozof se duhom i znanjem uzdiže iznad ostalih đaka, a često i iznad profesora.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-
-    {"level": 2, "q": "Kako se zove devojka iz razreda koju Filozof uporno pokušava da osvoji?", "a": "Danica (Janković)", "wrong": ["Milena", "Slavka", "Roksanda"], "note": "Puno ime lika je Danica Janković.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-    {"level": 2, "q": "Dopunite čuvenu Filozofovu ljubavnu izjavu: „Kako Tanjug javlja: ...“", "a": "ja te volim", "wrong": ["stiže proleće", "sutra pada kiša", "počinje matura"], "note": "Film se završava upravo ovom replikom, kojom je Filozof prvi put priznao Danici ljubav.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-    {"level": 2, "q": "Ko je Filozofov glavni suparnik u borbi za Daničinu naklonost?", "a": "Njegov stariji brat", "wrong": ["Njegov najbolji drug Tupa", "Školski ulizica Bogoljub Marić", "Profesor fizičkog"], "note": "Brat deluje „kul“ jer ima motor i već sam zarađuje pare.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-
-    {"level": 3, "q": "Koja glumica igra Danicu?", "a": "Nataša Šolak (danas Tapušković)", "wrong": ["Branka Katić", "Ana Sofrenović", "Isidora Minić"], "note": "Rođena je u Kruševcu 1975; Danica joj je bila uloga koja ju je proslavila.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-    {"level": 3, "q": "Koji glumac igra Filozofovog najboljeg druga Milića Gavranića – Tupu?", "a": "Nikola Đuričko", "wrong": ["Sergej Trifunović", "Boris Milivojević", "Nenad Jezdić"], "note": "Tupa je jedna od Đuričkovih najpoznatijih uloga.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-    {"level": 3, "q": "Za šampiona u kom sportu profesor fizičkog fanatično trenira Tupu?", "a": "Boks", "wrong": ["Rvanje", "Džudo", "Dizanje tegova"], "note": "Sa meča u prestonici Tupa se vraća „modar i podvijenog repa“.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-
-    {"level": 4, "q": "Koji glumac igra profesora Božovića?", "a": "Velimir Bata Živojinović", "wrong": ["Ljubiša Samardžić", "Dragan Nikolić", "Petar Kralj"], "note": "Profesor Božović je jedan od profesora koje maturanti „muče“ u poslednje dve nedelje škole.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-    {"level": 4, "q": "U koju tadašnju jugoslovensku republiku maturanti idu na ekskurziju, na kojoj se Filozof i Danica prvi put poljube?", "a": "Crna Gora", "wrong": ["Slovenija", "Hrvatska", "Makedonija"], "note": "Film je, pored Sremskih Karlovaca i Beograda, sniman i u Crnoj Gori.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-    {"level": 4, "q": "Dopunite Filozofovu parafrazu Cezara posle poljupca: „Dođoh. Videh. ...“", "a": "Poljubih", "wrong": ["Zavoleh", "Osvojih", "Ostadoh"], "note": "Filozof u filmu citira i original „Dođoh, videh, pobedih“ na času kod profesora.", "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"},
-
-    {"level": 5, "q": "Ko je napisao roman po kome je snimljen film?", "a": "Milovan Vitezović", "wrong": ["Dušan Kovačević", "Branko Ćopić", "Gordan Mihić"], "note": "Roman je prvo izlazio u nastavcima u časopisu „Mladost“ 1975–76, a kao knjiga 1978. godine.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde"},
-    {"level": 5, "q": "Profesor fizičkog kaže: „Umni rad je ništa prema fizičkom.“ Šta mu Filozof odgovara: „Profesore, umni rad je ...“?", "a": "fizički neizdrživ", "wrong": ["teži od svakog rada", "duhovna gimnastika", "jedini pravi rad"], "note": "Isti profesor Filozofu dobacuje i: „Da se ošišaš, znaš!“", "src": "https://sr.wikiquote.org/sr-el/Lajanje_na_zvezde"},
-    {"level": 5, "q": "Koje godine se odvija radnja filma (u flešbeku)?", "a": "1963.", "wrong": ["1958.", "1968.", "1971."], "note": "Film počinje u sadašnjosti, a priča o maturi Filozofa i Danice ispričana je kao flešbek.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-
-    {"level": 6, "q": "Kako se zove izmišljeni gradić u kome se odvija radnja filma?", "a": "Moravski Karlovci", "wrong": ["Sremski Karlovci", "Moravska Palanka", "Zlatni Karlovci"], "note": "Ime je izmišljeno, a scene su snimane u stvarnim Sremskim Karlovcima.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-    {"level": 6, "q": "U kom stvarnom gradu su snimljene najpoznatije scene filma, uključujući školu?", "a": "Sremski Karlovci", "wrong": ["Novi Sad", "Sremska Mitrovica", "Valjevo"], "note": "Kao škola poslužila je Karlovačka gimnazija, osnovana 1791. godine.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-    {"level": 6, "q": "Koji glumac igra strogog profesora fizičkog Gradimira Stevića?", "a": "Dragan Jovanović", "wrong": ["Nikola Kojo", "Lazar Ristovski", "Bogdan Diklić"], "note": "Njegova replika „Umni rad je ništa prema fizičkom“ postala je kultna.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-
-    {"level": 7, "q": "Koji slavni pisac se pojavljuje kao lik u filmu, a profesor Stević mu kaže: „Ja sam pročitao mnoge vaše knjige… recimo… kao na primer, ono… hmm“?", "a": "Ivo Andrić", "wrong": ["Miloš Crnjanski", "Meša Selimović", "Branko Ćopić"], "note": "Stević, naravno, ne uspeva da se seti nijednog naslova.", "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"},
-    {"level": 7, "q": "Kako se zove maturantsko odeljenje oko koga se vrti radnja filma?", "a": "IV-2", "wrong": ["IV-1", "IV-3", "III-2"], "note": "Maturanti Karlovačke gimnazije i danas imitiraju „lajanje na zvezde“ kod fontane poslednjeg dana škole.", "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"},
-    {"level": 7, "q": "Nikola Đuričko je zamalo nastradao snimajući scenu u kojoj se Tupa trka sa čim?", "a": "Sa vozom", "wrong": ["Sa autobusom", "Sa tramvajem", "Sa konjem"], "note": "Krenuo je da trči kasnije nego što je dogovoreno, okliznuo se i pao na prugu; jedan član ekipe ga je na vreme podigao.", "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/3315152-kad-je-voz-prosao-nikola-se-pojavio-sav-krvav-nepoznati-detalji-sa-snimanja-lajanja-na-zvezde"},
-
-    {"level": 8, "q": "Kako se zove poznata fontana (česma) u Sremskim Karlovcima koja se vidi u filmu?", "a": "Četiri lava", "wrong": ["Tri lava", "Četiri orla", "Zlatni lav"], "note": "Kod nje je snimljena scena u kojoj profesor fizičkog drži javni čas na trgu.", "src": "http://fruskac.net/rs/istorija/kako-tanjug-javlja-filmska-mapa-fruske-gore"},
-    {"level": 8, "q": "Ko je kompozitor muzike za film?", "a": "Vojkan Borisavljević", "wrong": ["Zoran Simjanović", "Goran Bregović", "Vlatko Stefanovski"], "note": "Prema srpskoj Vikipediji, Borisavljević je za ovu muziku i nagrađen.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-    {"level": 8, "q": "Koji nadimak nosi profesor Nenad Lazičić, koga igra Branimir Brstina?", "a": "Kutuzov (Neša Kutuzov)", "wrong": ["Napoleon", "Suvorov", "Bizmark"], "note": "U filmu Lazičić s Filozofom raspravlja o Cezarovim izrekama.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-
-    {"level": 9, "q": "Ko je direktor fotografije (snimatelj) filma?", "a": "Veselko Krčmar", "wrong": ["Radoslav Vladić", "Dušan Joksimović", "Aleksandar Petković"], "note": "Krčmar je ispričao da je bacio kameru i potrčao kad je Đuričko pao na prugu ispred voza.", "src": "https://www.fcs.rs/filmovi/lajanje-na-zvezde/"},
-    {"level": 9, "q": "Koji glumac tumači Ivu Andrića u filmu?", "a": "Tihomir Stanić", "wrong": ["Lazar Ristovski", "Žarko Laušević", "Svetozar Cvetković"], "note": "Stanić je Andrića ponovo igrao 2020. u filmu „Proleće na poslednjem jezeru“.", "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"},
-    {"level": 9, "q": "Na audiciji za ulogu Danice Šotra je od Nataše Šolak tražio samo jedan pokret, posle čega je dobila ulogu. Koji?", "a": "Da zabaci kosu", "wrong": ["Da namigne", "Da se nasmeje", "Da se okrene oko sebe"], "note": "Šotri ju je preporučio njen profesor glume Vlada Jevtović, a za nju se raspitivao i Dragan Mićanović.", "src": "https://informer.rs/dzet-set/estrada/563510/tajna-cuvana-22-godine-ovako-je-danica-iz-filma-lajanje-na-zvede-dobila-glavnu-ulogu-sela-pored-reditelja-i-uradila-ovo"},
-
-    {"level": 10, "q": "Ko je montažer filma?", "a": "Petar Putniković", "wrong": ["Marko Glušac", "Branka Čeperac", "Lazar Predojev"], "note": "Film su producirali Komuna i Radio-televizija Srbije.", "src": "https://www.fcs.rs/filmovi/lajanje-na-zvezde/"},
-    {"level": 10, "q": "Na festivalu u kom crnogorskom gradu je film „Lajanje na zvezde“ nagrađen?", "a": "Herceg Novi", "wrong": ["Budva", "Kotor", "Ulcinj"], "note": "Prema istim izvorima, film je osvojio i Zlatnu novosadsku arenu.", "src": "https://www.espreso.co.rs/lifestyle/kultura/1009017/napustio-nas-je-vitez-srpske-knjizevnosti-njegova-dela-zive-kultni-film-nase-mladosti-ostavio-u-amanet"},
-    {"level": 10, "q": "Lik profesora Božovića (Bata Živojinović) inspirisan je legendarnim profesorom istorije Milanom Popovićem iz kog grada?", "a": "Užice", "wrong": ["Čačak", "Kraljevo", "Valjevo"], "note": "Milan Popović je bio i veliki planinar, osnivač planinarskih društava „Tornik“ i „Zlatibor“.", "src": "https://www.magazin.novosti.rs/sr/tv-novosti/tv-zvezde/vest/ovo-niste-znali-o-filmu-lajanje-na-zvezde-evo-ko-je-bio-covek-koga-je-bata-zivojinovic-igrao/1443407"}
+    {
+      "level": 1,
+      "q": "Kojim nadimkom drugovi zovu Mihaila Kneževića, najpametnijeg đaka u razredu?",
+      "a": "Filozof",
+      "wrong": [
+        "Profesor",
+        "Tupa",
+        "Piki"
+      ],
+      "note": "Filozof je pametniji od ostalih đaka, a ponekad i od samih profesora.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 1,
+      "q": "Dopunite najpoznatiju Filozofovu ljubavnu izjavu: „Kako Tanjug javlja, ...“",
+      "a": "ja te volim",
+      "wrong": [
+        "stiže proleće",
+        "sutra pada kiša",
+        "počinje matura"
+      ],
+      "note": "Ovom replikom Filozof je prvi put priznao ljubav Danici, a njome se film i završava.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 1,
+      "q": "Ko je režirao film „Lajanje na zvezde“?",
+      "a": "Zdravko Šotra",
+      "wrong": [
+        "Goran Marković",
+        "Srđan Dragojević",
+        "Dragoslav Lazić"
+      ],
+      "note": "Scenario je Šotra potpisao zajedno sa Milovanom Vitezovićem.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 1,
+      "q": "Koji glumac igra Filozofa?",
+      "a": "Dragan Mićanović",
+      "wrong": [
+        "Nikola Đuričko",
+        "Nebojša Glogovac",
+        "Sergej Trifunović"
+      ],
+      "note": "Mićanović je u vreme snimanja imao 28 godina, a „maturantkinja“ Nataša Šolak 23.",
+      "src": "https://www.blic.rs/zabava/od-lajanja-na-zvezde-proslo-je-dvadeset-godina-najveca-tajna-ovog-filma-otkrivena-je/xqm674r"
+    },
+    {
+      "level": 1,
+      "q": "Kako se zove drugarica iz razreda koju Filozof uporno pokušava da osvoji?",
+      "a": "Danica",
+      "wrong": [
+        "Milena",
+        "Slavka",
+        "Roksanda"
+      ],
+      "note": "Puno ime lika je Danica Janković.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 2,
+      "q": "Ko je Filozofov glavni suparnik u borbi za Daničinu naklonost?",
+      "a": "Njegov stariji brat",
+      "wrong": [
+        "Njegov najbolji drug Tupa",
+        "Profesor fizičkog",
+        "Kelner Belmondo"
+      ],
+      "note": "Brat deluje „kul“ jer ima motor i već sam zarađuje pare.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 2,
+      "q": "Kojim nadimkom drugovi zovu Filozofovog najboljeg druga Milića Gavranića?",
+      "a": "Tupa",
+      "wrong": [
+        "Dim",
+        "Piki",
+        "Maler"
+      ],
+      "note": "Dim, Piki i Maler su nadimci drugih đaka iz filma.",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"
+    },
+    {
+      "level": 2,
+      "q": "Koja glumica igra Danicu?",
+      "a": "Nataša Šolak (Tapušković)",
+      "wrong": [
+        "Branka Katić",
+        "Ana Sofrenović",
+        "Isidora Minić"
+      ],
+      "note": "Isidora Minić u filmu igra Daničinu drugaricu Milenu Koheza.",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"
+    },
+    {
+      "level": 2,
+      "q": "Za šampiona u kom sportu profesor fizičkog fanatično trenira Tupu?",
+      "a": "Boks",
+      "wrong": [
+        "Rvanje",
+        "Džudo",
+        "Dizanje tegova"
+      ],
+      "note": "Tupa se sprema za veliki meč u prestonici.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 2,
+      "q": "Dopunite Filozofov „start“: „Jesmo se mi već negde sreli?“ – „Ne, ja vas vidim prvi put.“ – „O, hvala Bogu, ja verujem samo u ...“",
+      "a": "ljubav na prvi pogled",
+      "wrong": [
+        "sudbinu",
+        "horoskop",
+        "drugu šansu"
+      ],
+      "note": "Jedna od najcitiranijih Filozofovih „fora za muvanje“.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 3,
+      "q": "Šta Filozof i Danica, danas u braku, rade na svom balkonu na samom kraju filma?",
+      "a": "Laju na zvezde",
+      "wrong": [
+        "Plešu",
+        "Gledaju vatromet",
+        "Pevaju serenadu"
+      ],
+      "note": "Kraj filma prati i Filozofova čuvena rečenica „Kako Tanjug javlja, ja te volim“.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 3,
+      "q": "Profesor fizičkog kaže: „Umni rad je ništa prema fizičkom.“ Dopunite Filozofov odgovor: „Profesore, umni rad je ...“",
+      "a": "fizički neizdrživ",
+      "wrong": [
+        "teži od svakog rada",
+        "duhovna gimnastika",
+        "jedini pravi rad"
+      ],
+      "note": "Replika je zabeležena i na Vikicitatu.",
+      "src": "https://sr.wikiquote.org/sr-el/Lajanje_na_zvezde"
+    },
+    {
+      "level": 3,
+      "q": "Šta profesor fizičkog Stević stalno poručuje Filozofu: „Da se ___, znaš!“",
+      "a": "ošišaš",
+      "wrong": [
+        "obriješ",
+        "uozbiljiš",
+        "presvučeš"
+      ],
+      "note": "Puna replika glasi: „Da se ošišaš, znaš! Šta je smešno!?“",
+      "src": "https://sr.wikiquote.org/sr-el/Lajanje_na_zvezde"
+    },
+    {
+      "level": 3,
+      "q": "Sa čim se Tupa, u svojim treninzima, trka na pruzi?",
+      "a": "Sa vozom",
+      "wrong": [
+        "Sa autobusom",
+        "Sa konjem",
+        "Sa motorom"
+      ],
+      "note": "Nikola Đuričko je u toj sceni zamalo poginuo: okliznuo se i pao na prugu, ali ga je član ekipe na vreme podigao.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 3,
+      "q": "Ko je napisao istoimeni roman po kome je snimljen film?",
+      "a": "Milovan Vitezović",
+      "wrong": [
+        "Dušan Kovačević",
+        "Branko Ćopić",
+        "Gordan Mihić"
+      ],
+      "note": "Roman je kao knjiga objavljen 1978. i imao je više od 30 izdanja.",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde"
+    },
+    {
+      "level": 4,
+      "q": "U koju tadašnju jugoslovensku republiku maturanti idu na ekskurziju, na kojoj se Filozof i Danica prvi put poljube?",
+      "a": "Crna Gora",
+      "wrong": [
+        "Slovenija",
+        "Hrvatska",
+        "Makedonija"
+      ],
+      "note": "Pored Sremskih Karlovaca i Beograda, film je sniman i u Crnoj Gori.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 4,
+      "q": "Dopunite Filozofovu parafrazu Cezara posle prvog poljupca: „Dođoh. Videh. ...“",
+      "a": "Poljubih",
+      "wrong": [
+        "Zavoleh",
+        "Osvojih",
+        "Ostadoh"
+      ],
+      "note": "Original „Dođoh, videh, pobedih“ Filozof citira profesoru Lazičiću.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 4,
+      "q": "Dopunite Tupinu „definiciju“: „Ahilova peta je kad neko ima ...“",
+      "a": "ravan taban",
+      "wrong": [
+        "slabu tačku",
+        "žulj na peti",
+        "uganut zglob"
+      ],
+      "note": "Jedna od najpoznatijih Tupinih replika.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 4,
+      "q": "Na početku filma, u sadašnjosti, Filozof i Danica su u braku. Za šta se sprema njihov sin?",
+      "a": "Za matursko veče",
+      "wrong": [
+        "Za upis na fakultet",
+        "Za venčanje",
+        "Za odlazak u vojsku"
+      ],
+      "note": "Priča o maturi roditelja ispričana je kao flešbek, a sin koristi očeve stare „fore“ da osvoji devojku.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 4,
+      "q": "Koji glumac igra profesora Božovića, vođu svih školskih ekskurzija?",
+      "a": "Velimir Bata Živojinović",
+      "wrong": [
+        "Ljubiša Samardžić",
+        "Dragan Nikolić",
+        "Petar Kralj"
+      ],
+      "note": "Božović je inspirisan stvarnim profesorom istorije iz Užica.",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"
+    },
+    {
+      "level": 5,
+      "q": "Koje godine se odvija radnja filma (u flešbeku)?",
+      "a": "1963.",
+      "wrong": [
+        "1958.",
+        "1968.",
+        "1971."
+      ],
+      "note": "Radnja prati poslednje dve nedelje školske godine maturanata.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 5,
+      "q": "Koji slavni pisac se pojavljuje kao lik u filmu, a profesor fizičkog mu kaže: „Ja sam pročitao mnoge vaše knjige… recimo… kao na primer, ono… hmm“?",
+      "a": "Ivo Andrić",
+      "wrong": [
+        "Miloš Crnjanski",
+        "Meša Selimović",
+        "Branko Ćopić"
+      ],
+      "note": "Profesor se, naravno, ne seća nijednog naslova.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 5,
+      "q": "Dopunite Filozofovu izjavu Danici: „Izvini, ali grize me savest što još nisam tvoj ...“",
+      "a": "momak",
+      "wrong": [
+        "muž",
+        "drug",
+        "kavaljer"
+      ],
+      "note": "Filozofove „fore za muvanje“ i danas se prepričavaju.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 5,
+      "q": "Koji đak, razredni ulizica i doušnik, izgovara: „Ne sme se bežati sa časova!“?",
+      "a": "Bogoljub Marić",
+      "wrong": [
+        "Jovan Slobenović",
+        "Budimir Bujić",
+        "Čedomir Panić"
+      ],
+      "note": "Isti lik moli profesora: „Bio sam nevaljao i molim Vas da i mene kaznite!“",
+      "src": "https://sinemanija.com/lajanje-na-zvezde/"
+    },
+    {
+      "level": 5,
+      "q": "Na čemu se vozi Filozofov stariji brat, zbog čega deluje „kul“ pred Danicom?",
+      "a": "Na motoru (vespi)",
+      "wrong": [
+        "Na biciklu",
+        "U fići",
+        "Na konju"
+      ],
+      "note": "Brat je završio školu i već sam zarađuje novac.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 6,
+      "q": "Kako se zove izmišljeni gradić u kome se odvija radnja filma?",
+      "a": "Moravski Karlovci",
+      "wrong": [
+        "Sremski Karlovci",
+        "Moravska Palanka",
+        "Zlatni Karlovci"
+      ],
+      "note": "Ime je izmišljeno, a scene su snimane u stvarnim Sremskim Karlovcima.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 6,
+      "q": "Kako se pravim imenom i prezimenom zove Tupa?",
+      "a": "Milić Gavranić",
+      "wrong": [
+        "Mladen Lozanić",
+        "Budimir Bujić",
+        "Jovan Slobenović"
+      ],
+      "note": "Profesor fizičkog mu kaže: „Tebe je udario brzi voz, Gavraniću. A ti se i dalje trkaš sa putničkim.“",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"
+    },
+    {
+      "level": 6,
+      "q": "Dopunite stih pesme iz filma: „U nebu se ogledam po danu, a uveče ...“",
+      "a": "prolajem na zvezde",
+      "wrong": [
+        "gledam u zvezde",
+        "brojim zvezde",
+        "sanjam o tebi"
+      ],
+      "note": "Stih se nadovezuje na naslov filma i romana.",
+      "src": "https://www.sd.rs/clanak/domaci-filmovi-najdivniji-citati-iz-najpoznatijih-pesama-nase-kinematografije-25-06-2015"
+    },
+    {
+      "level": 6,
+      "q": "Danica kaže: „Filozofe, mi smo dva sveta.“ Dopunite njegov odgovor: „Pa doći će do ... Kad-tad.“",
+      "a": "sudara svetova",
+      "wrong": [
+        "smaka sveta",
+        "kraja sveta",
+        "pomirenja"
+      ],
+      "note": "Pre toga Filozof je pita: „Ti nisi čula?“",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 6,
+      "q": "Kada profesor fizičkog drži čas vežbanja na gradskom trgu, uz reči „U staroj Grčkoj su upravo na ovakvim trgovima ljudi radili vežbe“, ko mu odgovara: „Idite u staru Grčku, pa tamo mlatarajte“?",
+      "a": "Policajac",
+      "wrong": [
+        "Direktor škole",
+        "Profesor Božović",
+        "Kelner Belmondo"
+      ],
+      "note": "Policajac u filmu ima nekoliko duhovitih pojavljivanja.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 7,
+      "q": "Kako se zove maturantsko odeljenje oko koga se vrti radnja filma?",
+      "a": "IV-2",
+      "wrong": [
+        "IV-1",
+        "IV-3",
+        "III-2"
+      ],
+      "note": "Đaci rešavaju klasične probleme: popravljanje ocena, bežanje s časova, prve ljubavi i sukobe s profesorima.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 7,
+      "q": "U kom stvarnom gradu je snimljena većina filma, uključujući školu?",
+      "a": "Sremski Karlovci",
+      "wrong": [
+        "Novi Sad",
+        "Sremska Mitrovica",
+        "Valjevo"
+      ],
+      "note": "Kao škola poslužila je Karlovačka gimnazija, osnovana 1791, najstarija u Srbiji.",
+      "src": "https://en.wikipedia.org/wiki/Barking_at_the_Stars"
+    },
+    {
+      "level": 7,
+      "q": "Kako se zove pesma iz filma čiji stihovi glase: „sve bih hteo, a i sve mi smeta“?",
+      "a": "Sve veliko postalo mi malo",
+      "wrong": [
+        "Niska zvezda",
+        "Nebeski sat",
+        "Na sve četiri strane"
+      ],
+      "note": "Pesma svojim zvukom vraća u šezdesete, kada se odvija radnja filma.",
+      "src": "https://sinemanija.com/najbolje-izjave-i-citati-iz-filma-lajanje-na-zvezde/"
+    },
+    {
+      "level": 7,
+      "q": "Kako zovu kelnera u gradskoj kafani – po kom slavnom francuskom glumcu?",
+      "a": "Belmondo",
+      "wrong": [
+        "Delon",
+        "Gaben",
+        "Fernandel"
+      ],
+      "note": "Kelnera Belmonda igra Mihajlo Bata Paskaljević.",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"
+    },
+    {
+      "level": 7,
+      "q": "Dopunite povik profesora fizičkog Stevića: „Visiš tu k’o… ...!“",
+      "a": "džigerica",
+      "wrong": [
+        "kobasica",
+        "mokar veš",
+        "šunka"
+      ],
+      "note": "Profesor fizičkog Gradimir Stević je strog i glasan i veruje samo u fizičku snagu.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 8,
+      "q": "Koji nadimak nosi profesor Nenad Lazičić?",
+      "a": "Kutuzov",
+      "wrong": [
+        "Napoleon",
+        "Suvorov",
+        "Bizmark"
+      ],
+      "note": "Đaci ga zovu Neša Kutuzov, po čuvenom ruskom vojskovođi.",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"
+    },
+    {
+      "level": 8,
+      "q": "Koji predmet predaje mlada nova profesorka Olivera Dokić, za kojom uzdišu maturanti?",
+      "a": "Francuski",
+      "wrong": [
+        "Engleski",
+        "Nemački",
+        "Ruski"
+      ],
+      "note": "Igra je bugarska glumica Albena Stavreva, a ime njenog lika se u filmu nijednom ne izgovori.",
+      "src": "https://www.blic.rs/zabava/od-lajanja-na-zvezde-proslo-je-dvadeset-godina-najveca-tajna-ovog-filma-otkrivena-je/xqm674r"
+    },
+    {
+      "level": 8,
+      "q": "Ko je kompozitor muzike za film?",
+      "a": "Vojkan Borisavljević",
+      "wrong": [
+        "Zoran Simjanović",
+        "Kornelije Kovač",
+        "Vlatko Stefanovski"
+      ],
+      "note": "Borisavljević je pisao muziku za brojne filmove i TV serije.",
+      "src": "https://www.fcs.rs/filmovi/lajanje-na-zvezde/"
+    },
+    {
+      "level": 8,
+      "q": "Rastreseni profesor istorije Đuro Dragićević u jednoj sceni drži čas, iako je učionica – kakva?",
+      "a": "Prazna",
+      "wrong": [
+        "Zaključana",
+        "U mraku",
+        "Puna profesora"
+      ],
+      "note": "Isti profesor ume da obuče tuđi mantil i šešir.",
+      "src": "https://sinemanija.com/lajanje-na-zvezde/"
+    },
+    {
+      "level": 8,
+      "q": "Kod koje poznate česme u Sremskim Karlovcima profesor fizičkog drži javni čas?",
+      "a": "Četiri lava",
+      "wrong": [
+        "Tri lava",
+        "Četiri orla",
+        "Zlatni lav"
+      ],
+      "note": "Prema legendi, ko se napije vode sa ove česme vratiće se u Karlovce i tu se venčati.",
+      "src": "http://fruskac.net/rs/istorija/kako-tanjug-javlja-filmska-mapa-fruske-gore"
+    },
+    {
+      "level": 9,
+      "q": "Dopunite stih pesme „Sve veliko postalo mi malo“: „Odjednom je sve tesno postalo, od ___ do celoga sveta.“",
+      "a": "odela",
+      "wrong": [
+        "kragne",
+        "cipela",
+        "sobe"
+      ],
+      "note": "Refren se završava stihom „ja ću za tebe napraviti nisku zvezda“.",
+      "src": "https://www.sd.rs/clanak/domaci-filmovi-najdivniji-citati-iz-najpoznatijih-pesama-nase-kinematografije-25-06-2015"
+    },
+    {
+      "level": 9,
+      "q": "Koju poštapalicu profesor Lazičić stalno ubacuje u rečenice („Koleginice, ne razumem, ali, ___, šta ovi bulazne?“)?",
+      "a": "dozvoli",
+      "wrong": [
+        "molim te",
+        "naravno",
+        "dakle"
+      ],
+      "note": "Zbog nje i Cezarovo „veni, vidi, vici“ kod njega postaje „kreni, vidi… dozvoli… vici“.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896535/umro-je-milovan-vitezovic-ali-njegovi-citati-nece-nikada-ove-replike-iz-lajanja-na-zvezde-cemo-zauvek-pamititi"
+    },
+    {
+      "level": 9,
+      "q": "Šta je Zdravko Šotra na audiciji tražio od Nataše Šolak, posle čega je odmah dobila ulogu Danice?",
+      "a": "Da zamahne kosom",
+      "wrong": [
+        "Da namigne",
+        "Da se nasmeje",
+        "Da otpeva pesmu"
+      ],
+      "note": "Za nju se prethodno raspitivao Dragan Mićanović, koji je tražio partnerku za film.",
+      "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/3263510-natasa-tapuskovic-audicija-lajanje-na-zvezde"
+    },
+    {
+      "level": 9,
+      "q": "Koji glumac tumači Ivu Andrića u filmu?",
+      "a": "Tihomir Stanić",
+      "wrong": [
+        "Lazar Ristovski",
+        "Žarko Laušević",
+        "Svetozar Cvetković"
+      ],
+      "note": "Andrić se u filmu pojavljuje kao gost, a profesor fizičkog ne može da se seti nijedne njegove knjige.",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde_(film)"
+    },
+    {
+      "level": 9,
+      "q": "Na času hemije đak priznaje da je juče pio klekovaču. Kad ga profesor pita za njeno „hemijsko poreklo“, on navodi mesto. Koje?",
+      "a": "Bajina Bašta",
+      "wrong": [
+        "Aleksandrovac",
+        "Ivanjica",
+        "Kruševac"
+      ],
+      "note": "Profesor ljutito odgovara: „To je geografsko poreklo!“",
+      "src": "https://sinemanija.com/najbolje-izjave-i-citati-iz-filma-lajanje-na-zvezde/"
+    },
+    {
+      "level": 10,
+      "q": "Lik profesora Božovića inspirisan je legendarnim profesorom istorije Milanom Popovićem iz kog grada?",
+      "a": "Užice",
+      "wrong": [
+        "Čačak",
+        "Kraljevo",
+        "Valjevo"
+      ],
+      "note": "Vitezović je i sam bio đak užičke gimnazije; Popović je bio i veliki planinar.",
+      "src": "https://www.kurir.rs/zabava/kultura/3896757/lajanje-na-zvezde-milovan-vitezovic-bata-zivojinovic"
+    },
+    {
+      "level": 10,
+      "q": "Šotrin prvi scenario za film izgubilo je tadašnje filmsko preduzeće. Koliko je godina prošlo dok ga Vitezović nije „naterao“ da ga napiše ponovo?",
+      "a": "Deset",
+      "wrong": [
+        "Dve",
+        "Pet",
+        "Dvadeset"
+      ],
+      "note": "Šotra je to ispričao posle Vitezovićeve smrti 2022. godine.",
+      "src": "https://www.telegraf.rs/pop-i-kultura/film-tv/3474357-sotra-se-prisetio-kako-ga-je-vitezovic-naterao-da-ponovo-napise-scenario-za-film-lajanje-na-zvezde"
+    },
+    {
+      "level": 10,
+      "q": "Slika kog sveca se „greškom“ vidi na zidu učionice, iako bi to 1963. u SFRJ bilo nezamislivo?",
+      "a": "Sveti Sava",
+      "wrong": [
+        "Sveti Nikola",
+        "Sveti Đorđe",
+        "Sveti Jovan"
+      ],
+      "note": "Za takav detalj se u to vreme moglo završiti na „crnoj listi“, pa i u zatvoru.",
+      "src": "https://www.telegraf.rs/jetset/vesti-jetset/4193382-zbog-male-greske-na-filmu-zdravku-sotri-pretila-zatvorska-kazna-ovo-nikako-nije-smelo-da-se-desi"
+    },
+    {
+      "level": 10,
+      "q": "Za muziku za ovaj film kompozitor je na Festivalu jugoslovenskog filma u Herceg Novom dobio nagradu nazvanu po jednom cvetu. Koju?",
+      "a": "Zlatnu mimozu",
+      "wrong": [
+        "Zlatnu arenu",
+        "Zlatnog ćurana",
+        "Zlatnu ružu"
+      ],
+      "note": "Prema RTS-u, nagrada mu je dodeljena 1997. godine.",
+      "src": "https://www.rts.rs/page/radio/sr/story/2933/radio-dzuboks/3795309/portret---vojkan-borisavljevic-.html"
+    },
+    {
+      "level": 10,
+      "q": "U kom omladinskom časopisu je roman „Lajanje na zvezde“ prvo izlazio u nastavcima, 1975–76?",
+      "a": "Mladost",
+      "wrong": [
+        "Džuboks",
+        "Duga",
+        "Politikin Zabavnik"
+      ],
+      "note": "Kao knjiga roman je izašao 1978. u izdanju Nolita, u tiražu od 5.000 primeraka.",
+      "src": "https://sr.wikipedia.org/sr-el/Lajanje_na_zvezde"
+    }
   ]
 }
